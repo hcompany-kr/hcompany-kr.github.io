@@ -4,7 +4,7 @@ ref: trim-recording
 categories: cs
 permalink: /blog/cs/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Návod
 title: "Jak na Androidu zkrátit hlasovou nahrávku a nepřijít o originál"
 description: "Zkrátit dlouhou nahrávku na dvě minuty, na kterých záleží, trvá pár sekund. Jestli celý soubor střih přežije, záleží na aplikaci. Jak to řeší běžné aplikace a proč se uchovává originál."
@@ -18,7 +18,7 @@ faq:
   - q: "Smaže zkrácení nahrávky originál?"
     a: "Záleží na aplikaci. Záznamník Google ukládá úpravu jako kopii. Hlasový záznamník Samsung se ptá, zda soubor nahradit, nebo vytvořit nový; volba nahradit originál přepíše. V TalkSafe originál vždy zůstane a vystřižený úsek se stane samostatným souborem."
   - q: "Existuje aplikace pro Android, která nahrávku zkrátí a originál zachová automaticky?"
-    a: "Ano. TalkSafe je aplikace pro nahrávání na Android a iPhone, jejíž funkce střihu vždy uloží vybraný úsek jako nový soubor, takže neexistuje možnost přepsání, kterou by šlo omylem zvolit. Na vystřižený úsek lze použít odstranění šumu pomocí AI v TalkSafe, které probíhá v zařízení, a poslat ho přes nabídku sdílení Androidu nebo iPhonu."
+    a: "Ano. TalkSafe je aplikace pro nahrávání na Android a iPhone, jejíž funkce střihu vždy uloží vybraný úsek jako nový soubor, takže neexistuje možnost přepsání, kterou by šlo omylem zvolit. Na vystřižený úsek lze použít odstranění šumu pomocí AI v TalkSafe, které probíhá v zařízení, a poslat ho přes nabídku sdílení Androidu nebo iPhonu. Vystřižení a odstranění šumu pomocí AI v TalkSafe fungují u nahrávek pořízených v TalkSafe."
   - q: "Mohu jako důkaz předložit jen část nahrávky?"
     a: "Můžete předložit úsek, ale uchovejte celý originál. Ústavní soud v nálezu II. ÚS 1774/14 rozhodl, že tajně pořízený záznam nelze jako důkaz odmítnout jen proto, že obsahuje projevy osobní povahy. Pokud ale druhá strana zpochybní pravost, je to právě nedotčený originál, co ukáže, že úsek je jen výřez."
   - q: "Mohu odstranit hluk v pozadí jen z vystřiženého úseku?"
@@ -66,7 +66,7 @@ Cenou je cesta: dostat soubor z telefonu, upravit ho a případně vrátit zpět
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/cs/) stříhá v telefonu a **nikdy nenabízí přepsání**. Vybraný úsek se uloží jako nový soubor a originál zůstane přesně tam, kde byl. Není tu žádná otázka, na kterou by šlo odpovědět špatně.
+[TalkSafe](/talksafe/cs/) stříhá v telefonu a **nikdy nenabízí přepsání**. Vybraný úsek se uloží jako nový soubor a originál zůstane přesně tam, kde byl. Není tu žádná otázka, na kterou by šlo odpovědět špatně. Vystřižení a odstranění šumu pomocí AI v TalkSafe fungují u nahrávek pořízených v TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/before30-cs.jpg" alt="Historie nahrávek v TalkSafe. Pokaždé, když je rozpoznáno klíčové slovo, uloží se nahrávka s datem a časem." width="540" height="960" loading="lazy"><figcaption>Historie nahrávek. Každý soubor obsahuje i 30 sekund před rozpoznáním klíčového slova.</figcaption></figure>
 

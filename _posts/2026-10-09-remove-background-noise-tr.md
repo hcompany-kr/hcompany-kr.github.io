@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: tr
 permalink: /blog/tr/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Nasıl yapılır
 title: "Android'de bir ses kaydındaki arka plan gürültüsü nasıl giderilir"
 description: "Trafik, rüzgâr, arkada bir kafe. Kaydedilmiş bir konuşmayı temizlemenin dört yolu — kayıt sırasında telefonda, sonradan telefonda, bilgisayarda ya da yükleyerek — ve hangilerinin sokak gürültüsüyle başa çıktığı."
@@ -14,7 +14,7 @@ faq:
   - q: "Android'de bir ses kaydındaki arka plan gürültüsünü nasıl gideririm?"
     a: "Dört yol var: Pixel 9 serisindeki Google Kaydedici uygulamasının Clear voice özelliği gibi kayıt sırasında gürültüyü azaltan bir kayıt uygulaması; TalkSafe'in yapay zekâ ile gürültü giderme özelliği gibi dosyayı sonradan telefonda temizleyen bir uygulama; Audacity'nin Gürültü Azaltma efekti gibi bir bilgisayar programı; ya da Adobe Podcast Enhance Speech gibi dosyayı yüklediğiniz bir web hizmeti."
   - q: "Bir kayıttaki arka plan gürültüsünü doğrudan telefonda gideren bir Android uygulaması var mı?"
-    a: "TalkSafe'te yapay zekâ ile gürültü giderme özelliği var. Tamamlanmış bir kayda ya da kırpılmış bir bölüme uygulandığında sokak sesi gibi arka plan gürültülerini temizler ve konuşmayı bırakır. İşlem cihazda yapılır; temizlenmiş sürüm yeni bir dosya olarak kaydedilir, orijinal olduğu gibi kalır."
+    a: "TalkSafe'te yapay zekâ ile gürültü giderme özelliği var. Tamamlanmış bir kayda ya da kırpılmış bir bölüme uygulandığında sokak sesi gibi arka plan gürültülerini temizler ve konuşmayı bırakır. İşlem cihazda yapılır; temizlenmiş sürüm yeni bir dosya olarak kaydedilir, orijinal olduğu gibi kalır. TalkSafe'in kırpma ve yapay zekâ ile gürültü giderme özellikleri TalkSafe ile yapılan kayıtlarda çalışır."
   - q: "Audacity trafik gürültüsünü giderebilir mi?"
     a: "İyi değil. Audacity'nin kılavuzu Gürültü Azaltma efektini cızırtı ya da uğultu gibi sabit gürültüler için uygun, trafik ya da seyirci gibi düzensiz arka plan gürültüleri için uygun değil olarak tanımlar. Konuşma olmayan bir bölümden alınan gürültü profiliyle çalışır."
   - q: "Gürültüyü gidermek kaydı delil olarak değiştirir mi?"
@@ -68,7 +68,7 @@ Gerçek bir konuşma için kullanmadan önce bilinmesi gereken iki şey var. Bir
 
 ## Telefonda, sonradan: TalkSafe
 
-[TalkSafe](/talksafe/tr/), yapılmış bir kayda uyguladığınız **yapay zekâ ile gürültü giderme** özelliğine sahiptir.
+[TalkSafe](/talksafe/tr/), yapılmış bir kayda uyguladığınız **yapay zekâ ile gürültü giderme** özelliğine sahiptir. TalkSafe'in kırpma ve yapay zekâ ile gürültü giderme özellikleri TalkSafe ile yapılan kayıtlarda çalışır.
 
 <figure class="shot"><img src="/assets/img/screens/settings-tr.jpg" alt="TalkSafe ayarlar ekranı: anahtar kelime algılandıktan sonra otomatik kayıt süresi (10 dk, 30 dk, 1 saat, manuel durdur), algılama dili ve bulut yedekleme." width="540" height="960" loading="lazy"><figcaption>Ayarlar. Algılamadan sonra ne kadar kayıt alınacağını ve algılama dilini seçersiniz; dinleme ve tanıma internetsiz, telefonda gerçekleşir.</figcaption></figure>
 

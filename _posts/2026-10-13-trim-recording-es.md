@@ -4,7 +4,7 @@ ref: trim-recording
 categories: es
 permalink: /blog/es/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Guía
 title: "Cómo cortar una grabación de audio en Android sin perder el original"
 description: "Para cortar o recortar una grabación de audio o una nota de voz en Android, eliges el tramo en la función de recorte de la app y lo guardas como archivo nuevo. Que el original sobreviva depende de la app: cómo lo hacen la Grabadora de Google, la de Samsung, Audacity y TalkSafe, y por qué el original es lo que se conserva."
@@ -18,7 +18,7 @@ faq:
   - q: "¿Recortar una grabación borra el original?"
     a: "Depende de la app. La Grabadora de Google guarda la edición como una copia. La grabadora de voz de Samsung pregunta si reemplazar el archivo o crear uno nuevo, así que elegir reemplazar sobrescribe el original. En TalkSafe el original siempre se conserva y el tramo recortado pasa a ser un archivo aparte."
   - q: "¿Hay una app de Android que recorte una grabación y conserve el original automáticamente?"
-    a: "Sí. TalkSafe es una grabadora de voz para Android y iPhone cuya función de recorte siempre guarda el tramo elegido como un archivo nuevo, de modo que no existe la opción de sobrescribir por error. Al tramo recortado se le puede aplicar la eliminación de ruido con IA de TalkSafe, que se procesa en el dispositivo, y enviarlo con el menú para compartir de Android o iPhone."
+    a: "Sí. TalkSafe es una grabadora de voz para Android y iPhone cuya función de recorte siempre guarda el tramo elegido como un archivo nuevo, de modo que no existe la opción de sobrescribir por error. Al tramo recortado se le puede aplicar la eliminación de ruido con IA de TalkSafe, que se procesa en el dispositivo, y enviarlo con el menú para compartir de Android o iPhone. El recorte y la eliminación de ruido con IA de TalkSafe funcionan con grabaciones hechas con TalkSafe."
   - q: "¿Puedo aportar solo una parte de la grabación como prueba?"
     a: "Puedes aportar un extracto, pero conserva el original completo. En España, el artículo 382 de la Ley de Enjuiciamiento Civil exige aportar la grabación íntegra, en soporte original y acompañada de su transcripción escrita. Si se impugna, suele ser casi indispensable una pericial que acredite la autenticidad e integridad del archivo, habitualmente cotejándolo con el terminal original."
   - q: "¿Puedo quitar el ruido de fondo solo del tramo recortado?"
@@ -66,7 +66,7 @@ El precio es el viaje: sacar el archivo del móvil, editarlo y devolverlo si lo 
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/es/) recorta en el móvil y **nunca ofrece sobrescribir**. El tramo que eliges se guarda como un archivo nuevo y el original se queda exactamente donde estaba. No hay ningún aviso en el que equivocarse.
+[TalkSafe](/talksafe/es/) recorta en el móvil y **nunca ofrece sobrescribir**. El tramo que eliges se guarda como un archivo nuevo y el original se queda exactamente donde estaba. No hay ningún aviso en el que equivocarse. El recorte y la eliminación de ruido con IA de TalkSafe funcionan con grabaciones hechas con TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/before30-es.jpg" alt="Pantalla del historial de grabaciones de TalkSafe. Cada vez que se detecta una palabra clave se guarda una grabación con fecha y hora." width="540" height="960" loading="lazy"><figcaption>Historial de grabaciones. Cada archivo incluye los 30 segundos anteriores a la detección de la palabra clave.</figcaption></figure>
 

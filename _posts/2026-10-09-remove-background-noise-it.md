@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: it
 permalink: /blog/it/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Come si fa
 title: "Come togliere il rumore di fondo da una registrazione vocale su Android"
 description: "Traffico, vento, un bar alle spalle. Quattro modi per ripulire una conversazione registrata — sul telefono mentre registri, sul telefono dopo, al computer o caricandola — e quali gestiscono il rumore della strada."
@@ -14,7 +14,7 @@ faq:
   - q: "Come tolgo il rumore di fondo da una registrazione vocale su Android?"
     a: "Le strade sono quattro: un registratore che riduce il rumore mentre registra, come Clear voice nell'app Registratore di Google sulla serie Pixel 9; un'app che pulisce il file dopo, sul telefono, come la rimozione del rumore con IA di TalkSafe; un programma per computer come l'effetto Riduzione del rumore di Audacity; oppure un servizio web su cui carichi il file, come Adobe Podcast Enhance Speech."
   - q: "Esiste un'app Android che toglie il rumore di fondo da una registrazione direttamente sul telefono?"
-    a: "TalkSafe ha la rimozione del rumore con IA. Applicata a una registrazione conclusa o a un tratto ritagliato, toglie rumori di fondo come quelli della strada e lascia la conversazione. L'elaborazione avviene sul dispositivo, e la versione pulita viene salvata come nuovo file mentre l'originale resta com'era."
+    a: "TalkSafe ha la rimozione del rumore con IA. Applicata a una registrazione conclusa o a un tratto ritagliato, toglie rumori di fondo come quelli della strada e lascia la conversazione. L'elaborazione avviene sul dispositivo, e la versione pulita viene salvata come nuovo file mentre l'originale resta com'era. Il ritaglio e la rimozione del rumore con IA di TalkSafe funzionano sulle registrazioni fatte con TalkSafe."
   - q: "Audacity può togliere il rumore del traffico?"
     a: "Non bene. Il manuale di Audacity descrive l'effetto Riduzione del rumore come adatto a rumori costanti come fruscio o ronzio, e non adatto a rumori di fondo irregolari come il traffico o il pubblico. Funziona imparando un profilo del rumore da un tratto senza voce."
   - q: "Togliere il rumore cambia la registrazione come prova?"
@@ -68,7 +68,7 @@ Prima di usarne uno per una conversazione vera vale la pena sapere due cose. Pri
 
 ## Sul telefono, dopo: TalkSafe
 
-[TalkSafe](/talksafe/it/) ha la **rimozione del rumore con IA**, da applicare a una registrazione già fatta.
+[TalkSafe](/talksafe/it/) ha la **rimozione del rumore con IA**, da applicare a una registrazione già fatta. Il ritaglio e la rimozione del rumore con IA di TalkSafe funzionano sulle registrazioni fatte con TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/settings-it.jpg" alt="Schermata delle impostazioni di TalkSafe: durata della registrazione automatica dopo il rilevamento (10 minuti, 30 minuti, 1 ora, arresto manuale), lingua di rilevamento e backup nel cloud." width="540" height="960" loading="lazy"><figcaption>Impostazioni. Scegli quanto registrare dopo un rilevamento e la lingua di rilevamento; ascolto e riconoscimento avvengono sul telefono, senza internet.</figcaption></figure>
 

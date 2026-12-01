@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: nl
 permalink: /blog/nl/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Handleiding
 title: "Achtergrondgeluid uit een spraakopname halen op Android"
 description: "Verkeer, wind, een café achter je. Vier manieren om een opgenomen gesprek op te schonen — op de telefoon tijdens het opnemen, op de telefoon achteraf, op een computer of door het te uploaden — en welke daarvan straatlawaai aankunnen."
@@ -14,7 +14,7 @@ faq:
   - q: "Hoe haal ik achtergrondgeluid uit een spraakopname op Android?"
     a: "Er zijn vier routes: een opname-app die al tijdens het opnemen ruis vermindert, zoals Clear voice in de Recorder-app van Google op de Pixel 9-serie; een app die het bestand achteraf op de telefoon opschoont, zoals de AI-ruisonderdrukking van TalkSafe; software op de computer, zoals het effect Ruisonderdrukking in Audacity; of een webdienst waar je het bestand naar uploadt, zoals Adobe Podcast Enhance Speech."
   - q: "Is er een Android-app die achtergrondgeluid op de telefoon zelf uit een opname haalt?"
-    a: "TalkSafe heeft AI-ruisonderdrukking. Toegepast op een voltooide opname of een geknipt fragment haalt die achtergrondgeluid zoals straatlawaai weg en laat het gesprek over. De verwerking gebeurt op het toestel, en de opgeschoonde versie wordt als nieuw bestand bewaard terwijl het origineel ongewijzigd blijft."
+    a: "TalkSafe heeft AI-ruisonderdrukking. Toegepast op een voltooide opname of een geknipt fragment haalt die achtergrondgeluid zoals straatlawaai weg en laat het gesprek over. De verwerking gebeurt op het toestel, en de opgeschoonde versie wordt als nieuw bestand bewaard terwijl het origineel ongewijzigd blijft. Inkorten en AI-ruisonderdrukking in TalkSafe werken op opnames die met TalkSafe zijn gemaakt."
   - q: "Kan Audacity verkeerslawaai weghalen?"
     a: "Niet goed. De handleiding van Audacity beschrijft het effect Ruisonderdrukking als geschikt voor constante ruis zoals sissen of brommen, en niet geschikt voor onregelmatig achtergrondgeluid zoals verkeer of publiek. Het werkt met een ruisprofiel uit een stuk zonder spraak."
   - q: "Verandert ruisonderdrukking de opname als bewijs?"
@@ -68,7 +68,7 @@ Twee dingen zijn goed om te weten voordat je er een gebruikt voor een echt gespr
 
 ## Op de telefoon, achteraf: TalkSafe
 
-[TalkSafe](/talksafe/nl/) heeft **AI-ruisonderdrukking** die je toepast op een opname die al gemaakt is.
+[TalkSafe](/talksafe/nl/) heeft **AI-ruisonderdrukking** die je toepast op een opname die al gemaakt is. Inkorten en AI-ruisonderdrukking in TalkSafe werken op opnames die met TalkSafe zijn gemaakt.
 
 <figure class="shot"><img src="/assets/img/screens/settings-nl.jpg" alt="Instellingenscherm van TalkSafe: automatische opnameduur na herkenning (10 minuten, 30 minuten, 1 uur, handmatig stoppen), herkenningstaal en cloudback-up." width="540" height="960" loading="lazy"><figcaption>Instellingen. Je kiest hoe lang er na een herkenning wordt opgenomen en de herkenningstaal; luisteren en herkennen gebeurt op de telefoon, zonder internet.</figcaption></figure>
 

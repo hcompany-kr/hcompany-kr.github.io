@@ -4,7 +4,7 @@ ref: trim-recording
 categories: de
 permalink: /blog/de/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Anleitung
 title: "Sprachaufnahme auf Android kürzen, ohne das Original zu verlieren"
 description: "Eine lange Aufnahme auf die zwei Minuten zu kürzen, auf die es ankommt, dauert Sekunden. Ob die vollständige Datei den Schnitt übersteht, hängt von der App ab. Wie die gängigen Apps es lösen – und warum man das Original behält."
@@ -18,7 +18,7 @@ faq:
   - q: "Löscht das Kürzen einer Aufnahme das Original?"
     a: "Das hängt von der App ab. Die Rekorder-App von Google speichert die Bearbeitung als Kopie. Der Sprachrekorder von Samsung fragt, ob die Datei ersetzt oder eine neue angelegt werden soll; wer ersetzen wählt, überschreibt das Original. In TalkSafe bleibt das Original immer erhalten, und der geschnittene Abschnitt wird eine eigene Datei."
   - q: "Gibt es eine Android-App, die eine Aufnahme kürzt und das Original automatisch behält?"
-    a: "Ja. TalkSafe ist eine Aufnahme-App für Android und iPhone, deren Schneidefunktion den gewählten Abschnitt immer als neue Datei speichert. Eine Option zum Überschreiben, die man versehentlich wählen könnte, gibt es nicht. Auf den geschnittenen Abschnitt lässt sich die KI-Rauschentfernung von TalkSafe anwenden, die auf dem Gerät arbeitet, und er lässt sich über das Teilen-Menü von Android oder iPhone versenden."
+    a: "Ja. TalkSafe ist eine Aufnahme-App für Android und iPhone, deren Schneidefunktion den gewählten Abschnitt immer als neue Datei speichert. Eine Option zum Überschreiben, die man versehentlich wählen könnte, gibt es nicht. Auf den geschnittenen Abschnitt lässt sich die KI-Rauschentfernung von TalkSafe anwenden, die auf dem Gerät arbeitet, und er lässt sich über das Teilen-Menü von Android oder iPhone versenden. Kürzen und KI-Rauschentfernung in TalkSafe funktionieren mit Aufnahmen, die mit TalkSafe gemacht wurden."
   - q: "Darf ich eine Aufnahme schneiden und nur den Ausschnitt verwenden?"
     a: "Das Schneiden ändert nichts daran, ob die Aufnahme überhaupt gemacht und verwendet werden durfte. In Deutschland ist es nach § 201 StGB strafbar, das nichtöffentlich gesprochene Wort eines anderen ohne Befugnis aufzunehmen – auch für Gesprächsteilnehmer – und eine so hergestellte Aufnahme zu gebrauchen oder einem Dritten zugänglich zu machen. Wo eine Aufnahme erlaubt ist, gilt: Ausschnitt einreichen, vollständiges Original behalten."
   - q: "Kann ich nur aus dem geschnittenen Abschnitt das Hintergrundgeräusch entfernen?"
@@ -66,7 +66,7 @@ Der Preis ist der Umweg: Datei vom Handy holen, bearbeiten, bei Bedarf zurücksp
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/de/) schneidet auf dem Handy und **bietet nie an, zu überschreiben**. Der gewählte Abschnitt wird als neue Datei gespeichert, das Original bleibt genau dort, wo es war. Es gibt keine Abfrage, bei der man danebengreifen kann.
+[TalkSafe](/talksafe/de/) schneidet auf dem Handy und **bietet nie an, zu überschreiben**. Der gewählte Abschnitt wird als neue Datei gespeichert, das Original bleibt genau dort, wo es war. Es gibt keine Abfrage, bei der man danebengreifen kann. Kürzen und KI-Rauschentfernung in TalkSafe funktionieren mit Aufnahmen, die mit TalkSafe gemacht wurden.
 
 <figure class="shot"><img src="/assets/img/screens/before30-de.jpg" alt="Aufnahmeverlauf in TalkSafe. Jedes Mal, wenn ein Schlüsselwort erkannt wird, wird eine Aufnahme mit Datum und Uhrzeit gespeichert." width="540" height="960" loading="lazy"><figcaption>Aufnahmeverlauf. Jede Datei enthält auch die 30 Sekunden, bevor das Schlüsselwort erkannt wurde.</figcaption></figure>
 

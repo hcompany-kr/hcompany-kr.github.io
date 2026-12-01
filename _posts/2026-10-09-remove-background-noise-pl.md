@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: pl
 permalink: /blog/pl/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Poradnik
 title: "Jak usunąć hałas w tle z nagrania głosu na Androidzie"
 description: "Ruch uliczny, wiatr, kawiarnia za plecami. Cztery sposoby na oczyszczenie nagranej rozmowy — na telefonie podczas nagrywania, na telefonie potem, na komputerze albo przez wysłanie pliku — i które z nich radzą sobie z hałasem ulicy."
@@ -14,7 +14,7 @@ faq:
   - q: "Jak usunąć hałas w tle z nagrania głosu na Androidzie?"
     a: "Są cztery drogi: aplikacja, która redukuje hałas już podczas nagrywania, jak Clear voice w aplikacji Dyktafon Google na serii Pixel 9; aplikacja, która czyści plik potem na telefonie, jak usuwanie szumów z AI w TalkSafe; program na komputer, jak efekt Redukcja szumów w Audacity; albo usługa internetowa, do której wysyła się plik, jak Adobe Podcast Enhance Speech."
   - q: "Czy jest aplikacja na Androida, która usuwa hałas w tle z nagrania na samym telefonie?"
-    a: "TalkSafe ma usuwanie szumów z AI. Zastosowane do gotowego nagrania albo wyciętego fragmentu usuwa hałasy w tle, takie jak odgłosy ulicy, i zostawia rozmowę. Przetwarzanie odbywa się na urządzeniu, a oczyszczona wersja jest zapisywana jako nowy plik, podczas gdy oryginał zostaje bez zmian."
+    a: "TalkSafe ma usuwanie szumów z AI. Zastosowane do gotowego nagrania albo wyciętego fragmentu usuwa hałasy w tle, takie jak odgłosy ulicy, i zostawia rozmowę. Przetwarzanie odbywa się na urządzeniu, a oczyszczona wersja jest zapisywana jako nowy plik, podczas gdy oryginał zostaje bez zmian. Wycinanie i usuwanie szumów z AI w TalkSafe działają na nagraniach zrobionych w TalkSafe."
   - q: "Czy Audacity usunie hałas ruchu ulicznego?"
     a: "Nie najlepiej. Podręcznik Audacity opisuje efekt Redukcja szumów jako odpowiedni dla stałych szumów, takich jak syk czy buczenie, i nieodpowiedni dla nieregularnych hałasów w tle, takich jak ruch uliczny czy publiczność. Działa na podstawie profilu szumu pobranego z fragmentu bez mowy."
   - q: "Czy usunięcie hałasu zmienia nagranie jako dowód?"
@@ -68,7 +68,7 @@ Przed użyciem jednego z nich do prawdziwej rozmowy warto wiedzieć dwie rzeczy.
 
 ## Na telefonie, potem: TalkSafe
 
-[TalkSafe](/talksafe/pl/) ma **usuwanie szumów z AI**, które stosujesz do gotowego nagrania.
+[TalkSafe](/talksafe/pl/) ma **usuwanie szumów z AI**, które stosujesz do gotowego nagrania. Wycinanie i usuwanie szumów z AI w TalkSafe działają na nagraniach zrobionych w TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/settings-pl.jpg" alt="Ekran ustawień TalkSafe: czas automatycznego nagrywania po wykryciu słowa (10 minut, 30 minut, 1 godzina, ręczne zatrzymanie), język wykrywania i kopia w chmurze." width="540" height="960" loading="lazy"><figcaption>Ustawienia. Wybierasz, jak długo nagrywać po wykryciu, i język wykrywania; słuchanie i rozpoznawanie odbywa się w telefonie, bez internetu.</figcaption></figure>
 

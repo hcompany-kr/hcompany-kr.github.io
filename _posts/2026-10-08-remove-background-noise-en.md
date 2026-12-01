@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: en
 permalink: /blog/en/remove-background-noise/
 date: 2026-10-08
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: How to
 title: "How to remove background noise from a voice recording on Android"
 description: "Traffic, wind, a café behind you. Four ways to clean up a recorded conversation — on the phone while recording, on the phone afterwards, on a computer, or by uploading it — and which ones handle street noise."
@@ -16,7 +16,7 @@ faq:
   - q: "How do I remove background noise from a voice recording on Android?"
     a: "There are four routes: a recorder that reduces noise while recording, such as Clear voice in Google's Recorder app on the Pixel 9 series; an app that cleans the file afterwards on the phone, such as TalkSafe's AI noise removal; desktop software such as Audacity's Noise Reduction effect; or a web service you upload the file to, such as Adobe Podcast Enhance Speech."
   - q: "Is there an Android app that removes background noise from a recording on the phone itself?"
-    a: "TalkSafe has AI noise removal. Applied to a finished recording or a trimmed clip, it strips background noise such as street sounds and leaves the conversation. Processing happens on the device, and the cleaned version is saved as a new file while the original stays as it was."
+    a: "TalkSafe has AI noise removal. Applied to a finished recording or a trimmed clip, it strips background noise such as street sounds and leaves the conversation. Processing happens on the device, and the cleaned version is saved as a new file while the original stays as it was. TalkSafe's trim and AI noise removal work on recordings made with TalkSafe."
   - q: "Can Audacity remove traffic noise?"
     a: "Not well. Audacity's own manual describes its Noise Reduction effect as suited to steady noise such as hiss or hum, and not suitable for irregular background noise such as traffic or an audience. It works by learning a noise profile from a section with no speech."
   - q: "Does removing noise change the recording as evidence?"
@@ -70,7 +70,7 @@ Two things are worth knowing before you use one for a real conversation. First, 
 
 ## On the phone, afterwards: TalkSafe
 
-[TalkSafe](/talksafe/en/) has **AI noise removal** that you apply to a recording after it is made.
+[TalkSafe](/talksafe/en/) has **AI noise removal** that you apply to a recording after it is made. TalkSafe's trim and AI noise removal work on recordings made with TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/settings-en.jpg" alt="TalkSafe settings screen: auto-recording time after a keyword is detected (10 minutes, 30 minutes, 1 hour, manual stop), keyword detection language, and cloud backup." width="540" height="960" loading="lazy"><figcaption>Settings. Choose how long to record after a detection and the detection language; listening and recognition happen on the phone, without internet.</figcaption></figure>
 

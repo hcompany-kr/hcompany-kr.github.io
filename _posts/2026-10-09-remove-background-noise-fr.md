@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: fr
 permalink: /blog/fr/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Pratique
 title: "Comment retirer le bruit de fond d'un enregistrement vocal sur Android"
 description: "Circulation, vent, un café derrière vous. Quatre façons de nettoyer une conversation enregistrée — sur le téléphone pendant l'enregistrement, sur le téléphone après, sur un ordinateur ou en l'envoyant en ligne — et lesquelles gèrent le bruit de la rue."
@@ -14,7 +14,7 @@ faq:
   - q: "Comment retirer le bruit de fond d'un enregistrement vocal sur Android ?"
     a: "Il y a quatre voies : un enregistreur qui réduit le bruit pendant l'enregistrement, comme Clear voice dans l'application Enregistreur de Google sur la série Pixel 9 ; une application qui nettoie le fichier après coup sur le téléphone, comme la suppression du bruit par IA de TalkSafe ; un logiciel sur ordinateur comme l'effet Réduction du bruit d'Audacity ; ou un service web auquel on envoie le fichier, comme Adobe Podcast Enhance Speech."
   - q: "Existe-t-il une application Android qui retire le bruit de fond d'un enregistrement sur le téléphone lui-même ?"
-    a: "TalkSafe dispose d'une suppression du bruit par IA. Appliquée à un enregistrement terminé ou à un passage découpé, elle retire les bruits de fond comme ceux de la rue et garde la conversation. Le traitement se fait sur l'appareil, et la version nettoyée est enregistrée dans un nouveau fichier tandis que l'original reste intact."
+    a: "TalkSafe dispose d'une suppression du bruit par IA. Appliquée à un enregistrement terminé ou à un passage découpé, elle retire les bruits de fond comme ceux de la rue et garde la conversation. Le traitement se fait sur l'appareil, et la version nettoyée est enregistrée dans un nouveau fichier tandis que l'original reste intact. La découpe et la suppression du bruit par IA de TalkSafe s'appliquent aux enregistrements faits avec TalkSafe."
   - q: "Audacity peut-il retirer le bruit de la circulation ?"
     a: "Pas bien. Le manuel d'Audacity décrit son effet Réduction du bruit comme adapté aux bruits constants comme le souffle ou le ronflement, et non adapté aux bruits de fond irréguliers comme la circulation ou un public. Il fonctionne à partir d'un profil de bruit pris sur un passage sans voix."
   - q: "Retirer le bruit change-t-il l'enregistrement comme preuve ?"
@@ -68,7 +68,7 @@ Deux choses sont bonnes à savoir avant d'en utiliser un pour une vraie conversa
 
 ## Sur le téléphone, après coup : TalkSafe
 
-[TalkSafe](/talksafe/fr/) dispose d'une **suppression du bruit par IA** qu'on applique à un enregistrement déjà fait.
+[TalkSafe](/talksafe/fr/) dispose d'une **suppression du bruit par IA** qu'on applique à un enregistrement déjà fait. La découpe et la suppression du bruit par IA de TalkSafe s'appliquent aux enregistrements faits avec TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/settings-fr.jpg" alt="Écran des réglages de TalkSafe : durée d'enregistrement automatique après détection (10 minutes, 30 minutes, 1 heure, arrêt manuel), langue de détection et sauvegarde dans le cloud." width="540" height="960" loading="lazy"><figcaption>Réglages. On choisit la durée d'enregistrement après une détection et la langue de détection ; l'écoute et la reconnaissance se font sur le téléphone, sans internet.</figcaption></figure>
 

@@ -4,7 +4,7 @@ ref: trim-recording
 categories: nl
 permalink: /blog/nl/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Handleiding
 title: "Een spraakopname inkorten op Android zonder het origineel te verliezen"
 description: "Een lange opname terugbrengen tot de twee minuten die ertoe doen, kost een paar seconden. Of het volledige bestand de knip overleeft, hangt af van de app. Hoe de gangbare apps het doen, en waarom je het origineel bewaart."
@@ -18,7 +18,7 @@ faq:
   - q: "Wist het inkorten van een opname het origineel?"
     a: "Dat hangt af van de app. De Recorder-app van Google slaat de bewerking op als kopie. De spraakrecorder van Samsung vraagt of je het bestand wilt vervangen of een nieuw bestand wilt maken; kies je vervangen, dan wordt het origineel overschreven. In TalkSafe blijft het origineel altijd bestaan en wordt het geknipte stuk een apart bestand."
   - q: "Is er een Android-app die een opname inkort en het origineel automatisch bewaart?"
-    a: "Ja. TalkSafe is een opname-app voor Android en iPhone waarvan de knipfunctie het gekozen stuk altijd als nieuw bestand opslaat, dus er is geen optie om per ongeluk te overschrijven. Op het geknipte stuk kun je de AI-ruisverwijdering van TalkSafe toepassen, die op het toestel werkt, en het versturen via het deelmenu van Android of iPhone."
+    a: "Ja. TalkSafe is een opname-app voor Android en iPhone waarvan de knipfunctie het gekozen stuk altijd als nieuw bestand opslaat, dus er is geen optie om per ongeluk te overschrijven. Op het geknipte stuk kun je de AI-ruisverwijdering van TalkSafe toepassen, die op het toestel werkt, en het versturen via het deelmenu van Android of iPhone. Inkorten en AI-ruisonderdrukking in TalkSafe werken op opnames die met TalkSafe zijn gemaakt."
   - q: "Mag ik maar een deel van de opname als bewijs indienen?"
     a: "Je kunt een fragment indienen, maar bewaar het volledige origineel. In Nederland mag je volgens artikel 139a van het Wetboek van Strafrecht een gesprek opnemen waaraan je zelf deelneemt; of de rechter de opname als bewijs gebruikt, beoordeelt hij per geval. Wordt de echtheid betwist, dan is het onaangeroerde origineel wat laat zien dat het fragment gewoon een uitsnede is."
   - q: "Kan ik het achtergrondgeluid alleen uit het geknipte stuk halen?"
@@ -66,7 +66,7 @@ De prijs is de omweg: het bestand van de telefoon halen, bewerken en zo nodig te
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/nl/) knipt op de telefoon en **biedt nooit aan om te overschrijven**. Het stuk dat je kiest wordt als nieuw bestand opgeslagen en het origineel blijft precies waar het was. Er is geen vraag waarop je het verkeerde antwoord kunt geven.
+[TalkSafe](/talksafe/nl/) knipt op de telefoon en **biedt nooit aan om te overschrijven**. Het stuk dat je kiest wordt als nieuw bestand opgeslagen en het origineel blijft precies waar het was. Er is geen vraag waarop je het verkeerde antwoord kunt geven. Inkorten en AI-ruisonderdrukking in TalkSafe werken op opnames die met TalkSafe zijn gemaakt.
 
 <figure class="shot"><img src="/assets/img/screens/before30-nl.jpg" alt="Opnamegeschiedenis in TalkSafe. Telkens als een trefwoord herkend wordt, wordt een opname met datum en tijd bewaard." width="540" height="960" loading="lazy"><figcaption>Opnamegeschiedenis. Elk bestand bevat ook de 30 seconden voordat het trefwoord herkend werd.</figcaption></figure>
 

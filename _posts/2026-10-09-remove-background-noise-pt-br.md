@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: pt-br
 permalink: /blog/pt-br/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Como fazer
 title: "Como tirar o ruído de fundo de uma gravação de voz no Android"
 description: "Trânsito, vento, um café atrás de você. Quatro jeitos de limpar uma conversa gravada — no celular enquanto grava, no celular depois, no computador ou enviando o arquivo — e quais deles dão conta do barulho da rua."
@@ -14,7 +14,7 @@ faq:
   - q: "Como tiro o ruído de fundo de uma gravação de voz no Android?"
     a: "São quatro caminhos: um gravador que reduz o ruído enquanto grava, como o Clear voice no app Gravador do Google na série Pixel 9; um app que limpa o arquivo depois, no celular, como a remoção de ruído com IA do TalkSafe; um programa de computador, como o efeito Redução de Ruído do Audacity; ou um serviço web para o qual você envia o arquivo, como o Adobe Podcast Enhance Speech."
   - q: "Existe um app de Android que tira o ruído de fundo de uma gravação no próprio celular?"
-    a: "O TalkSafe tem remoção de ruído com IA. Aplicada a uma gravação já feita ou a um trecho cortado, ela tira ruídos de fundo como o da rua e deixa a conversa. O processamento acontece no aparelho, e a versão limpa é salva como arquivo novo, enquanto o original fica como estava."
+    a: "O TalkSafe tem remoção de ruído com IA. Aplicada a uma gravação já feita ou a um trecho cortado, ela tira ruídos de fundo como o da rua e deixa a conversa. O processamento acontece no aparelho, e a versão limpa é salva como arquivo novo, enquanto o original fica como estava. O corte e a remoção de ruído com IA do TalkSafe funcionam nas gravações feitas com o TalkSafe."
   - q: "O Audacity consegue tirar o barulho do trânsito?"
     a: "Não muito bem. O próprio manual do Audacity descreve o efeito Redução de Ruído como adequado para ruídos constantes, como chiado ou zumbido, e não adequado para ruídos de fundo irregulares, como trânsito ou plateia. Ele funciona a partir de um perfil de ruído tirado de um trecho sem fala."
   - q: "Tirar o ruído muda a gravação como prova?"
@@ -68,7 +68,7 @@ Vale saber duas coisas antes de usar uma para uma conversa de verdade. Primeiro,
 
 ## No celular, depois: TalkSafe
 
-O [TalkSafe](/talksafe/pt-br/) tem **remoção de ruído com IA**, que você aplica a uma gravação já feita.
+O [TalkSafe](/talksafe/pt-br/) tem **remoção de ruído com IA**, que você aplica a uma gravação já feita. O corte e a remoção de ruído com IA do TalkSafe funcionam nas gravações feitas com o TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/settings-pt-br.jpg" alt="Tela de configurações do TalkSafe: tempo de gravação automática após a detecção (10 minutos, 30 minutos, 1 hora, parada manual), idioma de detecção e backup na nuvem." width="540" height="960" loading="lazy"><figcaption>Configurações. Você escolhe quanto gravar depois de uma detecção e o idioma de detecção; ouvir e reconhecer acontece no celular, sem internet.</figcaption></figure>
 

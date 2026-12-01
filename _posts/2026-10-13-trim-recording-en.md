@@ -4,7 +4,7 @@ ref: trim-recording
 categories: en
 permalink: /blog/en/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: How-to
 title: "How to cut or trim a voice recording on Android, keeping the original"
 description: "To cut a voice recording or voice note on Android, select the part you need in the app's trim tool and save it as a new file. Whether the original survives depends on the app: how Google Recorder, Samsung Voice Recorder, Audacity and TalkSafe handle it, and why the original is the part you keep."
@@ -18,7 +18,7 @@ faq:
   - q: "Does trimming a recording delete the original?"
     a: "It depends on the app. Google Recorder saves the edit as a copy. Samsung Voice Recorder asks whether to replace the file or create a new audio file, so choosing replace overwrites the original. In TalkSafe the original is always kept and the trimmed section becomes a separate file."
   - q: "Is there an Android app that trims a recording and keeps the original automatically?"
-    a: "Yes. TalkSafe is a voice recorder for Android and iPhone whose trim function always saves the selected section as a new file, so there is no overwrite option to choose by mistake. The trimmed clip can then be cleaned with TalkSafe's on-device AI noise removal and sent through the Android or iPhone share sheet."
+    a: "Yes. TalkSafe is a voice recorder for Android and iPhone whose trim function always saves the selected section as a new file, so there is no overwrite option to choose by mistake. The trimmed clip can then be cleaned with TalkSafe's on-device AI noise removal and sent through the Android or iPhone share sheet. TalkSafe's trim and AI noise removal work on recordings made with TalkSafe."
   - q: "Can I submit only part of a recording as evidence?"
     a: "You can submit an excerpt, but keep the full original. In US federal courts, Federal Rule of Evidence 106, amended on 1 December 2023, lets the other party require that any other part of a statement be considered at the same time if fairness requires it, so the rest of the file has to exist. Courts in many countries also ask whether the recording is what you say it is, and the untouched original is what answers that."
   - q: "Can I remove background noise from just the trimmed part?"
@@ -66,7 +66,7 @@ The cost is the trip — moving the file off the phone, editing, moving it back 
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/) trims on the phone and **never offers to overwrite**. The section you select is saved as a new file and the original stays exactly where it was. There is no prompt to get wrong.
+[TalkSafe](/talksafe/) trims on the phone and **never offers to overwrite**. The section you select is saved as a new file and the original stays exactly where it was. There is no prompt to get wrong. TalkSafe's trim and AI noise removal work on recordings made with TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/before30-en.jpg" alt="TalkSafe recording history screen. Each time a keyword is detected, a recording is saved with its date and time." width="540" height="960" loading="lazy"><figcaption>Recording history. Each file includes the 30 seconds before the keyword was detected.</figcaption></figure>
 

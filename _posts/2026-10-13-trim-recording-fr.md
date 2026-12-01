@@ -4,7 +4,7 @@ ref: trim-recording
 categories: fr
 permalink: /blog/fr/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Guide
 title: "Comment couper un enregistrement audio sur Android sans perdre l'original"
 description: "Pour couper un enregistrement audio ou un mémo vocal sur Android, on sélectionne le passage voulu dans l'outil de découpe de l'application et on l'enregistre comme nouveau fichier. Que l'original survive dépend de l'application : comment l'Enregistreur de Google, l'enregistreur vocal de Samsung et TalkSafe s'y prennent, et pourquoi c'est l'original qu'on garde."
@@ -18,7 +18,7 @@ faq:
   - q: "Couper un enregistrement efface-t-il l'original ?"
     a: "Cela dépend de l'application. L'Enregistreur de Google enregistre la modification comme une copie. L'enregistreur vocal de Samsung demande s'il faut remplacer le fichier ou en créer un nouveau ; choisir remplacer écrase l'original. Dans TalkSafe, l'original est toujours conservé et le passage coupé devient un fichier à part."
   - q: "Existe-t-il une application Android qui coupe un enregistrement et garde l'original automatiquement ?"
-    a: "Oui. TalkSafe est une application d'enregistrement pour Android et iPhone dont la fonction de découpe enregistre toujours le passage choisi comme un nouveau fichier : il n'existe pas d'option d'écrasement à choisir par erreur. Le passage coupé peut ensuite être nettoyé par la suppression du bruit par IA de TalkSafe, traitée sur l'appareil, et envoyé via le menu de partage d'Android ou d'iPhone."
+    a: "Oui. TalkSafe est une application d'enregistrement pour Android et iPhone dont la fonction de découpe enregistre toujours le passage choisi comme un nouveau fichier : il n'existe pas d'option d'écrasement à choisir par erreur. Le passage coupé peut ensuite être nettoyé par la suppression du bruit par IA de TalkSafe, traitée sur l'appareil, et envoyé via le menu de partage d'Android ou d'iPhone. La découpe et la suppression du bruit par IA de TalkSafe s'appliquent aux enregistrements faits avec TalkSafe."
   - q: "Puis-je ne produire qu'une partie de l'enregistrement en justice ?"
     a: "On peut produire un extrait, mais il faut garder l'original complet. En France, l'assemblée plénière de la Cour de cassation a admis le 22 décembre 2023 qu'une preuve obtenue de façon déloyale peut être recevable au civil si elle est indispensable à l'exercice d'un droit et que l'atteinte est proportionnée. Cela ne dispense pas de prouver que le fichier est authentique et complet, et c'est l'original qui le montre. Enregistrer des paroles privées sans consentement reste puni par l'article 226-1 du Code pénal, même pour un participant."
   - q: "Puis-je retirer le bruit de fond seulement du passage coupé ?"
@@ -66,7 +66,7 @@ Le prix, c'est le trajet : sortir le fichier du téléphone, le modifier, le rem
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/fr/) coupe sur le téléphone et **ne propose jamais d'écraser**. Le passage choisi est enregistré comme un nouveau fichier et l'original reste exactement où il était. Il n'y a aucune question à laquelle mal répondre.
+[TalkSafe](/talksafe/fr/) coupe sur le téléphone et **ne propose jamais d'écraser**. Le passage choisi est enregistré comme un nouveau fichier et l'original reste exactement où il était. Il n'y a aucune question à laquelle mal répondre. La découpe et la suppression du bruit par IA de TalkSafe s'appliquent aux enregistrements faits avec TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/before30-fr.jpg" alt="Écran de l'historique des enregistrements de TalkSafe. Chaque fois qu'un mot-clé est détecté, un enregistrement est sauvegardé avec la date et l'heure." width="540" height="960" loading="lazy"><figcaption>Historique des enregistrements. Chaque fichier contient aussi les 30 secondes qui précèdent la détection du mot-clé.</figcaption></figure>
 

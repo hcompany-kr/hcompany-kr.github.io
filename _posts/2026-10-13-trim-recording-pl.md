@@ -4,7 +4,7 @@ ref: trim-recording
 categories: pl
 permalink: /blog/pl/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Poradnik
 title: "Jak przyciąć nagranie głosu na Androidzie i nie stracić oryginału"
 description: "Skrócenie długiego nagrania do dwóch minut, które się liczą, zajmuje kilka sekund. Czy pełny plik przetrwa cięcie, zależy od aplikacji. Jak robią to najpopularniejsze aplikacje i dlaczego zachowuje się oryginał."
@@ -18,7 +18,7 @@ faq:
   - q: "Czy przycięcie nagrania usuwa oryginał?"
     a: "To zależy od aplikacji. Dyktafon Google zapisuje edycję jako kopię. Dyktafon Samsunga pyta, czy zastąpić plik, czy utworzyć nowy; wybór zastąpienia nadpisuje oryginał. W TalkSafe oryginał zawsze zostaje, a wycięty fragment staje się osobnym plikiem."
   - q: "Czy jest aplikacja na Androida, która przycina nagranie i automatycznie zachowuje oryginał?"
-    a: "Tak. TalkSafe to aplikacja do nagrywania na Androida i iPhone'a, której funkcja wycinania zawsze zapisuje wybrany fragment jako nowy plik, więc nie ma opcji nadpisania, którą można wybrać przez pomyłkę. Do wyciętego fragmentu można zastosować usuwanie szumów z AI w TalkSafe, przetwarzane na urządzeniu, i wysłać go przez menu udostępniania Androida lub iPhone'a."
+    a: "Tak. TalkSafe to aplikacja do nagrywania na Androida i iPhone'a, której funkcja wycinania zawsze zapisuje wybrany fragment jako nowy plik, więc nie ma opcji nadpisania, którą można wybrać przez pomyłkę. Do wyciętego fragmentu można zastosować usuwanie szumów z AI w TalkSafe, przetwarzane na urządzeniu, i wysłać go przez menu udostępniania Androida lub iPhone'a. Wycinanie i usuwanie szumów z AI w TalkSafe działają na nagraniach zrobionych w TalkSafe."
   - q: "Czy mogę złożyć jako dowód tylko część nagrania?"
     a: "Możesz złożyć fragment, ale zachowaj pełny oryginał. Sąd Najwyższy uznawał nagrania dokonane bez wiedzy rozmówcy za dowód w sprawach cywilnych, jeśli nie podważono skutecznie ich autentyczności. Gdy druga strona ją podważa, to właśnie nietknięty oryginał pozwala wykazać, że fragment jest zwykłym wycinkiem."
   - q: "Czy mogę usunąć hałas w tle tylko z wyciętego fragmentu?"
@@ -66,7 +66,7 @@ Ceną jest droga: przenieść plik z telefonu, edytować, w razie potrzeby przen
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/pl/) przycina na telefonie i **nigdy nie proponuje nadpisania**. Wybrany fragment zapisuje się jako nowy plik, a oryginał zostaje dokładnie tam, gdzie był. Nie ma pytania, na które można źle odpowiedzieć.
+[TalkSafe](/talksafe/pl/) przycina na telefonie i **nigdy nie proponuje nadpisania**. Wybrany fragment zapisuje się jako nowy plik, a oryginał zostaje dokładnie tam, gdzie był. Nie ma pytania, na które można źle odpowiedzieć. Wycinanie i usuwanie szumów z AI w TalkSafe działają na nagraniach zrobionych w TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/before30-pl.jpg" alt="Historia nagrań w TalkSafe. Za każdym razem, gdy zostanie wykryte słowo kluczowe, nagranie zapisuje się z datą i godziną." width="540" height="960" loading="lazy"><figcaption>Historia nagrań. Każdy plik zawiera też 30 sekund sprzed wykrycia słowa kluczowego.</figcaption></figure>
 

@@ -4,7 +4,7 @@ ref: trim-recording
 categories: pt-br
 permalink: /blog/pt-br/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Guia
 title: "Como cortar uma gravação de voz no Android sem perder o original"
 description: "Reduzir uma gravação longa aos dois minutos que importam leva segundos. Se o arquivo completo sobrevive ao corte depende do app. Como os mais usados fazem isso, e por que o original é o que se guarda."
@@ -18,7 +18,7 @@ faq:
   - q: "Cortar uma gravação apaga o original?"
     a: "Depende do app. O Gravador do Google salva a edição como cópia. O gravador de voz da Samsung pergunta se você quer substituir o arquivo ou criar um novo; escolher substituir sobrescreve o original. No TalkSafe o original sempre fica e o trecho cortado vira um arquivo separado."
   - q: "Existe um app Android que corta uma gravação e guarda o original automaticamente?"
-    a: "Sim. O TalkSafe é um app de gravação de voz para Android e iPhone cuja função de corte sempre salva o trecho escolhido como um arquivo novo, então não existe uma opção de sobrescrever para escolher por engano. No trecho cortado dá para aplicar a remoção de ruído com IA do TalkSafe, processada no aparelho, e enviá-lo pelo menu de compartilhamento do Android ou do iPhone."
+    a: "Sim. O TalkSafe é um app de gravação de voz para Android e iPhone cuja função de corte sempre salva o trecho escolhido como um arquivo novo, então não existe uma opção de sobrescrever para escolher por engano. No trecho cortado dá para aplicar a remoção de ruído com IA do TalkSafe, processada no aparelho, e enviá-lo pelo menu de compartilhamento do Android ou do iPhone. O corte e a remoção de ruído com IA do TalkSafe funcionam nas gravações feitas com o TalkSafe."
   - q: "Posso apresentar só uma parte da gravação como prova?"
     a: "Pode apresentar um trecho, mas guarde o original completo. No Brasil, o STF fixou em 2009, no Tema 237 de repercussão geral (RE 583.937), que é lícita a prova consistente em gravação ambiental realizada por um dos interlocutores sem o conhecimento do outro. Ser lícita não dispensa mostrar que o arquivo é autêntico e completo, e é o original que mostra isso. Em Portugal é diferente: o artigo 199.º do Código Penal pune gravar sem consentimento e também usar a gravação sem consentimento."
   - q: "Dá para tirar o ruído de fundo só do trecho cortado?"
@@ -66,7 +66,7 @@ O preço é o caminho: tirar o arquivo do celular, editar, devolver se precisar 
 
 ## TalkSafe
 
-O [TalkSafe](/talksafe/pt-br/) corta no celular e **nunca oferece sobrescrever**. O trecho que você escolhe é salvo como um arquivo novo e o original fica exatamente onde estava. Não há aviso em que errar.
+O [TalkSafe](/talksafe/pt-br/) corta no celular e **nunca oferece sobrescrever**. O trecho que você escolhe é salvo como um arquivo novo e o original fica exatamente onde estava. Não há aviso em que errar. O corte e a remoção de ruído com IA do TalkSafe funcionam nas gravações feitas com o TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/before30-pt-br.jpg" alt="Tela do histórico de gravações do TalkSafe. Cada vez que uma palavra-chave é detectada, uma gravação é salva com data e hora." width="540" height="960" loading="lazy"><figcaption>Histórico de gravações. Cada arquivo inclui os 30 segundos anteriores à detecção da palavra-chave.</figcaption></figure>
 

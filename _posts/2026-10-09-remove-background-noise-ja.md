@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: ja
 permalink: /blog/ja/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: 使い方
 title: "録音の雑音を消す方法、Androidでできる4つのやり方"
 description: "車の音、風、カフェのざわめき。録音した会話を整える4つの方法 — 録音しながらスマホで、録音後にスマホで、パソコンで、アップロードして — と、そのうち街の雑音を扱えるもの。"
@@ -14,7 +14,7 @@ faq:
   - q: "Androidで録音の雑音を消すにはどうすればいいですか。"
     a: "方法は4つあります。Pixel 9シリーズのGoogleレコーダーのClear voiceのように録音しながら雑音を減らす録音アプリ、TalkSafeのAIノイズ除去のように録音し終えたファイルをスマホで整えるアプリ、Audacityのノイズ低減のようなパソコンのソフト、そしてAdobe Podcast Enhance Speechのようにファイルをアップロードして処理するウェブサービスです。"
   - q: "スマホの中だけで録音の雑音を消せるAndroidアプリはありますか。"
-    a: "TalkSafeにAIノイズ除去の機能があります。録音し終えたファイルや切り取ったファイルに使うと、街の音のような雑音を取り除いて会話を残します。処理は端末内で行われ、元のファイルはそのまま、整えたファイルが新しく保存されます。"
+    a: "TalkSafeにAIノイズ除去の機能があります。録音し終えたファイルや切り取ったファイルに使うと、街の音のような雑音を取り除いて会話を残します。処理は端末内で行われ、元のファイルはそのまま、整えたファイルが新しく保存されます。TalkSafeの切り取りとAIノイズ除去は、TalkSafeで録音したファイルに使えます。"
   - q: "Audacityで車の音は消せますか。"
     a: "うまくいきません。Audacityの公式マニュアルは、ノイズ低減エフェクトをヒスノイズやハム音のような一定の雑音向けとし、交通の音や観客の声のような不規則な背景雑音には適さないと説明しています。声のない区間からノイズプロファイルを取る方式です。"
   - q: "雑音を消すと、証拠として問題になりますか。"
@@ -68,7 +68,7 @@ Audacityは無料で、**ノイズ低減（Noise Reduction）**エフェクト�
 
 ## 録音後にスマホで：TalkSafe
 
-[TalkSafe](/talksafe/ja/)には、録音し終えたファイルに使う**AIノイズ除去**があります。
+[TalkSafe](/talksafe/ja/)には、録音し終えたファイルに使う**AIノイズ除去**があります。TalkSafeの切り取りとAIノイズ除去は、TalkSafeで録音したファイルに使えます。
 
 <figure class="shot"><img src="/assets/img/screens/settings-ja.jpg" alt="TalkSafeの設定画面。キーワード検知後の自動録音時間（10分、30分、1時間、手動停止）、検知言語、クラウドバックアップの項目があります。" width="540" height="960" loading="lazy"><figcaption>設定画面。検知後に録音する時間と検知言語を選べます。聞き取りと認識はインターネットを使わずスマートフォンの中で行われます。</figcaption></figure>
 

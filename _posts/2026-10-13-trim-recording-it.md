@@ -4,7 +4,7 @@ ref: trim-recording
 categories: it
 permalink: /blog/it/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Guida
 title: "Come tagliare una registrazione vocale su Android senza perdere l'originale"
 description: "Ridurre una registrazione lunga ai due minuti che contano richiede pochi secondi. Che il file completo sopravviva al taglio dipende dall'app. Come lo gestiscono le più usate, e perché l'originale è la parte da tenere."
@@ -18,7 +18,7 @@ faq:
   - q: "Tagliare una registrazione cancella l'originale?"
     a: "Dipende dall'app. Il Registratore di Google salva la modifica come copia. Il registratore vocale di Samsung chiede se sostituire il file o crearne uno nuovo, quindi scegliere sostituisci sovrascrive l'originale. In TalkSafe l'originale resta sempre e il tratto tagliato diventa un file separato."
   - q: "Esiste un'app Android che taglia una registrazione e conserva l'originale in automatico?"
-    a: "Sì. TalkSafe è un registratore vocale per Android e iPhone la cui funzione di taglio salva sempre il tratto scelto come nuovo file, quindi non esiste un'opzione di sovrascrittura da scegliere per sbaglio. Al tratto tagliato si può applicare la rimozione del rumore con IA di TalkSafe, elaborata sul dispositivo, e inviarlo con il menu di condivisione di Android o iPhone."
+    a: "Sì. TalkSafe è un registratore vocale per Android e iPhone la cui funzione di taglio salva sempre il tratto scelto come nuovo file, quindi non esiste un'opzione di sovrascrittura da scegliere per sbaglio. Al tratto tagliato si può applicare la rimozione del rumore con IA di TalkSafe, elaborata sul dispositivo, e inviarlo con il menu di condivisione di Android o iPhone. Il ritaglio e la rimozione del rumore con IA di TalkSafe funzionano sulle registrazioni fatte con TalkSafe."
   - q: "Posso depositare solo una parte della registrazione come prova?"
     a: "Puoi depositare un estratto, ma conserva l'originale completo. In sede civile la registrazione rientra tra le riproduzioni meccaniche dell'articolo 2712 del codice civile, che fanno piena prova se la parte contro cui sono prodotte non ne disconosce la conformità ai fatti. Se la conformità viene disconosciuta, la questione diventa l'integrità del file, e a dimostrarla serve l'originale."
   - q: "Posso togliere il rumore di fondo solo dal tratto tagliato?"
@@ -66,7 +66,7 @@ Il prezzo è il viaggio: portare il file fuori dal telefono, modificarlo e ripor
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/it/) taglia sul telefono e **non offre mai di sovrascrivere**. Il tratto che scegli viene salvato come nuovo file e l'originale resta esattamente dov'era. Non c'è nessun messaggio in cui sbagliare.
+[TalkSafe](/talksafe/it/) taglia sul telefono e **non offre mai di sovrascrivere**. Il tratto che scegli viene salvato come nuovo file e l'originale resta esattamente dov'era. Non c'è nessun messaggio in cui sbagliare. Il ritaglio e la rimozione del rumore con IA di TalkSafe funzionano sulle registrazioni fatte con TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/before30-it.jpg" alt="Schermata dello storico delle registrazioni di TalkSafe. Ogni volta che viene rilevata una parola chiave si salva una registrazione con data e ora." width="540" height="960" loading="lazy"><figcaption>Storico delle registrazioni. Ogni file contiene anche i 30 secondi precedenti al rilevamento della parola chiave.</figcaption></figure>
 

@@ -4,7 +4,7 @@ ref: trim-recording
 categories: tr
 permalink: /blog/tr/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-01
 eyebrow: Rehber
 title: "Android'de bir ses kaydı orijinali kaybetmeden nasıl kırpılır"
 description: "Uzun bir kaydı önemli olan iki dakikaya indirmek saniyeler sürer. Tam dosyanın kesimden sağ çıkıp çıkmadığı uygulamaya bağlıdır. Yaygın uygulamalar bunu nasıl yapıyor, ve neden saklanan şey orijinaldir."
@@ -18,7 +18,7 @@ faq:
   - q: "Bir kaydı kırpmak orijinali siler mi?"
     a: "Uygulamaya bağlıdır. Google'ın Kaydedici uygulaması düzenlemeyi kopya olarak kaydeder. Samsung'un Ses Kaydedici uygulaması dosyayı değiştirmek mi yoksa yeni dosya oluşturmak mı istediğinizi sorar; değiştir seçilirse orijinalin üzerine yazılır. TalkSafe'te orijinal her zaman korunur ve kırpılan bölüm ayrı bir dosya olur."
   - q: "Kaydı kırpıp orijinali otomatik olarak koruyan bir Android uygulaması var mı?"
-    a: "Evet. TalkSafe, kırpma özelliği seçilen bölümü her zaman yeni bir dosya olarak kaydeden Android ve iPhone için bir ses kayıt uygulamasıdır; yanlışlıkla seçilebilecek bir üzerine yazma seçeneği yoktur. Kırpılan bölüme TalkSafe'in cihaz üzerinde çalışan yapay zekâ gürültü giderme özelliği uygulanabilir ve Android veya iPhone paylaşım menüsüyle gönderilebilir."
+    a: "Evet. TalkSafe, kırpma özelliği seçilen bölümü her zaman yeni bir dosya olarak kaydeden Android ve iPhone için bir ses kayıt uygulamasıdır; yanlışlıkla seçilebilecek bir üzerine yazma seçeneği yoktur. Kırpılan bölüme TalkSafe'in cihaz üzerinde çalışan yapay zekâ gürültü giderme özelliği uygulanabilir ve Android veya iPhone paylaşım menüsüyle gönderilebilir. TalkSafe'in kırpma ve yapay zekâ ile gürültü giderme özellikleri TalkSafe ile yapılan kayıtlarda çalışır."
   - q: "Bir kaydı kırpmak, kaydın hukuka uygun olup olmadığını değiştirir mi?"
     a: "Hayır. Türk Ceza Kanunu'nun 133. maddesinin 2. fıkrasına göre katıldığınız aleni olmayan bir söyleşiyi diğer konuşanların rızası olmadan ses alma cihazıyla kaydetmek altı aydan iki yıla kadar hapis veya adli para cezası gerektiren bir suçtur ve 3. fıkra bu verilerin hukuka aykırı olarak ifşasını cezalandırır. Kesmek bunu değiştirmez. Kaydın hukuka uygun olduğu durumlarda ilgili bölümü sunun, tam orijinali saklayın."
   - q: "Gürültüyü yalnızca kırpılan bölümden giderebilir miyim?"
@@ -66,7 +66,7 @@ Bedeli yolculuktur: dosyayı telefondan çıkarmak, düzenlemek, gerekirse geri 
 
 ## TalkSafe
 
-[TalkSafe](/talksafe/tr/) telefonda kırpar ve **üzerine yazmayı hiç önermez**. Seçtiğiniz bölüm yeni bir dosya olarak kaydedilir ve orijinal tam olarak bulunduğu yerde kalır. Yanlış cevaplanacak bir soru yoktur.
+[TalkSafe](/talksafe/tr/) telefonda kırpar ve **üzerine yazmayı hiç önermez**. Seçtiğiniz bölüm yeni bir dosya olarak kaydedilir ve orijinal tam olarak bulunduğu yerde kalır. Yanlış cevaplanacak bir soru yoktur. TalkSafe'in kırpma ve yapay zekâ ile gürültü giderme özellikleri TalkSafe ile yapılan kayıtlarda çalışır.
 
 <figure class="shot"><img src="/assets/img/screens/before30-tr.jpg" alt="TalkSafe kayıt geçmişi ekranı. Bir anahtar kelime her algılandığında kayıt tarih ve saatiyle saklanır." width="540" height="960" loading="lazy"><figcaption>Kayıt geçmişi. Her dosyada anahtar kelime algılanmadan önceki 30 saniye de bulunur.</figcaption></figure>
 

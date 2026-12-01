@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: de
 permalink: /blog/de/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Anleitung
 title: "Hintergrundgeräusche aus einer Sprachaufnahme entfernen – so geht es auf Android"
 description: "Verkehr, Wind, ein Café im Rücken. Vier Wege, ein aufgenommenes Gespräch zu bereinigen – auf dem Telefon beim Aufnehmen, auf dem Telefon danach, am Computer oder per Upload – und welche davon mit Straßenlärm umgehen."
@@ -14,7 +14,7 @@ faq:
   - q: "Wie entferne ich Hintergrundgeräusche aus einer Sprachaufnahme auf Android?"
     a: "Es gibt vier Wege: eine Aufnahme-App, die schon beim Aufnehmen Geräusche reduziert, etwa Clear voice in Googles Rekorder-App auf der Pixel-9-Serie; eine App, die die Datei danach auf dem Telefon bereinigt, etwa die KI-Rauschentfernung von TalkSafe; Software am Computer wie der Effekt Rauschverminderung in Audacity; oder ein Webdienst, auf den man die Datei hochlädt, etwa Adobe Podcast Enhance Speech."
   - q: "Gibt es eine Android-App, die Hintergrundgeräusche direkt auf dem Telefon aus einer Aufnahme entfernt?"
-    a: "TalkSafe hat eine KI-Rauschentfernung. Auf eine fertige Aufnahme oder einen ausgeschnittenen Abschnitt angewendet, entfernt sie Hintergrundgeräusche wie Straßenlärm und lässt das Gespräch übrig. Die Verarbeitung erfolgt auf dem Gerät, und die bereinigte Fassung wird als neue Datei gespeichert, während das Original unverändert bleibt."
+    a: "TalkSafe hat eine KI-Rauschentfernung. Auf eine fertige Aufnahme oder einen ausgeschnittenen Abschnitt angewendet, entfernt sie Hintergrundgeräusche wie Straßenlärm und lässt das Gespräch übrig. Die Verarbeitung erfolgt auf dem Gerät, und die bereinigte Fassung wird als neue Datei gespeichert, während das Original unverändert bleibt. Kürzen und KI-Rauschentfernung in TalkSafe funktionieren mit Aufnahmen, die mit TalkSafe gemacht wurden."
   - q: "Kann Audacity Verkehrslärm entfernen?"
     a: "Nicht gut. Das Handbuch von Audacity beschreibt den Effekt Rauschverminderung als geeignet für gleichmäßige Geräusche wie Rauschen oder Brummen und als nicht geeignet für unregelmäßige Hintergrundgeräusche wie Verkehr oder Publikum. Er arbeitet mit einem Rauschprofil aus einem Abschnitt ohne Sprache."
   - q: "Verändert die Rauschentfernung die Aufnahme als Beweis?"
@@ -68,7 +68,7 @@ Zwei Dinge sollte man wissen, bevor man so einen Dienst für ein echtes Gespräc
 
 ## Auf dem Telefon, danach: TalkSafe
 
-[TalkSafe](/talksafe/de/) hat eine **KI-Rauschentfernung**, die man auf eine fertige Aufnahme anwendet.
+[TalkSafe](/talksafe/de/) hat eine **KI-Rauschentfernung**, die man auf eine fertige Aufnahme anwendet. Kürzen und KI-Rauschentfernung in TalkSafe funktionieren mit Aufnahmen, die mit TalkSafe gemacht wurden.
 
 <figure class="shot"><img src="/assets/img/screens/settings-de.jpg" alt="Einstellungen in TalkSafe: automatische Aufnahmedauer nach erkanntem Schlüsselwort (10 Minuten, 30 Minuten, 1 Stunde, manuell beenden), Erkennungssprache und Cloud-Sicherung." width="540" height="960" loading="lazy"><figcaption>Einstellungen. Wählbar sind die Aufnahmedauer nach einer Erkennung und die Erkennungssprache; Zuhören und Erkennen laufen auf dem Handy, ohne Internet.</figcaption></figure>
 

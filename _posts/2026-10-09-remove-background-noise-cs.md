@@ -4,7 +4,7 @@ ref: remove-background-noise
 categories: cs
 permalink: /blog/cs/remove-background-noise/
 date: 2026-10-09
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-01
 eyebrow: Návod
 title: "Jak odstranit hluk v pozadí z hlasové nahrávky na Androidu"
 description: "Doprava, vítr, kavárna za zády. Čtyři způsoby, jak vyčistit nahraný rozhovor — v telefonu během nahrávání, v telefonu potom, v počítači, nebo nahráním na web — a které z nich si poradí s hlukem ulice."
@@ -14,7 +14,7 @@ faq:
   - q: "Jak odstranit hluk v pozadí z hlasové nahrávky na Androidu?"
     a: "Cesty jsou čtyři: aplikace, která hluk snižuje už při nahrávání, jako Clear voice v aplikaci Záznamník od Googlu na řadě Pixel 9; aplikace, která soubor vyčistí potom v telefonu, jako odstranění šumu pomocí AI v TalkSafe; program do počítače, jako efekt Redukce šumu v Audacity; nebo webová služba, na kterou soubor nahrajete, jako Adobe Podcast Enhance Speech."
   - q: "Existuje aplikace pro Android, která odstraní hluk v pozadí z nahrávky přímo v telefonu?"
-    a: "TalkSafe má odstranění šumu pomocí AI. Použité na hotovou nahrávku nebo vystřižený úsek odstraní hluk v pozadí, například z ulice, a ponechá rozhovor. Zpracování probíhá v zařízení a vyčištěná verze se uloží jako nový soubor, zatímco originál zůstane beze změny."
+    a: "TalkSafe má odstranění šumu pomocí AI. Použité na hotovou nahrávku nebo vystřižený úsek odstraní hluk v pozadí, například z ulice, a ponechá rozhovor. Zpracování probíhá v zařízení a vyčištěná verze se uloží jako nový soubor, zatímco originál zůstane beze změny. Vystřižení a odstranění šumu pomocí AI v TalkSafe fungují u nahrávek pořízených v TalkSafe."
   - q: "Umí Audacity odstranit hluk dopravy?"
     a: "Moc ne. Příručka Audacity popisuje efekt Redukce šumu jako vhodný pro stálý šum, jako je syčení nebo bručení, a nevhodný pro nepravidelný hluk v pozadí, jako je doprava nebo publikum. Pracuje s profilem šumu z úseku bez řeči."
   - q: "Mění odstranění šumu nahrávku jako důkaz?"
@@ -68,7 +68,7 @@ Než nějakou použijete na skutečný rozhovor, vyplatí se vědět dvě věci.
 
 ## V telefonu, potom: TalkSafe
 
-[TalkSafe](/talksafe/cs/) má **odstranění šumu pomocí AI**, které použijete na už pořízenou nahrávku.
+[TalkSafe](/talksafe/cs/) má **odstranění šumu pomocí AI**, které použijete na už pořízenou nahrávku. Vystřižení a odstranění šumu pomocí AI v TalkSafe fungují u nahrávek pořízených v TalkSafe.
 
 <figure class="shot"><img src="/assets/img/screens/settings-cs.jpg" alt="Nastavení TalkSafe: doba automatického nahrávání po rozpoznání slova (10 minut, 30 minut, 1 hodina, ruční ukončení), jazyk rozpoznávání a zálohování do cloudu." width="540" height="960" loading="lazy"><figcaption>Nastavení. Zvolíte, jak dlouho nahrávat po rozpoznání, a jazyk rozpoznávání; poslech a rozpoznávání probíhá v telefonu, bez internetu.</figcaption></figure>
 
