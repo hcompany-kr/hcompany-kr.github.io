@@ -4,7 +4,7 @@ ref: recover-deleted-recording
 categories: en
 permalink: /blog/en/recover-deleted-recording/
 date: 2026-11-21
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: How-to
 title: "How to recover deleted voice recordings on Android: where to look first"
 description: "Whether a deleted voice recording can come back depends on the recorder app. Samsung Voice Recorder moves it to the Recycle bin; Google Recorder on Pixel has no trash, but a copy for other apps may still be there. Where to find copies you sent, and how TalkSafe's cloud backup keeps the next one from being lost."
@@ -85,5 +85,7 @@ This leaves one lesson. Recovery mostly comes down to **whether a copy existed s
 Other things to take care of after recording, including why the original's name and date should stay as they are, are in [What to do with a recording, and what not to do with it](/blog/en/after-recording/). To keep only the part you need, [How to cut or trim a voice recording on Android, keeping the original](/blog/en/trim-recording/) saves it as a new file and leaves the original in place.
 
 Switching between Android and iPhone? How to take your recordings with you is in [How to move voice recordings between Android and iPhone when you switch phones](/blog/en/transfer-recordings/).
+
+Where each app stores recordings on the phone is in [Where are voice recordings stored on Android? Finding them on Galaxy and Pixel](/blog/en/recording-location/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Other apps' features are described from their official help at the time of writing and may change. We make the recording app TalkSafe.</p>

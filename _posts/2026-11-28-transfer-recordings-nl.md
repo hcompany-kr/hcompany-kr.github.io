@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: nl
 permalink: /blog/nl/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Handleiding
 title: "Spraakopnames overzetten tussen Android en iPhone als je van telefoon wisselt"
 description: "Als je van Android naar iPhone of van iPhone naar Android overstapt, wordt vóór het inleveren van je oude telefoon beslist of je opnames meegaan. Wat Apples Zet over naar iOS, Samsung Smart Switch en de back-up van de Pixel-Recorder meenemen, de zekerste manier en de cloudback-up van TalkSafe die je met hetzelfde Google-account terugzet."
@@ -77,6 +78,8 @@ Geen van deze hulppagina's zegt of **opnames die in een opname-app zijn bewaard*
 **De back-up gaat niet automatisch; je start hem zelf.** Op de nieuwe telefoon komt dus wat je op de oude hebt geback-upt. Heb je besloten over te stappen, dan kun je de opnames die je nodig hebt in de cloud zetten voordat je de oude telefoon inlevert. Op de nieuwe installeer je TalkSafe en log je in met hetzelfde Google-account.
 
 Dezelfde back-up helpt ook als een telefoon kwijtraakt of een opname per ongeluk wordt gewist; dat staat in [Een verwijderde spraakopname terugzetten op Android: waar je eerst kijkt](/blog/nl/recover-deleted-recording/).
+
+Waar elke app opnames op de telefoon bewaart, staat in [Waar worden spraakopnames op Android opgeslagen? Zo vind je ze op Galaxy en Pixel](/blog/nl/recording-location/).
 
 ## De dag dat je de nieuwe telefoon aanzet
 

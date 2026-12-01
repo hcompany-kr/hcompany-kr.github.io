@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: pt-br
 permalink: /blog/pt-br/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Guia
 title: "Como passar gravações de voz entre Android e iPhone ao trocar de celular"
 description: "Ao trocar de Android para iPhone ou de iPhone para Android, se as gravações vão junto é algo que se decide antes de entregar o celular antigo. O que o Transferir para iOS da Apple, o Smart Switch da Samsung e o backup do Gravador do Pixel levam, o jeito mais seguro de passar as gravações e o backup na nuvem do TalkSafe, restaurado com a mesma conta do Google."
@@ -77,6 +78,8 @@ O [TalkSafe](/talksafe/pt-br/) é um app de gravação de voz para Android e iPh
 **O backup não é automático: é você quem faz.** Então o que passa para o celular novo é o que você salvou no antigo. Decidida a troca, uma opção é salvar na nuvem as gravações que você precisa antes de entregar o celular antigo. No novo, instale o TalkSafe e entre com a mesma conta do Google.
 
 O mesmo backup serve se o celular for perdido ou uma gravação for apagada sem querer; isso está em [Como recuperar gravação de voz apagada do celular: onde olhar primeiro no Android](/blog/pt-br/recover-deleted-recording/).
+
+Onde cada app guarda as gravações no celular está em [Onde ficam as gravações de voz no Android? Como encontrá-las no Galaxy e no Pixel](/blog/pt-br/recording-location/).
 
 ## O dia em que você liga o celular novo
 

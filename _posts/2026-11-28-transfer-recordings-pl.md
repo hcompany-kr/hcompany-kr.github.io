@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: pl
 permalink: /blog/pl/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Poradnik
 title: "Jak przenieść nagrania głosowe między Androidem a iPhone’em przy zmianie telefonu"
 description: "Przy przesiadce z Androida na iPhone'a albo z iPhone'a na Androida to, czy nagrania przejdą, rozstrzyga się, zanim oddasz stary telefon. Co przenoszą Przenieś do iOS od Apple, Samsung Smart Switch i kopia Dyktafonu Pixela, najpewniejszy sposób oraz kopia w chmurze TalkSafe przywracana tym samym kontem Google."
@@ -77,6 +78,8 @@ Przy zmianie systemu najpewniej jest **najpierw wysłać pliki nagrań poza star
 **Kopia nie powstaje automatycznie, trzeba ją wykonać samodzielnie.** Na nowy telefon trafia więc to, co zapisałeś w chmurze na starym. Gdy już zdecydujesz się na zmianę, możesz zapisać w chmurze potrzebne nagrania, zanim oddasz stary telefon. Na nowym zainstaluj TalkSafe i zaloguj się tym samym kontem Google.
 
 Ta sama kopia przydaje się też, gdy telefon zginie albo nagranie zostanie usunięte przez pomyłkę; opisujemy to w [Jak odzyskać usunięte nagranie z dyktafonu w telefonie: gdzie najpierw szukać na Androidzie](/blog/pl/recover-deleted-recording/).
+
+Gdzie każda aplikacja zapisuje nagrania w telefonie, opisaliśmy w [Gdzie zapisują się nagrania głosowe na Androidzie? Jak je znaleźć na Galaxy i Pixelu](/blog/pl/recording-location/).
 
 ## Dzień, w którym włączasz nowy telefon
 

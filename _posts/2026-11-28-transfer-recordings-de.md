@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: de
 permalink: /blog/de/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Anleitung
 title: "Sprachaufnahmen beim Wechsel zwischen Android und iPhone mitnehmen"
 description: "Wer von Android zu iPhone oder von iPhone zu Android wechselt: Ob die Aufnahmen mitkommen, entscheidet sich vor der Abgabe des alten Handys. Was Apples „Auf iOS übertragen“, Samsung Smart Switch und das Backup des Pixel-Rekorders mitnehmen, der sicherste Weg und das TalkSafe-Cloud-Backup, das sich mit demselben Google-Konto wiederherstellen lässt."
@@ -77,6 +78,8 @@ Keine dieser Hilfeseiten sagt, ob **Aufnahmen, die in einer Aufnahme-App gespeic
 **Das Backup läuft nicht automatisch, Sie starten es selbst.** Auf das neue Handy kommt also, was Sie auf dem alten gesichert haben. Steht der Wechsel fest, können Sie die Aufnahmen, die Sie brauchen, vor der Abgabe des alten Handys in der Cloud sichern. Auf dem neuen Handy installieren Sie TalkSafe und melden sich mit demselben Google-Konto an.
 
 Dasselbe Backup hilft, wenn ein Handy verloren geht oder eine Aufnahme versehentlich gelöscht wird; das steht in [Gelöschte Sprachaufnahme wiederherstellen: wo man auf Android zuerst nachsieht](/blog/de/recover-deleted-recording/).
+
+Wo jede App Aufnahmen auf dem Handy speichert, steht in [Wo werden Sprachaufnahmen auf Android gespeichert? So finden Sie sie auf Galaxy und Pixel](/blog/de/recording-location/).
 
 ## Der Tag, an dem Sie das neue Handy einschalten
 

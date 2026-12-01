@@ -4,7 +4,7 @@ ref: recover-deleted-recording
 categories: ja
 permalink: /blog/ja/recover-deleted-recording/
 date: 2026-11-21
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: 使い方
 title: "削除した録音を復元する方法：Androidでまず確認する場所"
 description: "誤って削除した録音が戻るかどうかは、録音アプリによって違います。Galaxyのボイスレコーダーはごみ箱から復元でき、PixelのGoogleレコーダーはごみ箱がないものの、ほかのアプリ用のコピーが残っていることがあります。メールやメッセージで送ったコピーの探し方と、次は失わないためのTalkSafeのクラウドバックアップまでまとめました。"
@@ -85,5 +85,7 @@ Samsungのごみ箱にも、Pixelの公開コピーにも、送った先にも�
 録音したあとに気をつけること、原本のファイル名や日付を変えない理由は[録音したあとにすべきことと、してはいけないこと](/blog/ja/after-recording/)にまとめています。必要な部分だけ別に残すなら、原本を残して新しいファイルに保存する[録音の切り取り方：Androidで必要な部分だけ切り取り、原本は残す方法](/blog/ja/trim-recording/)もあわせてどうぞ。
 
 AndroidとiPhoneの間で機種変更するときの録音の移し方は[AndroidとiPhoneの機種変更で録音ファイルを移す方法](/blog/ja/transfer-recordings/)にまとめました。
+
+録音ファイルがスマホのどこに保存されるかは、アプリ別に[Androidの録音ファイルの保存先：GalaxyとPixelで探す方法](/blog/ja/recording-location/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">ほかのアプリの機能は執筆時点の公式案内に基づいており、変わることがあります。私たちは録音アプリTalkSafeを作っています。</p>

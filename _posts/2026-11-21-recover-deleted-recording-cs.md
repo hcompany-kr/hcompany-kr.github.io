@@ -4,7 +4,7 @@ ref: recover-deleted-recording
 categories: cs
 permalink: /blog/cs/recover-deleted-recording/
 date: 2026-11-21
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Návod
 title: "Jak obnovit smazanou nahrávku na Androidu: kde hledat nejdřív"
 description: "Jestli se smazaná hlasová nahrávka vrátí, záleží na aplikaci pro nahrávání. Diktafon Samsung ji přesune do koše; Diktafon Google na Pixelu koš nemá, ale může zůstat kopie pro jiné aplikace. Kde najít kopie, které jste poslali, a jak záloha do cloudu v TalkSafe zajistí, že příští nahrávku neztratíte."
@@ -85,5 +85,7 @@ Zůstává z toho jedno ponaučení. Obnovení skoro vždy závisí na tom, **je
 Co dalšího udělat po nahrání a proč neměnit název ani datum originálu, popisujeme v [Co s nahrávkou dělat, a co s ní nedělat](/blog/cs/after-recording/). Chcete-li si nechat jen potřebnou část, [Jak na Androidu zkrátit hlasovou nahrávku a nepřijít o originál](/blog/cs/trim-recording/) ji uloží jako nový soubor a originál nechá na místě.
 
 Pokud přecházíte mezi Androidem a iPhonem, jak si nahrávky vzít s sebou, popisujeme v [Jak přenést hlasové nahrávky mezi Androidem a iPhonem při výměně telefonu](/blog/cs/transfer-recordings/).
+
+Kam která aplikace ukládá nahrávky v telefonu, popisujeme v [Kam se na Androidu ukládají hlasové nahrávky? Jak je najít na Galaxy a Pixelu](/blog/cs/recording-location/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkce jiných aplikací jsou popsány podle jejich oficiální nápovědy v době psaní a mohou se změnit. Vyvíjíme aplikaci pro nahrávání TalkSafe.</p>

@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: ja
 permalink: /blog/ja/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: 使い方
 title: "AndroidとiPhoneの機種変更で録音ファイルを移す方法"
 description: "AndroidからiPhoneへ、iPhoneからAndroidへ機種変更するとき、録音ファイルがついてくるかどうかは古いスマホを手放す前に決まります。Appleの「iOSに移行」、SamsungのSmart Switch、Pixelのレコーダーのバックアップが移すもの、いちばん確実な方法、そして同じGoogleアカウントで戻せるTalkSafeのクラウドバックアップまでまとめました。"
@@ -77,6 +78,8 @@ OSを乗り換えるときにいちばん確実なのは、**古いスマホで�
 **バックアップは自動ではなく、自分で実行します。** ですから移るのは、古いスマホでバックアップしておいた録音です。機種変更を決めたら、古いスマホを手放す前に残したい録音をクラウドにバックアップしておく方法があります。新しいスマホではTalkSafeをインストールし、同じGoogleアカウントでログインするだけです。
 
 同じバックアップは、スマホをなくしたときや誤って削除したときにも役立ちます。その場合は[削除した録音を復元する方法：Androidでまず確認する場所](/blog/ja/recover-deleted-recording/)にまとめました。
+
+録音ファイルがスマホのどこに保存されるかは、アプリ別に[Androidの録音ファイルの保存先：GalaxyとPixelで探す方法](/blog/ja/recording-location/)にまとめました。
 
 ## 新しいスマホの電源を入れる日
 

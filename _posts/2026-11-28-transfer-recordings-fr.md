@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: fr
 permalink: /blog/fr/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Guide
 title: "Comment transférer ses enregistrements vocaux entre Android et iPhone quand on change de téléphone"
 description: "Quand on passe d'Android à iPhone ou d'iPhone à Android, que les enregistrements suivent se décide avant de rendre l'ancien téléphone. Ce que transfèrent Migrer vers iOS d'Apple, Smart Switch de Samsung et la sauvegarde de l'Enregistreur Pixel, la façon la plus sûre de les déplacer, et la sauvegarde dans le cloud de TalkSafe, restaurée avec le même compte Google."
@@ -77,6 +78,8 @@ Aucune de ces aides ne dit si **les enregistrements conservés dans une applicat
 **La sauvegarde n'est pas automatique : c'est vous qui la lancez.** Ce qui passe sur le nouveau téléphone, c'est donc ce que vous avez sauvegardé depuis l'ancien. Une fois le changement décidé, une possibilité est de sauvegarder dans le cloud les enregistrements utiles avant de rendre l'ancien téléphone. Sur le nouveau, installez TalkSafe et connectez-vous avec le même compte Google.
 
 La même sauvegarde sert aussi si un téléphone est perdu ou un enregistrement supprimé par erreur ; c'est expliqué dans [Récupérer un enregistrement vocal supprimé sur Android : où chercher d'abord](/blog/fr/recover-deleted-recording/).
+
+L'endroit où chaque appli enregistre sur le téléphone est expliqué dans [Où sont enregistrés les mémos vocaux sur Android ? Les retrouver sur Galaxy et Pixel](/blog/fr/recording-location/).
 
 ## Le jour où vous allumez le nouveau téléphone
 

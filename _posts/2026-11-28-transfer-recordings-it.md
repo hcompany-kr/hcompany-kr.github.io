@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: it
 permalink: /blog/it/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Guida
 title: "Come spostare le registrazioni vocali tra Android e iPhone quando cambi telefono"
 description: "Quando passi da Android a iPhone o da iPhone ad Android, se le registrazioni ti seguono si decide prima di consegnare il telefono vecchio. Cosa trasferiscono Passa a iOS di Apple, Smart Switch di Samsung e il backup del Registratore Pixel, il modo più sicuro per spostarle e il backup sul cloud di TalkSafe che si ripristina con lo stesso account Google."
@@ -77,6 +78,8 @@ Nessuna di queste guide dice se **le registrazioni conservate dentro un'app di r
 **Il backup non è automatico: lo avvii tu.** Quindi passa al telefono nuovo ciò che hai salvato dal vecchio. Una volta deciso il cambio, una possibilità è salvare sul cloud le registrazioni che ti servono prima di consegnare il telefono vecchio. Sul nuovo, installa TalkSafe e accedi con lo stesso account Google.
 
 Lo stesso backup serve se perdi il telefono o cancelli una registrazione per errore; è spiegato in [Come recuperare registrazioni vocali cancellate su Android: dove guardare prima](/blog/it/recover-deleted-recording/).
+
+Dove ogni app salva le registrazioni sul telefono è spiegato in [Dove vengono salvate le registrazioni vocali su Android? Come trovarle su Samsung e Pixel](/blog/it/recording-location/).
 
 ## Il giorno in cui accendi il telefono nuovo
 

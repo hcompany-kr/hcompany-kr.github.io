@@ -4,7 +4,7 @@ ref: recover-deleted-recording
 categories: pl
 permalink: /blog/pl/recover-deleted-recording/
 date: 2026-11-21
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Poradnik
 title: "Jak odzyskać usunięte nagranie z dyktafonu w telefonie: gdzie najpierw szukać na Androidzie"
 description: "To, czy usunięte nagranie wróci, zależy od aplikacji do nagrywania. Dyktafon Samsunga przenosi je do kosza; Dyktafon Google na Pixelu nie ma kosza, ale może zostać kopia dla innych aplikacji. Gdzie szukać kopii, które wysłałeś, i jak kopia zapasowa w chmurze TalkSafe sprawia, że następnego nagrania nie stracisz."
@@ -85,5 +85,7 @@ Zostaje z tego jedna lekcja. Odzyskanie prawie zawsze zależy od tego, **czy prz
 Co jeszcze warto zrobić po nagraniu i dlaczego nie zmieniać nazwy ani daty oryginału, opisujemy w [Co zrobić z nagraniem, a czego z nim nie robić](/blog/pl/after-recording/). Żeby zachować tylko potrzebny fragment, [Jak przyciąć nagranie głosu na Androidzie i nie stracić oryginału](/blog/pl/trim-recording/) zapisuje go jako nowy plik i zostawia oryginał na miejscu.
 
 Jeśli zmieniasz Androida na iPhone’a lub odwrotnie, jak zabrać nagrania, opisujemy w [Jak przenieść nagrania głosowe między Androidem a iPhone’em przy zmianie telefonu](/blog/pl/transfer-recordings/).
+
+Gdzie każda aplikacja zapisuje nagrania w telefonie, opisaliśmy w [Gdzie zapisują się nagrania głosowe na Androidzie? Jak je znaleźć na Galaxy i Pixelu](/blog/pl/recording-location/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkcje innych aplikacji opisano na podstawie ich oficjalnej pomocy z chwili pisania i mogą się zmienić. Tworzymy aplikację do nagrywania TalkSafe.</p>

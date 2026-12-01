@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: tr
 permalink: /blog/tr/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: Rehber
 title: "Android ile iPhone arasında telefon değiştirirken ses kayıtlarını taşımak"
 description: "Android'den iPhone'a ya da iPhone'dan Android'e geçerken kayıtlarınızın gelip gelmeyeceği, eski telefonu teslim etmeden önce belli olur. Apple'ın iOS'a Taşı uygulaması, Samsung Smart Switch ve Pixel Kaydedici yedeğinin neleri taşıdığı, en sağlam yol ve aynı Google hesabıyla geri yüklenen TalkSafe bulut yedeklemesi."
@@ -77,6 +78,8 @@ Bu yardım sayfalarının hiçbiri **bir kayıt uygulamasının içinde saklanan
 **Yedekleme otomatik değildir; kendiniz başlatırsınız.** Yani yeni telefona gelen, eski telefonda yedeklediğiniz kayıtlardır. Telefonu değiştirmeye karar verdiyseniz, eskisini teslim etmeden önce saklamanız gereken kayıtları buluta yedeklemek bir seçenek. Yeni telefonda TalkSafe'i kurup aynı Google hesabıyla giriş yapmanız yeterli.
 
 Aynı yedek, telefon kaybolduğunda ya da bir kayıt yanlışlıkla silindiğinde de işe yarar; bu [Silinen ses kaydı geri getirme: Android'de önce nereye bakılır](/blog/tr/recover-deleted-recording/) yazısında.
+
+Her uygulamanın kayıtları telefonda nereye koyduğunu [Android'de ses kayıtları nereye kaydedilir? Galaxy ve Pixel'de bulma yolu](/blog/tr/recording-location/) yazısında anlattık.
 
 ## Yeni telefonu açtığınız gün
 

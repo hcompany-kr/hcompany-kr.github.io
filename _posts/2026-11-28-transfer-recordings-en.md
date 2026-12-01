@@ -4,6 +4,7 @@ ref: transfer-recordings
 categories: en
 permalink: /blog/en/transfer-recordings/
 date: 2026-11-28
+last_modified_at: 2026-12-01
 eyebrow: How-to
 title: "How to move voice recordings between Android and iPhone when you switch phones"
 description: "When you switch from Android to iPhone or from iPhone to Android, whether your recordings come along is decided before you hand in the old phone. What Apple's Move to iOS, Samsung Smart Switch and Pixel Recorder backup carry across, the surest way to move recordings, and TalkSafe cloud backup restored with the same Google account."
@@ -77,6 +78,8 @@ None of these help pages says whether **recordings kept inside a recorder app** 
 **Backup is not automatic; you run it yourself.** So what comes across is what you backed up on the old phone. Once you've decided to switch, one option is to back up the recordings you need before you hand the old phone in. On the new phone, install TalkSafe and sign in with the same Google account.
 
 The same backup also helps if a phone is lost or a recording is deleted by mistake; that's covered in [How to recover deleted voice recordings on Android: where to look first](/blog/en/recover-deleted-recording/).
+
+Where each app stores recordings on the phone is in [Where are voice recordings stored on Android? Finding them on Galaxy and Pixel](/blog/en/recording-location/).
 
 ## The day you switch on the new phone
 
