@@ -4,7 +4,7 @@ ref: trim-recording
 categories: en
 permalink: /blog/en/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: How-to
 title: "How to cut or trim a voice recording on Android, keeping the original"
 description: "To cut a voice recording or voice note on Android, select the part you need in the app's trim tool and save it as a new file. Whether the original survives depends on the app: how Google Recorder, Samsung Voice Recorder, Audacity and TalkSafe handle it, and why the original is the part you keep."
@@ -105,5 +105,7 @@ For noisy clips, [How to remove background noise from a voice recording on Andro
 If you are new to TalkSafe, how to choose keywords so they are detected reliably is in [You say something first: starting a recording with your voice](/blog/en/say-it-first/).
 
 How to get an AI summary of a recording, and where the audio goes: [How to get an AI summary of a voice recording on Android](/blog/en/summarize-recording/).
+
+Size limits and ways to send a recording by WhatsApp or email are in [How to send a long voice recording from Android: WhatsApp, email and files that are too large](/blog/en/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Other apps' features are described from their official guides at the time of writing and may change. We make a recording app, as noted above. General information, not legal advice.</p>

@@ -4,7 +4,7 @@ ref: after-recording
 categories: de
 permalink: /blog/de/after-recording/
 date: 2026-10-01
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-05
 eyebrow: Anleitung
 title: "Was man mit einer Aufnahme tun sollte – und was nicht"
 description: "Wie man die Datei aufbewahrt, auf das Wesentliche kürzt und wo man sie einreicht. Und warum das Weitergeben in Deutschland, Österreich, der Schweiz, Liechtenstein, Luxemburg und Belgien eigene Regeln hat."
@@ -135,5 +135,7 @@ Ob ein mündlicher Vertrag gilt und was zählt, wenn er vom schriftlichen Angebo
 Wenn eine Aufnahme versehentlich gelöscht wurde, steht in [Gelöschte Sprachaufnahme wiederherstellen: wo man auf Android zuerst nachsieht](/blog/de/recover-deleted-recording/), wo man nachsieht.
 
 Wer zwischen Android und iPhone wechselt, findet in [Sprachaufnahmen beim Wechsel zwischen Android und iPhone mitnehmen](/blog/de/transfer-recordings/), wie die Aufnahmen mitkommen.
+
+Größengrenzen und Wege, eine Aufnahme per WhatsApp oder E-Mail zu senden, stehen in [Lange Sprachaufnahme von Android senden: WhatsApp, E-Mail und Dateien, die zu groß sind](/blog/de/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Allgemeine Information, keine Rechtsberatung – das Recht zum Aufnehmen und Weitergeben unterscheidet sich von Land zu Land.</p>

@@ -4,7 +4,7 @@ ref: trim-recording
 categories: cs
 permalink: /blog/cs/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Návod
 title: "Jak na Androidu zkrátit hlasovou nahrávku a nepřijít o originál"
 description: "Zkrátit dlouhou nahrávku na dvě minuty, na kterých záleží, trvá pár sekund. Jestli celý soubor střih přežije, záleží na aplikaci. Jak to řeší běžné aplikace a proč se uchovává originál."
@@ -109,5 +109,7 @@ Co o nahrávání rozhovorů říkají český a slovenský občanský zákoník
 Pokud s TalkSafe teprve začínáte, jak zvolit klíčová slova, aby se lépe rozpoznávala, popisuje [Nejdřív něco řeknete: jak spustit nahrávání hlasem](/blog/cs/say-it-first/).
 
 Jak shrnout nahrávku pomocí AI a kam zvuk putuje, popisuje [Jak shrnout hlasovou nahrávku pomocí AI na Androidu](/blog/cs/summarize-recording/).
+
+Limity velikosti a způsoby, jak poslat nahrávku přes WhatsApp nebo e-mail, popisujeme v [Jak poslat dlouhou hlasovou nahrávku z Androidu: WhatsApp, e-mail a příliš velké soubory](/blog/cs/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkce jiných aplikací jsou popsány podle jejich oficiálních návodů v době psaní a mohou se změnit. Sami vyvíjíme aplikaci pro nahrávání, jak je uvedeno výše. Obecné informace, nikoli právní rada.</p>

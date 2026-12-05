@@ -4,7 +4,7 @@ ref: trim-recording
 categories: de
 permalink: /blog/de/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Anleitung
 title: "Sprachaufnahme auf Android kürzen, ohne das Original zu verlieren"
 description: "Eine lange Aufnahme auf die zwei Minuten zu kürzen, auf die es ankommt, dauert Sekunden. Ob die vollständige Datei den Schnitt übersteht, hängt von der App ab. Wie die gängigen Apps es lösen – und warum man das Original behält."
@@ -114,5 +114,7 @@ Was im deutschsprachigen Raum für das Aufnehmen von Gesprächen gilt – § 201
 Wenn Sie TalkSafe gerade erst einrichten: Wie Sie Schlüsselwörter wählen, damit sie zuverlässig erkannt werden, steht in [Zuerst sagt man etwas: eine Aufnahme mit der Stimme starten](/blog/de/say-it-first/).
 
 Wie man eine Aufnahme mit KI zusammenfasst und wohin der Ton geht: [Sprachaufnahme mit KI zusammenfassen – so geht es auf Android](/blog/de/summarize-recording/).
+
+Größengrenzen und Wege, eine Aufnahme per WhatsApp oder E-Mail zu senden, stehen in [Lange Sprachaufnahme von Android senden: WhatsApp, E-Mail und Dateien, die zu groß sind](/blog/de/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Die Funktionen anderer Apps sind nach deren offiziellen Anleitungen zum Zeitpunkt des Schreibens beschrieben und können sich ändern. Wir entwickeln selbst eine Aufnahme-App, wie oben angegeben. Allgemeine Information, keine Rechtsberatung.</p>

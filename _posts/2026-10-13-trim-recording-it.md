@@ -4,7 +4,7 @@ ref: trim-recording
 categories: it
 permalink: /blog/it/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Guida
 title: "Come tagliare una registrazione vocale su Android senza perdere l'originale"
 description: "Ridurre una registrazione lunga ai due minuti che contano richiede pochi secondi. Che il file completo sopravviva al taglio dipende dall'app. Come lo gestiscono le più usate, e perché l'originale è la parte da tenere."
@@ -105,5 +105,7 @@ Per i tratti rumorosi, [Come togliere il rumore di fondo da una registrazione vo
 Se hai appena iniziato con TalkSafe, come scegliere le parole chiave perché vengano rilevate meglio è in [Prima della mano si muove la voce](/blog/it/say-it-first/).
 
 Come riassumere una registrazione con l'IA e dove va l'audio: [Come riassumere una registrazione vocale con l'IA su Android](/blog/it/summarize-recording/).
+
+I limiti di dimensione e i modi per inviare una registrazione via WhatsApp o email sono in [Come inviare una registrazione vocale lunga da Android: WhatsApp, email e file troppo grandi](/blog/it/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Le funzioni delle altre app sono descritte in base alle loro guide ufficiali al momento della scrittura e possono cambiare. Realizziamo un'app di registrazione, come indicato sopra. Informazione generale, non consulenza legale.</p>

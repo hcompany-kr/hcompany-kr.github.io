@@ -4,7 +4,7 @@ ref: trim-recording
 categories: nl
 permalink: /blog/nl/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Handleiding
 title: "Een spraakopname inkorten op Android zonder het origineel te verliezen"
 description: "Een lange opname terugbrengen tot de twee minuten die ertoe doen, kost een paar seconden. Of het volledige bestand de knip overleeft, hangt af van de app. Hoe de gangbare apps het doen, en waarom je het origineel bewaart."
@@ -107,5 +107,7 @@ Wat artikel 139a Sr, artikel 314bis Sw. en de hoogste rechters zeggen over het o
 Begin je net met TalkSafe, dan staat in [Eerst zeg je iets: een opname starten met je stem](/blog/nl/say-it-first/) hoe je trefwoorden kiest die beter herkend worden.
 
 Hoe je een opname samenvat met AI en waar het geluid heen gaat, staat in [Een spraakopname samenvatten met AI op Android](/blog/nl/summarize-recording/).
+
+Groottelimieten en manieren om een opname via WhatsApp of e-mail te versturen staan in [Een lange spraakopname versturen vanaf Android: WhatsApp, e-mail en bestanden die te groot zijn](/blog/nl/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">De functies van andere apps zijn beschreven op basis van hun officiële handleidingen op het moment van schrijven en kunnen veranderen. We maken zelf een opname-app, zoals hierboven vermeld. Algemene informatie, geen juridisch advies.</p>

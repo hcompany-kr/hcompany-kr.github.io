@@ -3,6 +3,7 @@ lang: ko
 ref: recording-location
 categories: ko
 date: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: 사용법
 title: "안드로이드 녹음 파일 저장 위치: 갤럭시·픽셀에서 찾는 법"
 description: "안드로이드에서 녹음 파일이 어디 저장되는지는 녹음한 앱이 정합니다. 갤럭시 음성 녹음은 내 파일 > 내장 저장공간 > Recordings > Voice Recorder, 갤럭시 통화 녹음은 전화 앱의 녹음된 통화, 픽셀 녹음 앱은 앱 안과 다른 앱용 사본, 그리고 앱 안의 목록에서 바로 꺼내는 TalkSafe까지 정리했습니다."
@@ -76,5 +77,7 @@ faq:
 ## 다음에 찾을 때는
 
 다음에 녹음 파일이 필요해지면 파일 앱부터 열기 전에, 그 녹음을 어느 앱으로 했는지를 먼저 떠올리면 됩니다. 위치는 그 앱이 알고 있습니다.
+
+녹음 파일을 메신저나 메일로 보낼 때의 크기 한도와 보내는 방법은 [긴 녹음 파일 보내는 법: 메신저·이메일로 안 보내질 때](/blog/ko/send-voice-recording/)에 정리했습니다.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">다른 앱의 저장 위치와 메뉴는 작성 시점의 공식 안내를 기준으로 했으며 바뀔 수 있습니다. 저희는 녹음 앱 TalkSafe를 만들고 있습니다.</p>

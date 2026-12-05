@@ -4,6 +4,7 @@ ref: recording-location
 categories: nl
 permalink: /blog/nl/recording-location/
 date: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Handleiding
 title: "Waar worden spraakopnames op Android opgeslagen? Zo vind je ze op Galaxy en Pixel"
 description: "Waar een spraakopname op Android wordt opgeslagen, hangt af van de app die hem maakte. Samsung Spraakrecorder slaat op in Mijn bestanden > Interne opslag > Recordings > Voice Recorder, opgenomen gesprekken op een Galaxy staan onder Opgenomen gesprekken in de Telefoon-app, Google Recorder op de Pixel houdt het origineel in de app plus een kopie voor andere apps, en TalkSafe bewaart opnames in zijn eigen lijst."
@@ -77,5 +78,7 @@ Als het zoeken moeite kostte, kun je meteen een kopie buiten je telefoon bewaren
 ## Als je de volgende keer zoekt
 
 Als je de volgende keer een opname nodig hebt, bedenk dan vóór je de Bestanden-app opent met welke app je hem hebt opgenomen. Die app weet waar hij staat.
+
+Groottelimieten en manieren om een opname via WhatsApp of e-mail te versturen staan in [Een lange spraakopname versturen vanaf Android: WhatsApp, e-mail en bestanden die te groot zijn](/blog/nl/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Opslaglocaties en menu's van andere apps zijn beschreven volgens hun officiële hulp op het moment van schrijven en kunnen veranderen. Wij maken de opname-app TalkSafe.</p>

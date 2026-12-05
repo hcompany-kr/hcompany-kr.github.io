@@ -4,6 +4,7 @@ ref: recording-location
 categories: it
 permalink: /blog/it/recording-location/
 date: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Guida
 title: "Dove vengono salvate le registrazioni vocali su Android? Come trovarle su Samsung e Pixel"
 description: "Dove viene salvata una registrazione vocale su Android dipende dall'app che l'ha fatta. Il Registratore vocale Samsung salva in Archivio > Memoria interna > Recordings > Voice Recorder, le chiamate registrate dei Galaxy sono in Chiamate registrate nell'app Telefono, il Registratore Pixel tiene l'originale nell'app e una copia per le altre app, e TalkSafe tiene le registrazioni nel suo elenco."
@@ -77,5 +78,7 @@ Se ti è costato trovarla, una possibilità è approfittarne per tenerne una cop
 ## La prossima volta che la cerchi
 
 La prossima volta che ti serve una registrazione, prima di aprire l'app dei file, pensa a quale app hai usato per registrarla. È quell'app a sapere dov'è.
+
+I limiti di dimensione e i modi per inviare una registrazione via WhatsApp o email sono in [Come inviare una registrazione vocale lunga da Android: WhatsApp, email e file troppo grandi](/blog/it/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Le posizioni e i menu di altre app sono descritti in base alle loro guide ufficiali al momento della scrittura e possono cambiare. Realizziamo l'app di registrazione TalkSafe.</p>

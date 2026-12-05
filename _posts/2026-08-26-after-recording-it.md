@@ -4,7 +4,7 @@ ref: after-recording
 categories: it
 permalink: /blog/it/after-recording/
 date: 2026-08-26
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-05
 eyebrow: Come si fa
 title: "Cosa fare con una registrazione, e cosa non farne"
 description: "Come conservare il file, come tenere solo la parte che conta e dove depositarlo. La maggior parte dei problemi nasce dopo la registrazione, non durante."
@@ -112,3 +112,5 @@ Come ridurre una registrazione alla parte che conta senza perdere l'originale, e
 Se hai cancellato una registrazione per errore, dove cercarla è spiegato in [Come recuperare registrazioni vocali cancellate su Android: dove guardare prima](/blog/it/recover-deleted-recording/).
 
 Se passi tra Android e iPhone, come portare con te le registrazioni è spiegato in [Come spostare le registrazioni vocali tra Android e iPhone quando cambi telefono](/blog/it/transfer-recordings/).
+
+I limiti di dimensione e i modi per inviare una registrazione via WhatsApp o email sono in [Come inviare una registrazione vocale lunga da Android: WhatsApp, email e file troppo grandi](/blog/it/send-voice-recording/).

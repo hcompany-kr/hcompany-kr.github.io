@@ -4,7 +4,7 @@ ref: after-recording
 categories: pl
 permalink: /blog/pl/after-recording/
 date: 2026-10-09
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-05
 eyebrow: Poradnik
 title: "Co zrobić z nagraniem, a czego z nim nie robić"
 description: "Jak przechowywać plik, jak skrócić go do tego, co ważne, jak oczyścić z hałasu i gdzie go złożyć. I dlaczego w Polsce rozpowszechnianie nagrania to osobna sprawa, nawet gdy samo nagrywanie było dozwolone."
@@ -132,5 +132,7 @@ Czy umowa ustna jest ważna i jak udowodnić ustalenia, gdy kosztorys mówi co i
 Jeśli nagranie zostało usunięte przez pomyłkę, gdzie go szukać, opisujemy w [Jak odzyskać usunięte nagranie z dyktafonu w telefonie: gdzie najpierw szukać na Androidzie](/blog/pl/recover-deleted-recording/).
 
 Jeśli zmieniasz Androida na iPhone’a lub odwrotnie, jak zabrać nagrania, opisujemy w [Jak przenieść nagrania głosowe między Androidem a iPhone’em przy zmianie telefonu](/blog/pl/transfer-recordings/).
+
+Limity rozmiaru i sposoby wysłania nagrania przez WhatsApp lub e-mail opisaliśmy w [Jak wysłać długie nagranie głosowe z Androida: WhatsApp, e-mail i za duże pliki](/blog/pl/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Informacja ogólna, nie porada prawna — zasady nagrywania i rozpowszechniania różnią się w zależności od kraju.</p>

@@ -4,7 +4,7 @@ ref: after-recording
 categories: es
 permalink: /blog/es/after-recording/
 date: 2026-08-26
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-05
 eyebrow: Cómo hacerlo
 title: "Qué hacer con una grabación, y qué no hacer con ella"
 description: "Cómo conservar el archivo, cómo dejar solo la parte que importa y dónde presentarlo. La mayoría de los problemas aparecen después de grabar, no mientras se graba."
@@ -110,3 +110,5 @@ Cómo recortar una grabación hasta lo que importa sin perder el original, y en 
 Si borraste una grabación por error, dónde buscar está en [Cómo recuperar grabaciones de voz borradas del celular: dónde mirar primero en Android](/blog/es/recover-deleted-recording/).
 
 Si cambias entre Android y iPhone, cómo llevarte las grabaciones está en [Cómo pasar grabaciones de voz entre Android y iPhone al cambiar de teléfono](/blog/es/transfer-recordings/).
+
+Los límites de tamaño y las formas de enviar una grabación por WhatsApp o correo están en [Cómo enviar una grabación de voz larga desde Android: WhatsApp, correo y archivos demasiado grandes](/blog/es/send-voice-recording/).

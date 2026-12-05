@@ -4,7 +4,7 @@ ref: trim-recording
 categories: es
 permalink: /blog/es/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Guía
 title: "Cómo cortar una grabación de audio en Android sin perder el original"
 description: "Para cortar o recortar una grabación de audio o una nota de voz en Android, eliges el tramo en la función de recorte de la app y lo guardas como archivo nuevo. Que el original sobreviva depende de la app: cómo lo hacen la Grabadora de Google, la de Samsung, Audacity y TalkSafe, y por qué el original es lo que se conserva."
@@ -105,5 +105,7 @@ Para tramos con ruido, [Cómo quitar el ruido de fondo de una grabación de voz 
 Si acabas de empezar con TalkSafe, cómo elegir las palabras clave para que se detecten mejor está en [Lo primero que se mueve no es la mano](/blog/es/say-it-first/).
 
 Cómo resumir una grabación con IA y a dónde va el audio: [Cómo resumir una grabación de audio con IA en Android](/blog/es/summarize-recording/).
+
+Los límites de tamaño y las formas de enviar una grabación por WhatsApp o correo están en [Cómo enviar una grabación de voz larga desde Android: WhatsApp, correo y archivos demasiado grandes](/blog/es/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Las funciones de otras apps se describen según sus guías oficiales en el momento de escribir y pueden cambiar. Hacemos una app de grabación, como se indica arriba. Información general, no asesoramiento jurídico.</p>

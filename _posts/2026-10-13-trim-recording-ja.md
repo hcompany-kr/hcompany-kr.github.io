@@ -4,7 +4,7 @@ ref: trim-recording
 categories: ja
 permalink: /blog/ja/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: 使い方
 title: "録音の切り取り方：Androidで必要な部分だけ切り取り、原本は残す方法"
 description: "Androidで録音の一部だけを切り取るには、録音アプリの切り取り機能で必要な区間を選び、新しいファイルとして保存します。切り取ったあとも原本が残るかはアプリしだいです。Googleレコーダー、サムスンの音声録音、TalkSafeの違いと、原本を残すべき理由。"
@@ -105,5 +105,7 @@ Audacityは無料で、ミリ秒単位で正確です。区間を選び、不要
 初めて使う方へ。キーワードをどう決めると検知されやすいかは[先に出るのは、手ではなく言葉です](/blog/ja/say-it-first/)にまとめています。
 
 録音をAIで要約する方法と、音声がどこへ送られるかは[録音をAIで要約する方法、Androidで使えるアプリ](/blog/ja/summarize-recording/)にあります。
+
+録音ファイルをメッセンジャーやメールで送るときのサイズ上限と送り方は、[長い録音ファイルを送る方法：WhatsApp・メールで送れないとき](/blog/ja/send-voice-recording/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">他社アプリの機能は執筆時点の公式ガイドにもとづいて記載しており、変わることがあります。私たちは録音アプリを作っており、そのことは上で明示しています。一般的な情報であり、法的助言ではありません。</p>

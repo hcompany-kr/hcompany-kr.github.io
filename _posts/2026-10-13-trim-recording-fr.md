@@ -4,7 +4,7 @@ ref: trim-recording
 categories: fr
 permalink: /blog/fr/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Guide
 title: "Comment couper un enregistrement audio sur Android sans perdre l'original"
 description: "Pour couper un enregistrement audio ou un mémo vocal sur Android, on sélectionne le passage voulu dans l'outil de découpe de l'application et on l'enregistre comme nouveau fichier. Que l'original survive dépend de l'application : comment l'Enregistreur de Google, l'enregistreur vocal de Samsung et TalkSafe s'y prennent, et pourquoi c'est l'original qu'on garde."
@@ -116,5 +116,7 @@ Ce que disent les textes et les juges sur l'enregistrement d'une conversation en
 Si vous débutez avec TalkSafe, la façon de choisir les mots-clés pour qu'ils soient mieux détectés est expliquée dans [On dit d'abord quelque chose : lancer un enregistrement avec la voix](/blog/fr/say-it-first/).
 
 Comment résumer un enregistrement avec l'IA, et où part l'audio : [Comment résumer un enregistrement vocal avec l'IA sur Android](/blog/fr/summarize-recording/).
+
+Les limites de taille et les façons d'envoyer un enregistrement par WhatsApp ou e-mail sont dans [Envoyer un long enregistrement vocal depuis Android : WhatsApp, e-mail et fichiers trop lourds](/blog/fr/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Les fonctions des autres applications sont décrites d'après leurs guides officiels au moment de la rédaction et peuvent changer. Nous développons une application d'enregistrement, comme indiqué plus haut. Information générale, pas un conseil juridique.</p>

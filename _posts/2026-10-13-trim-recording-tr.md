@@ -4,7 +4,7 @@ ref: trim-recording
 categories: tr
 permalink: /blog/tr/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Rehber
 title: "Android'de bir ses kaydı orijinali kaybetmeden nasıl kırpılır"
 description: "Uzun bir kaydı önemli olan iki dakikaya indirmek saniyeler sürer. Tam dosyanın kesimden sağ çıkıp çıkmadığı uygulamaya bağlıdır. Yaygın uygulamalar bunu nasıl yapıyor, ve neden saklanan şey orijinaldir."
@@ -111,5 +111,7 @@ Türkiye'de ses kaydı almanın hukuku — TCK 133, HMK 189/2, Yargıtay'ın ist
 TalkSafe'i yeni kullanmaya başladıysanız, anahtar kelimeleri daha iyi algılanacak şekilde nasıl seçeceğiniz [Önce bir şey söylersiniz: kaydı sesle başlatmak](/blog/tr/say-it-first/) yazısında.
 
 Bir kaydı yapay zekâ ile özetlemek ve sesin nereye gittiği: [Android'de ses kaydı yapay zekâ ile nasıl özetlenir](/blog/tr/summarize-recording/).
+
+Bir kaydı WhatsApp veya e-postayla gönderirken boyut sınırlarını ve yollarını [Android'den uzun ses kaydı nasıl gönderilir: WhatsApp, e-posta ve çok büyük dosyalar](/blog/tr/send-voice-recording/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Diğer uygulamaların özellikleri yazım sırasındaki resmî kılavuzlarına göre anlatılmıştır ve değişebilir. Biz de bir kayıt uygulaması geliştiriyoruz; bunu yukarıda belirttik. Genel bilgidir, hukuki tavsiye değildir.</p>

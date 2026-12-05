@@ -4,7 +4,7 @@ ref: trim-recording
 categories: pl
 permalink: /blog/pl/trim-recording/
 date: 2026-10-13
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Poradnik
 title: "Jak przyciąć nagranie głosu na Androidzie i nie stracić oryginału"
 description: "Skrócenie długiego nagrania do dwóch minut, które się liczą, zajmuje kilka sekund. Czy pełny plik przetrwa cięcie, zależy od aplikacji. Jak robią to najpopularniejsze aplikacje i dlaczego zachowuje się oryginał."
@@ -107,5 +107,7 @@ Co mówią art. 267 k.k., art. 23 i 24 k.c., art. 168a k.p.k. i Sąd Najwyższy 
 Jeśli dopiero zaczynasz z TalkSafe, jak wybrać słowa kluczowe, żeby były lepiej wykrywane, opisuje [Najpierw coś mówisz: jak zacząć nagrywanie głosem](/blog/pl/say-it-first/).
 
 Jak streścić nagranie za pomocą AI i dokąd trafia dźwięk, opisuje [Jak streścić nagranie głosowe za pomocą AI na Androidzie](/blog/pl/summarize-recording/).
+
+Limity rozmiaru i sposoby wysłania nagrania przez WhatsApp lub e-mail opisaliśmy w [Jak wysłać długie nagranie głosowe z Androida: WhatsApp, e-mail i za duże pliki](/blog/pl/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkcje innych aplikacji opisano na podstawie ich oficjalnych przewodników z chwili pisania i mogą się zmienić. Sami tworzymy aplikację do nagrywania, jak zaznaczono wyżej. Informacja ogólna, nie porada prawna.</p>

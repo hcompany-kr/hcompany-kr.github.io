@@ -4,6 +4,7 @@ ref: recording-location
 categories: fr
 permalink: /blog/fr/recording-location/
 date: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: Guide
 title: "Où sont enregistrés les mémos vocaux sur Android ? Les retrouver sur Galaxy et Pixel"
 description: "L'endroit où un enregistrement vocal est stocké sur Android dépend de l'appli qui l'a fait. L'Enregistreur vocal Samsung enregistre dans Mes fichiers > Stockage interne > Recordings > Voice Recorder, les appels enregistrés des Galaxy sont dans Appels enregistrés de l'appli Téléphone, l'Enregistreur Pixel garde l'original dans l'appli et une copie pour les autres applis, et TalkSafe garde les enregistrements dans sa propre liste."
@@ -77,5 +78,7 @@ S'il a fallu chercher, c'est l'occasion d'en garder une copie hors du téléphon
 ## La prochaine fois que vous chercherez
 
 La prochaine fois que vous aurez besoin d'un enregistrement, avant d'ouvrir l'application Fichiers, demandez-vous avec quelle application vous l'avez fait. C'est elle qui sait où il est.
+
+Les limites de taille et les façons d'envoyer un enregistrement par WhatsApp ou e-mail sont dans [Envoyer un long enregistrement vocal depuis Android : WhatsApp, e-mail et fichiers trop lourds](/blog/fr/send-voice-recording/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Les emplacements et menus des autres applis sont décrits d'après leur aide officielle au moment de la rédaction et peuvent changer. Nous développons l'appli d'enregistrement TalkSafe.</p>

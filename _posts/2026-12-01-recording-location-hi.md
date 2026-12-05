@@ -4,6 +4,7 @@ ref: recording-location
 categories: hi
 permalink: /blog/hi/recording-location/
 date: 2026-12-01
+last_modified_at: 2026-12-05
 eyebrow: गाइड
 title: "Android में वॉइस रिकॉर्डिंग कहाँ सेव होती है? Galaxy और Pixel में ढूँढने का तरीका"
 description: "Android में कोई वॉइस रिकॉर्डिंग कहाँ सेव होगी, यह रिकॉर्ड करने वाला ऐप तय करता है। Samsung Voice Recorder की रिकॉर्डिंग My Files > Internal storage > Recordings > Voice Recorder में, Galaxy की कॉल रिकॉर्डिंग Phone ऐप के Recorded calls में, Pixel Recorder ओरिजिनल ऐप के अंदर और दूसरे ऐप के लिए एक कॉपी में रखता है, और TalkSafe रिकॉर्डिंग अपनी ही सूची में रखता है।"
@@ -77,5 +78,7 @@ Xiaomi और दूसरी कंपनियों के रिकॉर्
 ## अगली बार ढूँढते समय
 
 अगली बार जब कोई रिकॉर्डिंग चाहिए, तो फ़ाइल ऐप खोलने से पहले याद कीजिए कि उसे किस ऐप से रिकॉर्ड किया था। जगह वही ऐप जानता है।
+
+WhatsApp या ईमेल से रिकॉर्डिंग भेजते समय साइज़ की सीमा और तरीके [Android से लंबी वॉइस रिकॉर्डिंग कैसे भेजें: WhatsApp, ईमेल और बहुत बड़ी फ़ाइलें](/blog/hi/send-voice-recording/) में बताए हैं।
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">दूसरे ऐप की सेव करने की जगह और मेन्यू लिखते समय की उनकी आधिकारिक मदद के अनुसार बताए गए हैं और बदल सकते हैं। हम रिकॉर्डिंग ऐप TalkSafe बनाते हैं।</p>
