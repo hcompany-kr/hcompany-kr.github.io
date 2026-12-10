@@ -4,7 +4,7 @@ ref: recording-location
 categories: en
 permalink: /blog/en/recording-location/
 date: 2026-12-01
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 eyebrow: How-to
 title: "Where are voice recordings stored on Android? Finding them on Galaxy and Pixel"
 description: "Where a voice recording is stored on Android depends on the app that made it. Samsung Voice Recorder saves to My Files > Internal storage > Recordings > Voice Recorder, Galaxy call recordings sit under Recorded calls in the Phone app, Pixel Recorder keeps originals in the app plus a copy for other apps, and TalkSafe keeps recordings in its own list."
@@ -80,5 +80,7 @@ If it took some effort to find, one option is to keep a copy off the phone while
 Next time you need a recording, before you open the Files app, think of which app you recorded it with. That app knows where it is.
 
 Size limits and ways to send a recording by WhatsApp or email are in [How to send a long voice recording from Android: WhatsApp, email and files that are too large](/blog/en/send-voice-recording/).
+
+Where the built-in recorder is on each phone, and how to start it, is in [How to record audio on an Android phone: finding the voice recorder on Samsung, Pixel and Motorola](/blog/en/record-audio-android/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Other apps' storage locations and menus are described from their official help at the time of writing and may change. We make the recording app TalkSafe.</p>

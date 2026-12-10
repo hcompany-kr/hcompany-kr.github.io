@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: tr
 permalink: /blog/tr/hands-free-recording/
 date: 2026-09-26
+last_modified_at: 2026-12-10
 eyebrow: Nasıl yapılır
 title: "Telefona dokunmadan kayda nasıl başlanır"
 description: "Android'de eller serbest kayda başlamanın dört yolu, her birinin gerçekte ne gerektirdiği ve hangilerinin ekran kilitliyken, telefon cebinizdeyken de çalıştığı."
@@ -118,3 +119,5 @@ Telefon cebinizdeyken, ne konuşabildiğiniz ne de ona uzanabildiğiniz bir anda
 Kayıt tuşuna neden neredeyse her zaman geç basıldığı [Kayıt tuşuna neden hep geç basılır](/blog/tr/recording-delay/) yazısında, otomatik kayıt türleri ise [Her “otomatik” kayıt uygulaması aynı şeyi yapmaz](/blog/tr/auto-recording-types/) yazısında.
 
 Türkiye'de ses kaydı almanın hukuku — TCK 133, HMK 189/2, Yargıtay'ın istisnası ve yurt dışındaki kurallar — [Gizli ses kaydı almak suç mu? Türkiye'de kendi konuşmanızı kaydetmek de suç](/blog/tr/ses-kaydi-suc-mu/) yazısında.
+
+Her telefonda yerleşik kayıt uygulamasının nerede olduğunu ve nasıl başlatılacağını [Android telefonda ses kaydı nasıl yapılır: Samsung, Pixel ve Motorola'da ses kaydedici nerede](/blog/tr/record-audio-android/) yazısında anlattık.

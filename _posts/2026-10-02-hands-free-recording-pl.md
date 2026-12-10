@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: pl
 permalink: /blog/pl/hands-free-recording/
 date: 2026-10-02
+last_modified_at: 2026-12-10
 eyebrow: Poradnik
 title: "Jak zacząć nagrywać, nie dotykając telefonu"
 description: "Cztery sposoby na rozpoczęcie nagrywania bez rąk na Androidzie, czego każdy z nich naprawdę wymaga i które działają przy zablokowanym ekranie, z telefonem w kieszeni."
@@ -123,3 +124,5 @@ Jak to wygląda przy rozmowach telefonicznych, opisuje [Dlaczego aplikacje do na
 Dlaczego przycisk nagrywania prawie zawsze wciskasz za późno, opisuje [Dlaczego przycisk nagrywania zawsze wciskasz za późno](/blog/pl/recording-delay/), a pięć rodzajów automatycznego nagrywania — [Nie każda „automatyczna” nagrywarka robi to samo](/blog/pl/auto-recording-types/).
 
 Co mówią art. 267 k.k., art. 23 i 24 k.c., art. 168a k.p.k. i Sąd Najwyższy o nagrywaniu rozmów, opisuje [Czy można nagrywać rozmowę bez zgody? W Polsce uczestnik może, rozpowszechnianie to inna sprawa](/blog/pl/nagrywanie-rozmowy/).
+
+Gdzie w poszczególnych telefonach jest wbudowany dyktafon i jak go uruchomić, opisaliśmy w [Jak nagrać dźwięk telefonem z Androidem: gdzie jest dyktafon w Samsungu, Pixelu i Motoroli](/blog/pl/record-audio-android/).

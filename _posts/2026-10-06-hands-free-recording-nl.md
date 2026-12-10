@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: nl
 permalink: /blog/nl/hands-free-recording/
 date: 2026-10-06
+last_modified_at: 2026-12-10
 eyebrow: Handleiding
 title: "Een opname starten zonder je telefoon aan te raken"
 description: "Vier manieren om op Android handsfree een opname te starten, wat elk ervan echt vereist en welke werken met een vergrendeld scherm en de telefoon in je zak."
@@ -124,5 +125,7 @@ Als een opname moet starten terwijl de telefoon in je zak zit en je niet kunt pr
 Waarom je bijna altijd te laat op opnemen drukt, staat in [Waarom je altijd te laat op opnemen drukt](/blog/nl/recording-delay/), en de vijf soorten automatisch opnemen in [Niet elke „automatische” recorder doet hetzelfde](/blog/nl/auto-recording-types/).
 
 Wat artikel 139a Sr, artikel 314bis Sw. en de hoogste rechters zeggen over het opnemen van gesprekken, staat in [Mag je een gesprek stiekem opnemen? In Nederland en België wel, als je zelf meepraat](/blog/nl/gesprek-opnemen/).
+
+Waar de ingebouwde recorder op elke telefoon zit en hoe je hem start, staat in [Audio opnemen met een Android-telefoon: waar de spraakrecorder zit op Samsung, Pixel en Motorola](/blog/nl/record-audio-android/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Algemene informatie, geen juridisch advies — de regels voor opnemen verschillen per land.</p>

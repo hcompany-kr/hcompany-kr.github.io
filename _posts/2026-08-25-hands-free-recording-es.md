@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: es
 permalink: /blog/es/hands-free-recording/
 date: 2026-08-25
+last_modified_at: 2026-12-10
 eyebrow: Cómo hacerlo
 title: "Cómo empezar a grabar sin tocar el móvil"
 description: "Cuatro formas de iniciar una grabación sin las manos en Android, qué exige cada una, y cuál sigue funcionando con la pantalla bloqueada y el teléfono en el bolsillo."
@@ -102,3 +103,5 @@ Y la palabra clave sirve también para pedir permiso: con `grabar` como palabra,
 Si necesitas que una grabación empiece con el móvil en el bolsillo, sin poder hablar ni alcanzarlo, de las cuatro opciones solo la palabra clave lo consigue. Y si además necesitas lo que se dijo justo antes, lo que hay que buscar es **la ventana de 30 segundos previos**.
 
 Un control policial es uno de los casos más claros en que no tienes las manos libres. Está en [¿se puede grabar a la policía?](https://hcompany-kr.github.io/blog/es/recording-police/)
+
+Dónde está la grabadora integrada en cada móvil y cómo empezar a grabar está en [Cómo grabar audio en un móvil Android: dónde está la grabadora de voz en Samsung, Pixel y Motorola](/blog/es/record-audio-android/).

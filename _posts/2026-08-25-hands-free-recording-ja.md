@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: ja
 permalink: /blog/ja/hands-free-recording/
 date: 2026-08-25
+last_modified_at: 2026-12-10
 eyebrow: 使い方
 title: "スマホに触れずに録音を始める方法"
 description: "Androidで手を使わずに録音を開始する四つの方法と、そのうち画面がロックされたままポケットの中でも動くのはどれか。"
@@ -100,3 +101,5 @@ TalkSafeは、利用者が参加している会話を利用者自身が記録す
 ポケットに入れたまま、声も出せず手も使えない状態で録音が始まる必要があるなら、四つのうちキーワード方式だけが可能です。直前に交わされた言葉まで必要なら、**事前保存があるかどうか**を確認してください。
 
 手がふさがる代表的な場面が職務質問です。[職務質問や取調べを録音してもいいのか](https://hcompany-kr.github.io/blog/ja/recording-police/)
+
+スマホごとの標準録音アプリの場所と始め方は、[Androidスマホで録音する方法：Galaxy・Pixel・モトローラの録音アプリの場所](/blog/ja/record-audio-android/)にまとめました。

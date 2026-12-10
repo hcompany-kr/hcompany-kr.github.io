@@ -4,7 +4,7 @@ ref: recording-location
 categories: de
 permalink: /blog/de/recording-location/
 date: 2026-12-01
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 eyebrow: Anleitung
 title: "Wo werden Sprachaufnahmen auf Android gespeichert? So finden Sie sie auf Galaxy und Pixel"
 description: "Wo eine Sprachaufnahme auf Android gespeichert wird, hängt von der App ab, die sie gemacht hat. Der Samsung-Sprachrekorder speichert unter Eigene Dateien > Interner Speicher > Recordings > Voice Recorder, Galaxy-Anrufaufnahmen liegen unter Aufgezeichnete Anrufe in der Telefon-App, Pixels Rekorder hält das Original in der App plus eine Kopie für andere Apps, und TalkSafe hält Aufnahmen in seiner eigenen Liste."
@@ -80,5 +80,7 @@ Wenn die Suche Mühe gemacht hat, können Sie die Gelegenheit nutzen und eine Ko
 Wenn Sie das nächste Mal eine Aufnahme brauchen, überlegen Sie vor dem Öffnen der Dateien-App, mit welcher App Sie sie aufgenommen haben. Diese App weiß, wo sie liegt.
 
 Größengrenzen und Wege, eine Aufnahme per WhatsApp oder E-Mail zu senden, stehen in [Lange Sprachaufnahme von Android senden: WhatsApp, E-Mail und Dateien, die zu groß sind](/blog/de/send-voice-recording/).
+
+Wo der vorinstallierte Rekorder auf welchem Handy ist und wie man ihn startet, steht in [Mit dem Android-Handy Audio aufnehmen: wo der Sprachrekorder auf Samsung, Pixel und Motorola ist](/blog/de/record-audio-android/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Speicherorte und Menüs anderer Apps sind nach deren offiziellen Hilfeseiten zum Zeitpunkt des Schreibens beschrieben und können sich ändern. Wir entwickeln die Aufnahme-App TalkSafe.</p>

@@ -4,6 +4,7 @@ ref: send-voice-recording
 categories: pt-br
 permalink: /blog/pt-br/send-voice-recording/
 date: 2026-12-05
+last_modified_at: 2026-12-10
 eyebrow: Guia
 title: "Como enviar uma gravação de voz longa pelo Android: WhatsApp, e-mail e arquivos grandes demais"
 description: "Quando uma gravação de voz longa não vai, mude o caminho. O WhatsApp aceita documentos de até 2 GB, o Gmail pessoal anexa até 25 MB e transforma arquivos maiores em link do Google Drive. O Gravador de Voz da Samsung compartilha tocando e segurando > Compartilhar, o Gravador do Pixel com Compartilhar > Arquivo > Áudio ou com um link, e o TalkSafe compartilha pelo app e pode cortar só a parte de que você precisa."
@@ -80,5 +81,7 @@ O [TalkSafe](/talksafe/pt-br/) é um gravador de voz para Android e iPhone que c
 ## Antes de enviar da próxima vez
 
 Da próxima vez que alguém pedir uma gravação, pense para onde ela vai antes de tocar em enviar: o WhatsApp aceita como Documento, o e-mail até 25 MB, e o que for maior vai como link. Se a pessoa só precisa de um minuto, também existe a opção de enviar só esse minuto.
+
+Onde fica o gravador que vem em cada celular e como começar a gravar está em [Como gravar áudio no celular Android: onde fica o gravador de voz no Samsung, Pixel e Motorola](/blog/pt-br/record-audio-android/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Os limites e menus de outros apps são descritos conforme a ajuda oficial deles na data em que foi escrito e podem mudar. Nós fazemos o app de gravação TalkSafe.</p>

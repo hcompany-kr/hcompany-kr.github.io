@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: cs
 permalink: /blog/cs/hands-free-recording/
 date: 2026-10-06
+last_modified_at: 2026-12-10
 eyebrow: Návod
 title: "Jak začít nahrávat, aniž byste se dotkli telefonu"
 description: "Čtyři způsoby, jak na Androidu spustit nahrávání bez rukou, co každý z nich skutečně vyžaduje a které fungují při zamčené obrazovce s telefonem v kapse."
@@ -119,5 +120,7 @@ Pokud má nahrávání začít, zatímco je telefon v kapse a vy nemůžete mluv
 Proč tlačítko nahrávání mačkáte skoro vždycky pozdě, popisuje [Proč tlačítko nahrávání mačkáte vždycky pozdě](/blog/cs/recording-delay/), a pět typů automatického nahrávání [Ne každý „automatický“ diktafon dělá totéž](/blog/cs/auto-recording-types/).
 
 Co o nahrávání rozhovorů říkají český a slovenský občanský zákoník, trestní zákony a Ústavní soud, popisuje [Je legální nahrávat rozhovor bez souhlasu? V Česku rozhoduje účel, na Slovensku svolení](/blog/cs/nahravani-rozhovoru/).
+
+Kde je na kterém telefonu vestavěný diktafon a jak ho spustit, popisujeme v [Jak nahrávat zvuk telefonem s Androidem: kde je diktafon na Samsungu, Pixelu a Motorole](/blog/cs/record-audio-android/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Obecná informace, nikoli právní rada — pravidla pro nahrávání se v jednotlivých zemích liší.</p>

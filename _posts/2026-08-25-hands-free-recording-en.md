@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: en
 permalink: /blog/en/hands-free-recording/
 date: 2026-08-25
+last_modified_at: 2026-12-10
 eyebrow: How to
 title: "How to start recording without touching your phone"
 description: "Four ways to begin a recording hands-free on Android, what each one actually requires, and which ones keep working with the screen locked and the phone in your pocket."
@@ -102,3 +103,5 @@ Where everyone's consent is needed, the keyword can collect it: with `record` as
 If you need a recording to start while your phone is in your pocket and you cannot speak or reach for it, a keyword-triggered recorder is the only one of the four that does it. If you also need what was said just before, the rolling buffer is the part to look for.
 
 A police stop is one of the clearest cases where your hands are not free. See [can you record the police?](https://hcompany-kr.github.io/blog/en/recording-police/)
+
+Where the built-in recorder is on each phone, and how to start it, is in [How to record audio on an Android phone: finding the voice recorder on Samsung, Pixel and Motorola](/blog/en/record-audio-android/).

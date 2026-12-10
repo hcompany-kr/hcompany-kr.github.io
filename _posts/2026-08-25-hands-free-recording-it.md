@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: it
 permalink: /blog/it/hands-free-recording/
 date: 2026-08-25
+last_modified_at: 2026-12-10
 eyebrow: Come si fa
 title: "Come iniziare a registrare senza toccare il telefono"
 description: "Quattro modi per avviare una registrazione senza le mani su Android, cosa richiede ciascuno, e quale continua a funzionare a schermo bloccato con il telefono in tasca."
@@ -102,3 +103,5 @@ Dove serve il consenso di tutti, la parola chiave aiuta anche a chiederlo: con `
 Se ti serve che una registrazione parta con il telefono in tasca, senza poter parlare né raggiungerlo, delle quattro opzioni solo la parola chiave ci riesce. E se ti serve anche quello che è stato detto un attimo prima, la cosa da cercare è **la finestra dei 30 secondi precedenti**.
 
 Un controllo di polizia è uno dei casi più chiari in cui non hai le mani libere. Vedi [si può registrare la polizia?](https://hcompany-kr.github.io/blog/it/recording-police/)
+
+Dove si trova il registratore integrato su ogni telefono e come avviarlo è spiegato in [Come registrare audio con un telefono Android: dove trovare il registratore su Samsung, Pixel e Motorola](/blog/it/record-audio-android/).

@@ -4,6 +4,7 @@ ref: hands-free-recording
 categories: pt-br
 permalink: /blog/pt-br/hands-free-recording/
 date: 2026-09-26
+last_modified_at: 2026-12-10
 eyebrow: Como fazer
 title: "Como começar a gravar sem tocar no celular"
 description: "Quatro jeitos de começar uma gravação sem usar as mãos no Android, o que cada um realmente exige e quais continuam funcionando com a tela bloqueada e o celular no bolso."
@@ -119,3 +120,5 @@ Se você precisa que uma gravação comece com o celular no bolso e sem poder fa
 Por que apertar gravar quase sempre é tarde demais está em [Por que apertar gravar é sempre tarde demais](/blog/pt-br/recording-delay/), e os tipos de gravação automática em [Nem todo gravador “automático” faz a mesma coisa](/blog/pt-br/auto-recording-types/).
 
 O que a lei diz sobre gravar conversas no Brasil e em Portugal, com as decisões do STF, do TST e o artigo 199.º do Código Penal português, está em [Gravar conversa sem a outra pessoa saber é crime? No Brasil e em Portugal, a resposta é oposta](/blog/pt-br/gravar-conversa/).
+
+Onde fica o gravador que vem em cada celular e como começar a gravar está em [Como gravar áudio no celular Android: onde fica o gravador de voz no Samsung, Pixel e Motorola](/blog/pt-br/record-audio-android/).

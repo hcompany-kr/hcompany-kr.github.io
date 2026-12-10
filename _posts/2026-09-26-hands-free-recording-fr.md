@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: fr
 permalink: /blog/fr/hands-free-recording/
 date: 2026-09-26
-last_modified_at: 2026-10-01
+last_modified_at: 2026-12-10
 eyebrow: Pratique
 title: "Lancer un enregistrement sans toucher son téléphone"
 description: "Quatre façons de démarrer un enregistrement mains libres sur Android, ce que chacune demande vraiment, et lesquelles fonctionnent encore écran verrouillé, téléphone dans la poche."
@@ -124,3 +124,5 @@ Si un enregistrement doit démarrer pendant que votre téléphone est dans votre
 Pourquoi on appuie presque toujours trop tard est expliqué dans [Pourquoi on appuie toujours trop tard sur enregistrer](/blog/fr/recording-delay/), et les différents types d'enregistrement automatique dans [Tous les enregistreurs « automatiques » ne font pas la même chose](/blog/fr/auto-recording-types/).
 
 Ce que disent les textes et les juges sur l'enregistrement d'une conversation en France, en Belgique, en Suisse, au Luxembourg, à Monaco et au Québec : [Enregistrer une conversation à l'insu de quelqu'un : interdit en France, permis en Belgique et au Québec](/blog/fr/enregistrer-conversation/).
+
+L'emplacement de l'enregistreur intégré sur chaque téléphone, et comment le lancer, est expliqué dans [Enregistrer un audio avec un téléphone Android : où trouver l'enregistreur sur Samsung, Pixel et Motorola](/blog/fr/record-audio-android/).

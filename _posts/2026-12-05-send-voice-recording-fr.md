@@ -4,6 +4,7 @@ ref: send-voice-recording
 categories: fr
 permalink: /blog/fr/send-voice-recording/
 date: 2026-12-05
+last_modified_at: 2026-12-10
 eyebrow: Guide
 title: "Envoyer un long enregistrement vocal depuis Android : WhatsApp, e-mail et fichiers trop lourds"
 description: "Quand un long enregistrement vocal ne part pas, changez de voie. WhatsApp accepte les documents jusqu'à 2 Go, Gmail personnel joint jusqu'à 25 Mo et transforme les fichiers plus lourds en lien Google Drive. L'Enregistreur vocal Samsung partage par appui prolongé > Partager, l'Enregistreur du Pixel par Partager > Fichier > Audio ou par un lien, et TalkSafe partage depuis l'appli et peut découper seulement la partie utile."
@@ -80,5 +81,7 @@ Si l'autre personne n'a besoin que d'un échange de la conversation, une possibi
 ## Avant le prochain envoi
 
 La prochaine fois qu'on vous demande un enregistrement, pensez à sa destination avant d'appuyer sur envoyer : WhatsApp le prend en Document, l'e-mail jusqu'à 25 Mo, et au-delà il part en lien. Si on n'a besoin que d'une minute, il est aussi possible de n'envoyer que cette minute.
+
+L'emplacement de l'enregistreur intégré sur chaque téléphone, et comment le lancer, est expliqué dans [Enregistrer un audio avec un téléphone Android : où trouver l'enregistreur sur Samsung, Pixel et Motorola](/blog/fr/record-audio-android/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Les limites et menus des autres applis sont décrits d'après leur aide officielle au moment de la rédaction et peuvent changer. Nous développons l'appli d'enregistrement TalkSafe.</p>

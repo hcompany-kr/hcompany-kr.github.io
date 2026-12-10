@@ -4,6 +4,7 @@ ref: send-voice-recording
 categories: tr
 permalink: /blog/tr/send-voice-recording/
 date: 2026-12-05
+last_modified_at: 2026-12-10
 eyebrow: Rehber
 title: "Android'den uzun ses kaydı nasıl gönderilir: WhatsApp, e-posta ve çok büyük dosyalar"
 description: "Uzun bir ses kaydı gitmiyorsa yolu değiştirin. WhatsApp belgeleri 2 GB'a kadar kabul eder, kişisel Gmail 25 MB'a kadar ek gönderir ve daha büyük dosyaları Google Drive bağlantısına çevirir. Samsung Ses Kaydedici basılı tutup Paylaş ile, Pixel Kaydedici Paylaş > Dosya > Ses veya bağlantıyla paylaşır; TalkSafe ise uygulamanın içinden paylaşır ve yalnızca gereken kısmı kırpabilir."
@@ -80,5 +81,7 @@ Karşı tarafa konuşmanın yalnızca bir bölümü gerekiyorsa, o kısmı kırp
 ## Bir dahaki gönderimden önce
 
 Bir dahaki sefere biri sizden kayıt istediğinde, göndere basmadan önce nereye gideceğini düşünün: WhatsApp Belge olarak alır, e-posta 25 MB'a kadar, daha büyükleri bağlantı olarak gider. Karşı tarafa yalnızca bir dakika gerekiyorsa, yalnızca o dakikayı göndermek de bir seçenek.
+
+Her telefonda yerleşik kayıt uygulamasının nerede olduğunu ve nasıl başlatılacağını [Android telefonda ses kaydı nasıl yapılır: Samsung, Pixel ve Motorola'da ses kaydedici nerede](/blog/tr/record-audio-android/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Diğer uygulamaların sınırları ve menüleri yazıldığı tarihteki resmî yardım sayfalarına göre anlatılmıştır ve değişebilir. Kayıt uygulaması TalkSafe'i biz geliştiriyoruz.</p>
