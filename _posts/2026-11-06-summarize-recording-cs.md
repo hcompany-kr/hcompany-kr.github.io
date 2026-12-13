@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: cs
 permalink: /blog/cs/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: Návod
 title: "Jak shrnout hlasovou nahrávku pomocí AI na Androidu"
 description: "Ke shrnutí hlasové nahrávky na Androidu slouží aplikace na nahrávání se shrnutím od AI: Diktafon Google na Pixelu 8 a novějších shrnuje přepis, Diktafon Samsung nabízí s Galaxy AI přepis a shrnutí a TalkSafe na klepnutí shrne nahrávku v jazyce, ve kterém vznikla. Kam zvuk putuje, co shrnutí vynechá a proč originál zůstává."
@@ -97,5 +97,7 @@ Používejte proto shrnutí k nalezení **které nahrávky a kterého místa**. 
 6. Originál si nechte.
 
 Jak nahrát osobní poradu od prvních slov po shrnutí, popisujeme v [Jak nahrát poradu na telefon: od prvních slov po shrnutí](/blog/cs/meeting-recording/).
+
+Sedm nahrávacích aplikací pro Android porovnaných podle toho, co nahráváte, najdete v [Nejlepší diktafon pro Android? Sedm aplikací porovnaných podle toho, co nahráváte](/blog/cs/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkce aplikací jiných firem vycházejí z jejich dokumentace a zpráv v době psaní a mohou se změnit. Vyvíjíme aplikaci pro nahrávání TalkSafe.</p>

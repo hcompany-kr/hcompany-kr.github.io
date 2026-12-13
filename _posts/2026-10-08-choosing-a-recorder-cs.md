@@ -4,6 +4,7 @@ ref: choosing-a-recorder
 categories: cs
 permalink: /blog/cs/choosing-a-recorder/
 date: 2026-10-08
+last_modified_at: 2026-12-13
 eyebrow: Nahrávání
 title: "Diktafony se liší tím, kdy začnou nahrávat"
 description: "Připínací diktafony, zařízení s VOX, poznámkovače s AI, aplikace v telefonu. Co vám každé z nich na konci dne zanechá a ve kterém pak ještě něco najdete."
@@ -123,5 +124,7 @@ Jaké typy automatického nahrávání existují, popisuje [Ne každý „automa
 Jak odstranit z nahrávky hluk ulice přímo v telefonu a které nástroje to zvládnou, popisuje [Jak odstranit hluk v pozadí z hlasové nahrávky na Androidu](/blog/cs/remove-background-noise/).
 
 Co o nahrávání rozhovorů říkají český a slovenský občanský zákoník, trestní zákony a Ústavní soud, popisuje [Je legální nahrávat rozhovor bez souhlasu? V Česku rozhoduje účel, na Slovensku svolení](/blog/cs/nahravani-rozhovoru/).
+
+Sedm nahrávacích aplikací pro Android porovnaných podle toho, co nahráváte, najdete v [Nejlepší diktafon pro Android? Sedm aplikací porovnaných podle toho, co nahráváte](/blog/cs/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Uvedené údaje a ceny pocházejí od výrobců a často se mění; před nákupem je ověřte. Sami vyvíjíme aplikaci na nahrávání, jak je uvedeno výše. V Česku a na Slovensku upravuje pořizování zvukových záznamů hlavně občanský zákoník (v Česku § 86 a 88, na Slovensku § 12).</p>

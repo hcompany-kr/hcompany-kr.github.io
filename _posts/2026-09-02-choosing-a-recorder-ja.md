@@ -4,6 +4,7 @@ ref: choosing-a-recorder
 categories: ja
 permalink: /blog/ja/choosing-a-recorder/
 date: 2026-09-02
+last_modified_at: 2026-12-13
 eyebrow: 録音
 title: "録音機を分けるのは音質ではなく、いつ始まるかです"
 description: "ウェアラブル型、VOX録音機、AIノートテイカー、スマホアプリ。一日使ったあとに何が残るのか、そしてそのうち後から探せるのはどれか。"
@@ -119,5 +120,7 @@ faq:
 すべてを収めた録音機と、必要な2分を収めた録音機は、スペックが同じに見えても同じ製品ではありません。
 
 録音から街の雑音をスマホで取り除く方法と、ツールごとの違いは[録音の雑音を消す方法、Androidでできる4つのやり方](/blog/ja/remove-background-noise/)にまとめています。
+
+Androidの録音アプリ7つを録音する場面別に比べた記事は[Androidの録音アプリおすすめは？7つのアプリを録音する場面別に比べました](/blog/ja/voice-recorder-apps/)です。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">ここに記した仕様と価格はメーカーが公表している値であり、頻繁に変わります。購入前にご確認ください。当方は録音アプリを作っている立場であり、本文中に明記しています。録音に関する法律は国によって異なりますので、該当地域の基準は当サイトの法律関連記事をご参照ください。</p>

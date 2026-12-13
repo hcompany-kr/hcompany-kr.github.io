@@ -4,6 +4,7 @@ ref: choosing-a-recorder
 categories: pl
 permalink: /blog/pl/choosing-a-recorder/
 date: 2026-10-08
+last_modified_at: 2026-12-13
 eyebrow: Nagrywanie
 title: "Nagrywarki różnią się tym, kiedy zaczynają nagrywać"
 description: "Dyktafony przypinane, urządzenia VOX, notatniki z AI, aplikacje na telefon. Co każde z nich zostawia ci na koniec dnia i w którym da się potem cokolwiek znaleźć."
@@ -123,5 +124,7 @@ Jakie są rodzaje automatycznego nagrywania, opisuje [Nie każda „automatyczna
 Jak usunąć hałas ulicy z nagrania na telefonie i które narzędzia sobie z tym radzą, opisuje [Jak usunąć hałas w tle z nagrania głosu na Androidzie](/blog/pl/remove-background-noise/).
 
 Co mówią art. 267 k.k., art. 23 i 24 k.c., art. 168a k.p.k. i Sąd Najwyższy o nagrywaniu rozmów, opisuje [Czy można nagrywać rozmowę bez zgody? W Polsce uczestnik może, rozpowszechnianie to inna sprawa](/blog/pl/nagrywanie-rozmowy/).
+
+Siedem aplikacji do nagrywania na Androida porównanych według tego, co nagrywasz, jest w [Najlepszy dyktafon na Androida? Siedem aplikacji porównanych według tego, co nagrywasz](/blog/pl/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Podane dane i ceny pochodzą od producentów i często się zmieniają; sprawdź je przed zakupem. Sami tworzymy aplikację do nagrywania, jak zaznaczono wyżej. W Polsce nagrywanie rozmowy, w której się uczestniczy, co do zasady nie jest przestępstwem; nagrywanie cudzych rozmów w celu uzyskania informacji, do której nie jest się uprawnionym, jest karane z art. 267 § 3 Kodeksu karnego.</p>

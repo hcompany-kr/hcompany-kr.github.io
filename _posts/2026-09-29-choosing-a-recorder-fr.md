@@ -4,6 +4,7 @@ ref: choosing-a-recorder
 categories: fr
 permalink: /blog/fr/choosing-a-recorder/
 date: 2026-09-29
+last_modified_at: 2026-12-13
 eyebrow: Enregistrement
 title: "Ce qui distingue les enregistreurs, c'est le moment où ils démarrent"
 description: "Enregistreurs à clip, appareils VOX, prise de notes par IA, applications de téléphone. Ce que chacun vous laisse en fin de journée, et dans lequel on peut encore retrouver quelque chose."
@@ -123,5 +124,7 @@ Les différents types d'enregistrement automatique sont détaillés dans [Tous l
 Comment retirer le bruit de la rue d'un enregistrement sur le téléphone, et quels outils y parviennent, est expliqué dans [Comment retirer le bruit de fond d'un enregistrement vocal sur Android](/blog/fr/remove-background-noise/).
 
 Ce que disent les textes et les juges sur l'enregistrement d'une conversation en France, en Belgique, en Suisse, au Luxembourg, à Monaco et au Québec : [Enregistrer une conversation à l'insu de quelqu'un : interdit en France, permis en Belgique et au Québec](/blog/fr/enregistrer-conversation/).
+
+Sept applis d'enregistrement Android comparées selon ce que vous enregistrez sont dans [Meilleure application d'enregistreur vocal Android ? Sept applis comparées selon ce que vous enregistrez](/blog/fr/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Les caractéristiques et prix cités sont ceux publiés par les fabricants et changent souvent ; vérifiez avant d'acheter. Nous développons nous-mêmes une application d'enregistrement, comme indiqué plus haut. En France (article 226-1 du Code pénal) et en Suisse (article 179ter du Code pénal), enregistrer une conversation privée sans le consentement des autres est punissable, même pour un participant.</p>

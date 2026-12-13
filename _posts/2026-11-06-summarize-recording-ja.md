@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: ja
 permalink: /blog/ja/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: 使い方
 title: "録音をAIで要約する方法、Androidで使えるアプリ"
 description: "Androidで録音をAIで要約するには、要約機能のある録音アプリを使います。Pixel 8以降のGoogleレコーダーは文字起こしを要約し、SamsungのボイスレコーダーはGalaxy AIで文字起こしと要約を提供し、TalkSafeは録音でAI要約を押すと録音した言語のまま要約します。音声がどこへ送られるか、要約が落とすもの、原本を残す理由までまとめました。"
@@ -95,5 +95,7 @@ Galaxy AIのあるGalaxyでは、ボイスレコーダーの**Transcript Assist*
 6. 原本はそのままにします。
 
 会議を最初から最後まで録音して整理する方法は[スマホで会議を録音する方法：始まる前の言葉から要約まで](/blog/ja/meeting-recording/)にまとめました。
+
+Androidの録音アプリ7つを録音する場面別に比べた記事は[Androidの録音アプリおすすめは？7つのアプリを録音する場面別に比べました](/blog/ja/voice-recorder-apps/)です。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">他社アプリの機能は執筆時点の公式案内と報道にもとづいており、変わることがあります。私たちは録音アプリTalkSafeを作っています。</p>

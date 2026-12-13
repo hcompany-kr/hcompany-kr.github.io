@@ -4,6 +4,7 @@ ref: choosing-a-recorder
 categories: nl
 permalink: /blog/nl/choosing-a-recorder/
 date: 2026-10-08
+last_modified_at: 2026-12-13
 eyebrow: Opnemen
 title: "Wat recorders onderscheidt, is wanneer ze starten"
 description: "Clip-on-recorders, VOX-apparaten, AI-notitierecorders, telefoonapps. Wat elk ervan je aan het eind van een dag oplevert, en in welke je daarna nog iets terugvindt."
@@ -123,5 +124,7 @@ Welke soorten automatisch opnemen er zijn, staat in [Niet elke „automatische�
 Hoe je straatlawaai op de telefoon uit een opname haalt, en welke hulpmiddelen dat aankunnen, staat in [Achtergrondgeluid uit een spraakopname halen op Android](/blog/nl/remove-background-noise/).
 
 Wat artikel 139a Sr, artikel 314bis Sw. en de hoogste rechters zeggen over het opnemen van gesprekken, staat in [Mag je een gesprek stiekem opnemen? In Nederland en België wel, als je zelf meepraat](/blog/nl/gesprek-opnemen/).
+
+Zeven opname-apps voor Android, vergeleken op wat je wilt opnemen, staan in [Beste spraakrecorder-app voor Android? Zeven apps vergeleken op wat je wilt opnemen](/blog/nl/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">De genoemde gegevens en prijzen zijn opgaven van de fabrikanten en veranderen vaak; controleer ze voor aankoop. Wij maken zelf een opname-app, zoals hierboven vermeld. In het hier besproken Nederlandse taalgebied mag je een gesprek waaraan je deelneemt opnemen; strafbaar is opnemen door wie geen deelnemer is.</p>

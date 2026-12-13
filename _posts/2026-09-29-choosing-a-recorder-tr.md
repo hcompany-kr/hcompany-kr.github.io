@@ -4,6 +4,7 @@ ref: choosing-a-recorder
 categories: tr
 permalink: /blog/tr/choosing-a-recorder/
 date: 2026-09-29
+last_modified_at: 2026-12-13
 eyebrow: Kayıt
 title: "Kayıt cihazlarını birbirinden ayıran, ne zaman başladıklarıdır"
 description: "Yakaya takılan kayıt cihazları, VOX cihazları, yapay zekâlı not cihazları, telefon uygulamaları. Her birinin gün sonunda elinizde ne bıraktığı ve hangisinde sonradan bir şey bulunabildiği."
@@ -123,5 +124,7 @@ Otomatik kayıt türleri [Her “otomatik” kayıt uygulaması aynı şeyi yapm
 Bir kayıttaki sokak gürültüsünün telefonda nasıl giderileceği ve hangi araçların bunu yapabildiği [Android'de bir ses kaydındaki arka plan gürültüsü nasıl giderilir](/blog/tr/remove-background-noise/) yazısında.
 
 Türkiye'de ses kaydı almanın hukuku — TCK 133, HMK 189/2, Yargıtay'ın istisnası ve yurt dışındaki kurallar — [Gizli ses kaydı almak suç mu? Türkiye'de kendi konuşmanızı kaydetmek de suç](/blog/tr/ses-kaydi-suc-mu/) yazısında.
+
+Yedi Android kayıt uygulamasının ne kaydedeceğinize göre karşılaştırması [Android için en iyi ses kayıt uygulaması hangisi? Yedi uygulama, ne kaydedeceğinize göre karşılaştırıldı](/blog/tr/voice-recorder-apps/) yazısında.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Burada anılan özellikler ve fiyatlar üreticilerin yayımladıklarıdır ve sık değişir; satın almadan önce kontrol edin. Yukarıda belirtildiği gibi biz de bir kayıt uygulaması geliştiriyoruz. Türkiye'de katıldığınız aleni olmayan bir söyleşiyi diğerlerinin rızası olmadan kaydetmek Türk Ceza Kanunu'nun 133. maddesinin 2. fıkrasına göre suçtur.</p>

@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: en
 permalink: /blog/en/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: How-to
 title: "How to get an AI summary of a voice recording on Android"
 description: "To summarize a voice recording on Android, use a recorder app with an AI summary: Google's Recorder on Pixel 8 and later summarizes the transcript, Samsung's Voice Recorder adds transcripts and summaries with Galaxy AI, and TalkSafe summarizes a recording, when you tap AI summary, in the language it was recorded in. Where the audio goes, what a summary leaves out, and why the original stays."
@@ -95,5 +95,7 @@ So use the summary to find **which recording, and which part**. Then listen. And
 6. Keep the original.
 
 How to record an in-person meeting from the first words to the summary is in [How to record a meeting on your phone, from the first words to the summary](/blog/en/meeting-recording/).
+
+Seven Android recorder apps compared by what you need to record are in [Best voice recorder app for Android? Seven apps compared by what you need to record](/blog/en/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Feature availability for third-party apps reflects their documentation and reporting at the time of writing and can change. We make a recording app, TalkSafe.</p>

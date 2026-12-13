@@ -4,6 +4,7 @@ ref: record-audio-android
 categories: pl
 permalink: /blog/pl/record-audio-android/
 date: 2026-12-10
+last_modified_at: 2026-12-13
 eyebrow: Poradnik
 title: "Jak nagrać dźwięk telefonem z Androidem: gdzie jest dyktafon w Samsungu, Pixelu i Motoroli"
 description: "Aby nagrać dźwięk na Androidzie, otwórz wbudowaną aplikację do nagrywania i dotknij Nagraj. W Samsungu Galaxy to Dyktafon (może być w folderze Samsung; jeśli go brakuje, pobierzesz go z Galaxy Store lub Google Play), w Pixelu Rejestrator, który nagrywa dalej przy wygaszonym ekranie, a pomoc Motoroli dla moto g – 2025 nazywa swoją aplikację Recorder. TalkSafe może też zacząć nagrywanie, gdy wykryje wybrane przez ciebie słowo, i zachowuje 30 sekund sprzed startu."
@@ -86,5 +87,7 @@ Wszystkie sposoby powyżej przechodzą przez te same kroki: znaleźć aplikację
 ## Kiedy następnym razem zbliża się rozmowa
 
 Kiedy następnym razem poczujesz, że nadchodzi rozmowa, którą zechcesz zachować, są dwa sposoby, by być gotowym. Znajdź dyktafon swojego telefonu w tabeli powyżej i otwórz go już teraz albo wybierz wcześniej słowo i pozwól, by nagrywanie zaczęło się, gdy padnie. W drugim przypadku 30 sekund przed tym słowem jest już w pliku.
+
+Siedem aplikacji do nagrywania na Androida porównanych według tego, co nagrywasz, jest w [Najlepszy dyktafon na Androida? Siedem aplikacji porównanych według tego, co nagrywasz](/blog/pl/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkcje i menu innych aplikacji opisano na podstawie ich oficjalnej pomocy z chwili pisania; mogą się zmienić. Tworzymy aplikację do nagrywania TalkSafe. Informacje ogólne, nie porada prawna.</p>

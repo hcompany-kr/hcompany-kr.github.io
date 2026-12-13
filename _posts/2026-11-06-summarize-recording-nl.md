@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: nl
 permalink: /blog/nl/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: Handleiding
 title: "Een spraakopname samenvatten met AI op Android"
 description: "Om een spraakopname op Android samen te vatten, gebruik je een opname-app met een AI-samenvatting: Googles Recorder op Pixel 8 en nieuwer vat de transcriptie samen, de Samsung Spraakrecorder biedt met Galaxy AI een transcriptie en samenvatting, en TalkSafe vat een opname met één tik samen in de taal waarin hij is opgenomen. Waar het geluid heen gaat, wat een samenvatting weglaat en waarom het origineel blijft."
@@ -95,5 +95,7 @@ Gebruik de samenvatting dus om te vinden **welke opname en welk stuk**. Luister 
 6. Bewaar het origineel.
 
 Hoe je een vergadering op locatie opneemt, van de eerste zinnen tot de samenvatting, staat in [Een vergadering opnemen met je telefoon: van de eerste zinnen tot de samenvatting](/blog/nl/meeting-recording/).
+
+Zeven opname-apps voor Android, vergeleken op wat je wilt opnemen, staan in [Beste spraakrecorder-app voor Android? Zeven apps vergeleken op wat je wilt opnemen](/blog/nl/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">De functies van apps van anderen zijn gebaseerd op hun documentatie en berichtgeving op het moment van schrijven en kunnen veranderen. Wij maken de opname-app TalkSafe.</p>

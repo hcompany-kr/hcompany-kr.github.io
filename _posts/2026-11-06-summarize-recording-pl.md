@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: pl
 permalink: /blog/pl/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: Poradnik
 title: "Jak streścić nagranie głosowe za pomocą AI na Androidzie"
 description: "Aby streścić nagranie głosowe na Androidzie, używa się aplikacji do nagrywania z podsumowaniem AI: Dyktafon Google na Pixelu 8 i nowszych streszcza transkrypcję, Dyktafon Samsunga oferuje transkrypcję i podsumowanie z Galaxy AI, a TalkSafe po stuknięciu streszcza nagranie w języku, w którym je nagrano. Dokąd trafia dźwięk, co pomija podsumowanie i dlaczego oryginał zostaje."
@@ -95,5 +95,7 @@ Używaj więc podsumowania, by znaleźć **które nagranie i który fragment**. 
 6. Zachowaj oryginał.
 
 Jak nagrać spotkanie na żywo od pierwszych słów do podsumowania, opisujemy w [Jak nagrać spotkanie telefonem: od pierwszych słów do podsumowania](/blog/pl/meeting-recording/).
+
+Siedem aplikacji do nagrywania na Androida porównanych według tego, co nagrywasz, jest w [Najlepszy dyktafon na Androida? Siedem aplikacji porównanych według tego, co nagrywasz](/blog/pl/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkcje aplikacji innych firm opisano na podstawie ich dokumentacji i publikacji z chwili pisania; mogą się zmienić. Tworzymy aplikację do nagrywania TalkSafe.</p>

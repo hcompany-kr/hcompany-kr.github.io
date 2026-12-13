@@ -3,7 +3,7 @@ lang: ko
 ref: summarize-recording
 categories: ko
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: 사용법
 title: "녹음 요약 AI, 안드로이드에서 쓰는 방법"
 description: "안드로이드에서 녹음을 AI로 요약하려면 요약 기능이 있는 녹음 앱을 쓰면 됩니다. 픽셀 8 이상의 구글 녹음 앱은 받아쓰기를 요약하고, 삼성 음성 녹음은 갤럭시 AI로 받아쓰기와 요약을 제공하며, TalkSafe는 녹음에서 AI 요약을 누르면 녹음한 언어 그대로 요약합니다. 녹음이 어디로 가는지, 요약이 빠뜨리는 것, 원본을 남겨야 하는 이유까지 정리했습니다."
@@ -94,5 +94,7 @@ faq:
 6. 원본은 그대로 둡니다.
 
 회의를 처음부터 끝까지 녹음하고 정리하는 방법은 [회의 녹음, 휴대폰으로 하는 법: 시작 전의 말부터 요약까지](/blog/ko/meeting-recording/)에 정리했습니다.
+
+안드로이드 녹음 앱 7개를 녹음할 상황별로 비교한 글은 [안드로이드 녹음 앱 추천? 7개 앱을 녹음할 상황별로 비교했습니다](/blog/ko/voice-recorder-apps/)입니다.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">다른 앱의 기능은 작성 시점의 공식 안내와 보도를 기준으로 했으며 바뀔 수 있습니다. 저희는 녹음 앱 TalkSafe를 만들고 있습니다.</p>

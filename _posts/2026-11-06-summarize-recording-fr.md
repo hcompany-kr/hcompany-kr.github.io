@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: fr
 permalink: /blog/fr/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: Guide
 title: "Comment résumer un enregistrement vocal avec l'IA sur Android"
 description: "Pour résumer un enregistrement vocal sur Android, on utilise une application d'enregistrement avec résumé par IA : l'Enregistreur de Google sur Pixel 8 et ultérieurs résume la transcription, l'Enregistreur vocal de Samsung propose transcription et résumé avec Galaxy AI, et TalkSafe résume un enregistrement, d'une simple touche, dans la langue où il a été fait. Où part l'audio, ce qu'un résumé laisse de côté et pourquoi l'original reste."
@@ -97,5 +97,7 @@ Utilisez donc le résumé pour trouver **quel enregistrement, et quel passage**.
 6. Gardez l'original.
 
 Comment enregistrer une réunion en présentiel, des premiers mots au résumé, est expliqué dans [Comment enregistrer une réunion avec son téléphone, des premiers mots au résumé](/blog/fr/meeting-recording/).
+
+Sept applis d'enregistrement Android comparées selon ce que vous enregistrez sont dans [Meilleure application d'enregistreur vocal Android ? Sept applis comparées selon ce que vous enregistrez](/blog/fr/voice-recorder-apps/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Les fonctions des applications tierces reflètent leur documentation et ce qui était publié au moment de la rédaction, et peuvent changer. Nous développons une application d'enregistrement, TalkSafe.</p>

@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: tr
 permalink: /blog/tr/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 eyebrow: Rehber
 title: "Android'de ses kaydı yapay zekâ ile nasıl özetlenir"
 description: "Android'de bir ses kaydını özetlemek için yapay zekâ özeti olan bir kayıt uygulaması kullanılır: Pixel 8 ve sonrasındaki Google Kaydedici dökümü özetler, Samsung Ses Kaydedici Galaxy AI ile döküm ve özet sunar, TalkSafe ise dokunduğunuzda kaydı kaydedildiği dilde özetler. Sesin nereye gittiği, bir özetin neleri dışarıda bıraktığı ve orijinalin neden saklandığı."
@@ -97,5 +97,7 @@ Bu yüzden özeti **hangi kayıt ve hangi bölüm** olduğunu bulmak için kulla
 6. Orijinali saklayın.
 
 Yüz yüze bir toplantıyı ilk cümlelerden özete kadar nasıl kaydedeceğiniz [Toplantı telefonla nasıl kaydedilir: ilk cümlelerden özete](/blog/tr/meeting-recording/) yazısında.
+
+Yedi Android kayıt uygulamasının ne kaydedeceğinize göre karşılaştırması [Android için en iyi ses kayıt uygulaması hangisi? Yedi uygulama, ne kaydedeceğinize göre karşılaştırıldı](/blog/tr/voice-recorder-apps/) yazısında.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Diğer uygulamaların özellikleri yazıldığı tarihteki belgelerine ve haberlere dayanır ve değişebilir. Biz TalkSafe adlı bir kayıt uygulaması geliştiriyoruz.</p>
