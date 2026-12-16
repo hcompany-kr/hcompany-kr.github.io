@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: tr
 permalink: /blog/tr/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: Rehber
 title: "Android ile iPhone arasında telefon değiştirirken ses kayıtlarını taşımak"
 description: "Android'den iPhone'a ya da iPhone'dan Android'e geçerken kayıtlarınızın gelip gelmeyeceği, eski telefonu teslim etmeden önce belli olur. Apple'ın iOS'a Taşı uygulaması, Samsung Smart Switch ve Pixel Kaydedici yedeğinin neleri taşıdığı, en sağlam yol ve aynı Google hesabıyla geri yüklenen TalkSafe bulut yedeklemesi."
@@ -84,5 +84,7 @@ Her uygulamanın kayıtları telefonda nereye koyduğunu [Android'de ses kayıtl
 ## Yeni telefonu açtığınız gün
 
 Bir dahaki telefon değişikliğinde kutuyu açmadan önce tek bir şey yapın: saklamak istediğiniz kayıtları telefonun dışına gönderin. Böylece yeni telefonu açtığınız gün kayıtlarınız da fotoğraflarınız gibi orada olur.
+
+Gelen WhatsApp sesli mesajlarının nerede durduğunu ve nasıl saklanacağını [WhatsApp sesli mesajı nasıl kaydedilir? Android'de kayıt yeri ve saklama yolları](/blog/tr/save-whatsapp-voice-message/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Diğer uygulamalar ve aktarma araçları yazıldığı tarihteki resmi yardım sayfalarına göre anlatılmıştır ve değişebilir. Ses kayıt uygulaması TalkSafe'i biz geliştiriyoruz.</p>

@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: it
 permalink: /blog/it/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 eyebrow: Guida
 title: "Come inviare una registrazione vocale lunga da Android: WhatsApp, email e file troppo grandi"
 description: "Se una registrazione vocale lunga non parte, cambia strada. WhatsApp accetta documenti fino a 2 GB, Gmail personale allega fino a 25 MB e trasforma i file più grandi in un link di Google Drive. Il Registratore vocale Samsung condivide tenendo premuto > Condividi, il Registratore di Pixel con Condividi > File > Audio o con un link, e TalkSafe condivide dall'app e può ritagliare solo la parte che ti serve."
@@ -83,5 +83,7 @@ Se all'altra persona serve un solo scambio della conversazione, una possibilità
 La prossima volta che qualcuno ti chiede una registrazione, pensa a dove va prima di premere invia: WhatsApp la accetta come Documento, l'email fino a 25 MB, e ciò che è più grande va come link. Se gli serve solo un minuto, c'è anche la possibilità di inviare solo quel minuto.
 
 Dove si trova il registratore integrato su ogni telefono e come avviarlo è spiegato in [Come registrare audio con un telefono Android: dove trovare il registratore su Samsung, Pixel e Motorola](/blog/it/record-audio-android/).
+
+Dove finiscono i vocali WhatsApp ricevuti e come conservarli è spiegato in [Come salvare un vocale WhatsApp su Android e dove viene salvato](/blog/it/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">I limiti e i menu di altre app sono descritti in base alle loro guide ufficiali al momento della scrittura e possono cambiare. Realizziamo l'app di registrazione TalkSafe.</p>

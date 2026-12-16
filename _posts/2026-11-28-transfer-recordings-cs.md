@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: cs
 permalink: /blog/cs/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: Návod
 title: "Jak přenést hlasové nahrávky mezi Androidem a iPhonem při výměně telefonu"
 description: "Když přecházíte z Androidu na iPhone nebo z iPhonu na Android, jestli vás nahrávky následují, se rozhodne dřív, než odevzdáte starý telefon. Co přenese Přesun do iOS od Applu, Samsung Smart Switch a záloha Diktafonu na Pixelu, nejjistější způsob a záloha do cloudu v TalkSafe, kterou obnovíte se stejným účtem Google."
@@ -84,5 +84,7 @@ Kam která aplikace ukládá nahrávky v telefonu, popisujeme v [Kam se na Andro
 ## Den, kdy zapnete nový telefon
 
 Až budete příště měnit telefon, udělejte před otevřením krabice jedinou věc: pošlete nahrávky, které si chcete nechat, z telefonu ven. V den, kdy zapnete nový, tam pak budou stejně jako fotky.
+
+Kam se ukládají přijaté hlasové zprávy z WhatsAppu a jak je zachovat, popisujeme v [Jak uložit hlasovou zprávu z WhatsAppu na Androidu a kde je uložená](/blog/cs/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Jiné aplikace a nástroje pro přenos jsou popsány podle jejich oficiální nápovědy v době psaní a mohou se změnit. Vyvíjíme aplikaci pro nahrávání TalkSafe.</p>

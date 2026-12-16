@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: ja
 permalink: /blog/ja/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: 使い方
 title: "AndroidとiPhoneの機種変更で録音ファイルを移す方法"
 description: "AndroidからiPhoneへ、iPhoneからAndroidへ機種変更するとき、録音ファイルがついてくるかどうかは古いスマホを手放す前に決まります。Appleの「iOSに移行」、SamsungのSmart Switch、Pixelのレコーダーのバックアップが移すもの、いちばん確実な方法、そして同じGoogleアカウントで戻せるTalkSafeのクラウドバックアップまでまとめました。"
@@ -84,5 +84,7 @@ OSを乗り換えるときにいちばん確実なのは、**古いスマホで�
 ## 新しいスマホの電源を入れる日
 
 次にスマホを替えるときは、箱を開ける前に一つだけ済ませておけば十分です。残したい録音をスマホの外に送っておくこと。そうすれば新しいスマホの電源を入れた日、写真と同じように録音もそこにあります。
+
+受け取ったWhatsAppのボイスメッセージの保存先と残し方は、[WhatsAppのボイスメッセージを保存する方法：Androidの保存先と残し方](/blog/ja/save-whatsapp-voice-message/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">ほかのアプリや移行機能は執筆時点の公式案内に基づいており、変わることがあります。私たちは録音アプリTalkSafeを作っています。</p>

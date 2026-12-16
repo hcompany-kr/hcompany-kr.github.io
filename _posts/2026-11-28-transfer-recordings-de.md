@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: de
 permalink: /blog/de/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: Anleitung
 title: "Sprachaufnahmen beim Wechsel zwischen Android und iPhone mitnehmen"
 description: "Wer von Android zu iPhone oder von iPhone zu Android wechselt: Ob die Aufnahmen mitkommen, entscheidet sich vor der Abgabe des alten Handys. Was Apples „Auf iOS übertragen“, Samsung Smart Switch und das Backup des Pixel-Rekorders mitnehmen, der sicherste Weg und das TalkSafe-Cloud-Backup, das sich mit demselben Google-Konto wiederherstellen lässt."
@@ -84,5 +84,7 @@ Wo jede App Aufnahmen auf dem Handy speichert, steht in [Wo werden Sprachaufnahm
 ## Der Tag, an dem Sie das neue Handy einschalten
 
 Wenn Sie das nächste Mal das Handy wechseln, erledigen Sie vor dem Auspacken nur eines: Schicken Sie die Aufnahmen, die bleiben sollen, vom Handy herunter. Dann sind sie am Tag, an dem Sie das neue einschalten, genauso da wie Ihre Fotos.
+
+Wo empfangene WhatsApp-Sprachnachrichten gespeichert werden und wie Sie sie behalten, steht in [WhatsApp-Sprachnachricht speichern auf Android: Speicherort und Wege, sie zu behalten](/blog/de/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Andere Apps und Umzugstools sind nach deren offiziellen Hilfeseiten zum Zeitpunkt des Schreibens beschrieben und können sich ändern. Wir entwickeln die Aufnahme-App TalkSafe.</p>

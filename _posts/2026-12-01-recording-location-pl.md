@@ -4,7 +4,7 @@ ref: recording-location
 categories: pl
 permalink: /blog/pl/recording-location/
 date: 2026-12-01
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 eyebrow: Poradnik
 title: "Gdzie zapisują się nagrania głosowe na Androidzie? Jak je znaleźć na Galaxy i Pixelu"
 description: "To, gdzie nagranie głosowe zapisuje się na Androidzie, zależy od aplikacji, która je nagrała. Dyktafon Samsunga zapisuje w Moje pliki > Pamięć wewnętrzna > Recordings > Voice Recorder, nagrane rozmowy w Galaxy są w Nagranych połączeniach aplikacji Telefon, Rejestrator Google na Pixelu trzyma oryginał w aplikacji i kopię dla innych aplikacji, a TalkSafe trzyma nagrania na własnej liście."
@@ -82,5 +82,7 @@ Gdy następnym razem będziesz potrzebować nagrania, zanim otworzysz aplikację
 Limity rozmiaru i sposoby wysłania nagrania przez WhatsApp lub e-mail opisaliśmy w [Jak wysłać długie nagranie głosowe z Androida: WhatsApp, e-mail i za duże pliki](/blog/pl/send-voice-recording/).
 
 Gdzie w poszczególnych telefonach jest wbudowany dyktafon i jak go uruchomić, opisaliśmy w [Jak nagrać dźwięk telefonem z Androidem: gdzie jest dyktafon w Samsungu, Pixelu i Motoroli](/blog/pl/record-audio-android/).
+
+Gdzie zapisują się odebrane wiadomości głosowe z WhatsAppa i jak je zachować, opisaliśmy w [Jak zapisać wiadomość głosową z WhatsAppa na Androidzie i gdzie jest zapisana](/blog/pl/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Miejsca zapisu i menu innych aplikacji opisano według ich oficjalnej pomocy z dnia pisania i mogą się zmienić. Tworzymy aplikację do nagrywania TalkSafe.</p>

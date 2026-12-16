@@ -4,7 +4,7 @@ ref: recording-location
 categories: ja
 permalink: /blog/ja/recording-location/
 date: 2026-12-01
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 eyebrow: 使い方
 title: "Androidの録音ファイルの保存先：GalaxyとPixelで探す方法"
 description: "Androidで録音ファイルがどこに保存されるかは、録音したアプリが決めます。Galaxyのボイスレコーダーはマイファイル > 内部ストレージ > Recordings > Voice Recorder、Galaxyの通話録音は電話アプリの録音した通話、Pixelのレコーダーはアプリ内とほかのアプリ用のコピー、そしてアプリ内の一覧からすぐ取り出せるTalkSafeまでまとめました。"
@@ -82,5 +82,7 @@ Xiaomiなどほかのメーカーの録音アプリの保存先は公式案内�
 録音ファイルをメッセンジャーやメールで送るときのサイズ上限と送り方は、[長い録音ファイルを送る方法：WhatsApp・メールで送れないとき](/blog/ja/send-voice-recording/)にまとめました。
 
 スマホごとの標準録音アプリの場所と始め方は、[Androidスマホで録音する方法：Galaxy・Pixel・モトローラの録音アプリの場所](/blog/ja/record-audio-android/)にまとめました。
+
+受け取ったWhatsAppのボイスメッセージの保存先と残し方は、[WhatsAppのボイスメッセージを保存する方法：Androidの保存先と残し方](/blog/ja/save-whatsapp-voice-message/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">ほかのアプリの保存先やメニューは執筆時点の公式案内に基づいており、変わることがあります。私たちは録音アプリTalkSafeを作っています。</p>

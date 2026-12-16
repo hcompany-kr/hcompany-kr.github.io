@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: pl
 permalink: /blog/pl/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: Poradnik
 title: "Jak przenieść nagrania głosowe między Androidem a iPhone’em przy zmianie telefonu"
 description: "Przy przesiadce z Androida na iPhone'a albo z iPhone'a na Androida to, czy nagrania przejdą, rozstrzyga się, zanim oddasz stary telefon. Co przenoszą Przenieś do iOS od Apple, Samsung Smart Switch i kopia Dyktafonu Pixela, najpewniejszy sposób oraz kopia w chmurze TalkSafe przywracana tym samym kontem Google."
@@ -84,5 +84,7 @@ Gdzie każda aplikacja zapisuje nagrania w telefonie, opisaliśmy w [Gdzie zapis
 ## Dzień, w którym włączasz nowy telefon
 
 Następnym razem, gdy będziesz zmieniać telefon, zrób jedną rzecz przed otwarciem pudełka: wyślij poza telefon nagrania, które chcesz zachować. Wtedy w dniu, w którym włączysz nowy, będą na nim tak samo jak zdjęcia.
+
+Gdzie zapisują się odebrane wiadomości głosowe z WhatsAppa i jak je zachować, opisaliśmy w [Jak zapisać wiadomość głosową z WhatsAppa na Androidzie i gdzie jest zapisana](/blog/pl/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Inne aplikacje i narzędzia do przenoszenia opisano na podstawie ich oficjalnej pomocy z chwili pisania i mogą się zmienić. Tworzymy aplikację do nagrywania TalkSafe.</p>

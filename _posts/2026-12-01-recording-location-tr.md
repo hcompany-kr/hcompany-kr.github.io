@@ -4,7 +4,7 @@ ref: recording-location
 categories: tr
 permalink: /blog/tr/recording-location/
 date: 2026-12-01
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 eyebrow: Rehber
 title: "Android'de ses kayıtları nereye kaydedilir? Galaxy ve Pixel'de bulma yolu"
 description: "Android'de bir ses kaydının nereye kaydedildiğini kaydı yapan uygulama belirler. Samsung Ses Kaydedici Dosyalarım > Dahili depolama > Recordings > Voice Recorder klasörüne kaydeder, Galaxy arama kayıtları Telefon uygulamasındaki Kaydedilen aramalar'dadır, Pixel Kaydedici aslını uygulamada tutar ve diğer uygulamalar için bir kopya oluşturur, TalkSafe ise kayıtları kendi listesinde tutar."
@@ -82,5 +82,7 @@ Bir dahaki sefere bir kayda ihtiyacınız olduğunda, dosya uygulamasını açma
 Bir kaydı WhatsApp veya e-postayla gönderirken boyut sınırlarını ve yollarını [Android'den uzun ses kaydı nasıl gönderilir: WhatsApp, e-posta ve çok büyük dosyalar](/blog/tr/send-voice-recording/) yazısında anlattık.
 
 Her telefonda yerleşik kayıt uygulamasının nerede olduğunu ve nasıl başlatılacağını [Android telefonda ses kaydı nasıl yapılır: Samsung, Pixel ve Motorola'da ses kaydedici nerede](/blog/tr/record-audio-android/) yazısında anlattık.
+
+Gelen WhatsApp sesli mesajlarının nerede durduğunu ve nasıl saklanacağını [WhatsApp sesli mesajı nasıl kaydedilir? Android'de kayıt yeri ve saklama yolları](/blog/tr/save-whatsapp-voice-message/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Diğer uygulamaların kayıt yerleri ve menüleri yazıldığı tarihteki resmî yardım sayfalarına göre anlatılmıştır ve değişebilir. Kayıt uygulaması TalkSafe'i biz geliştiriyoruz.</p>

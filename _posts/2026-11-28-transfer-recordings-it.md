@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: it
 permalink: /blog/it/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: Guida
 title: "Come spostare le registrazioni vocali tra Android e iPhone quando cambi telefono"
 description: "Quando passi da Android a iPhone o da iPhone ad Android, se le registrazioni ti seguono si decide prima di consegnare il telefono vecchio. Cosa trasferiscono Passa a iOS di Apple, Smart Switch di Samsung e il backup del Registratore Pixel, il modo più sicuro per spostarle e il backup sul cloud di TalkSafe che si ripristina con lo stesso account Google."
@@ -84,5 +84,7 @@ Dove ogni app salva le registrazioni sul telefono è spiegato in [Dove vengono s
 ## Il giorno in cui accendi il telefono nuovo
 
 La prossima volta che cambi telefono, fai una cosa sola prima di aprire la scatola: porta fuori dal telefono le registrazioni che vuoi tenere. Così, il giorno in cui accendi quello nuovo, le registrazioni ci sono, proprio come le foto.
+
+Dove finiscono i vocali WhatsApp ricevuti e come conservarli è spiegato in [Come salvare un vocale WhatsApp su Android e dove viene salvato](/blog/it/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Le altre app e gli strumenti di trasferimento sono descritti in base alle loro guide ufficiali al momento della scrittura e possono cambiare. Realizziamo l'app di registrazione TalkSafe.</p>

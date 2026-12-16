@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: nl
 permalink: /blog/nl/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: Handleiding
 title: "Spraakopnames overzetten tussen Android en iPhone als je van telefoon wisselt"
 description: "Als je van Android naar iPhone of van iPhone naar Android overstapt, wordt vóór het inleveren van je oude telefoon beslist of je opnames meegaan. Wat Apples Zet over naar iOS, Samsung Smart Switch en de back-up van de Pixel-Recorder meenemen, de zekerste manier en de cloudback-up van TalkSafe die je met hetzelfde Google-account terugzet."
@@ -84,5 +84,7 @@ Waar elke app opnames op de telefoon bewaart, staat in [Waar worden spraakopname
 ## De dag dat je de nieuwe telefoon aanzet
 
 Als je de volgende keer van telefoon wisselt, doe dan vóór het openen van de doos één ding: stuur de opnames die je wilt houden van je telefoon af. Dan staan ze er de dag dat je de nieuwe aanzet, net als je foto's.
+
+Waar ontvangen WhatsApp-spraakberichten staan en hoe je ze bewaart, staat in [Een WhatsApp-spraakbericht opslaan op Android, en waar het staat](/blog/nl/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Andere apps en overzettools zijn beschreven op basis van hun officiële hulp op het moment van schrijven en kunnen veranderen. Wij maken de opname-app TalkSafe.</p>

@@ -4,7 +4,7 @@ ref: transfer-recordings
 categories: hi
 permalink: /blog/hi/transfer-recordings/
 date: 2026-11-28
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 eyebrow: गाइड
 title: "फ़ोन बदलते समय Android और iPhone के बीच वॉइस रिकॉर्डिंग कैसे ले जाएँ"
 description: "Android से iPhone या iPhone से Android पर जाते समय रिकॉर्डिंग साथ आएँगी या नहीं, यह पुराना फ़ोन देने से पहले तय होता है। Apple का Move to iOS, Samsung Smart Switch और Pixel Recorder का बैकअप क्या ले जाते हैं, सबसे पक्का तरीका क्या है, और उसी Google खाते से वापस लाया जाने वाला TalkSafe क्लाउड बैकअप।"
@@ -84,5 +84,7 @@ faq:
 ## नया फ़ोन चालू करने का दिन
 
 अगली बार फ़ोन बदलें, तो डिब्बा खोलने से पहले बस एक काम कर लें: जो रिकॉर्डिंग रखनी हैं, उन्हें फ़ोन से बाहर भेज दें। फिर नया फ़ोन चालू करने के दिन, फ़ोटो की तरह रिकॉर्डिंग भी वहीं होंगी।
+
+मिले हुए WhatsApp वॉइस मैसेज कहाँ सेव होते हैं और उन्हें कैसे रखें, यह [Android पर WhatsApp ऑडियो (वॉइस मैसेज) कैसे सेव करें और वह कहाँ सेव होता है](/blog/hi/save-whatsapp-voice-message/) में बताया है।
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">दूसरे ऐप्स और ट्रांसफ़र टूल लिखते समय की उनकी आधिकारिक सहायता के आधार पर बताए गए हैं और बदल सकते हैं। हम रिकॉर्डिंग ऐप TalkSafe बनाते हैं।</p>

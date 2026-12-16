@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: nl
 permalink: /blog/nl/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 eyebrow: Handleiding
 title: "Een lange spraakopname versturen vanaf Android: WhatsApp, e-mail en bestanden die te groot zijn"
 description: "Gaat een lange spraakopname niet weg, kies dan een andere route. WhatsApp neemt documenten tot 2 GB aan, een persoonlijk Gmail-account voegt tot 25 MB toe en maakt van grotere bestanden een Google Drive-link. Samsung Spraakrecorder deelt via ingedrukt houden > Delen, Google Recorder op de Pixel via Delen > Bestand > Audio of een link, en TalkSafe deelt vanuit de app en kan alleen het stuk knippen dat je nodig hebt."
@@ -83,5 +83,7 @@ Heeft de ander maar één wisseling uit het gesprek nodig, dan kun je dat stuk e
 Vraagt iemand je de volgende keer om een opname, bedenk dan voor je op versturen drukt waar hij heen gaat: WhatsApp neemt hem als Document, e-mail tot 25 MB, en alles wat groter is gaat als link. Heeft iemand maar één minuut nodig, dan kun je ook alleen die minuut sturen.
 
 Waar de ingebouwde recorder op elke telefoon zit en hoe je hem start, staat in [Audio opnemen met een Android-telefoon: waar de spraakrecorder zit op Samsung, Pixel en Motorola](/blog/nl/record-audio-android/).
+
+Waar ontvangen WhatsApp-spraakberichten staan en hoe je ze bewaart, staat in [Een WhatsApp-spraakbericht opslaan op Android, en waar het staat](/blog/nl/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Limieten en menu's van andere apps zijn beschreven volgens hun officiële hulp op het moment van schrijven en kunnen veranderen. Wij maken de opname-app TalkSafe.</p>

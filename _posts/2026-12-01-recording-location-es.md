@@ -4,7 +4,7 @@ ref: recording-location
 categories: es
 permalink: /blog/es/recording-location/
 date: 2026-12-01
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 eyebrow: Guía
 title: "¿Dónde se guardan las grabaciones de voz en Android? Cómo encontrarlas en Samsung y Pixel"
 description: "Dónde se guarda una grabación de voz en Android depende de la app que la hizo. La Grabadora de voz de Samsung guarda en Mis archivos > Almacenamiento interno > Recordings > Voice Recorder, las llamadas grabadas de Galaxy están en Llamadas grabadas de la app Teléfono, la Grabadora de Pixel guarda el original en la app y una copia para otras apps, y TalkSafe guarda las grabaciones en su propia lista."
@@ -82,5 +82,7 @@ La próxima vez que necesites una grabación, antes de abrir la app de archivos,
 Los límites de tamaño y las formas de enviar una grabación por WhatsApp o correo están en [Cómo enviar una grabación de voz larga desde Android: WhatsApp, correo y archivos demasiado grandes](/blog/es/send-voice-recording/).
 
 Dónde está la grabadora integrada en cada móvil y cómo empezar a grabar está en [Cómo grabar audio en un móvil Android: dónde está la grabadora de voz en Samsung, Pixel y Motorola](/blog/es/record-audio-android/).
+
+Dónde se guardan los audios de WhatsApp que recibes y cómo conservarlos está en [Cómo guardar un audio de WhatsApp en Android y dónde se guarda](/blog/es/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Las ubicaciones y menús de otras apps se describen según su ayuda oficial en el momento de escribir y pueden cambiar. Hacemos la app de grabación TalkSafe.</p>

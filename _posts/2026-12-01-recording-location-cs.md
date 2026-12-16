@@ -4,7 +4,7 @@ ref: recording-location
 categories: cs
 permalink: /blog/cs/recording-location/
 date: 2026-12-01
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 eyebrow: Návod
 title: "Kam se na Androidu ukládají hlasové nahrávky? Jak je najít na Galaxy a Pixelu"
 description: "Kam se hlasová nahrávka na Androidu uloží, určuje aplikace, která ji nahrála. Diktafon Samsung ukládá do Moje soubory > Interní úložiště > Recordings > Voice Recorder, nahrané hovory na Galaxy jsou v Nahraných hovorech aplikace Telefon, Záznamník Google na Pixelu drží originál v aplikaci a kopii pro jiné aplikace a TalkSafe drží nahrávky ve vlastním seznamu."
@@ -82,5 +82,7 @@ Až budete příště potřebovat nahrávku, ještě než otevřete aplikaci se 
 Limity velikosti a způsoby, jak poslat nahrávku přes WhatsApp nebo e-mail, popisujeme v [Jak poslat dlouhou hlasovou nahrávku z Androidu: WhatsApp, e-mail a příliš velké soubory](/blog/cs/send-voice-recording/).
 
 Kde je na kterém telefonu vestavěný diktafon a jak ho spustit, popisujeme v [Jak nahrávat zvuk telefonem s Androidem: kde je diktafon na Samsungu, Pixelu a Motorole](/blog/cs/record-audio-android/).
+
+Kam se ukládají přijaté hlasové zprávy z WhatsAppu a jak je zachovat, popisujeme v [Jak uložit hlasovou zprávu z WhatsAppu na Androidu a kde je uložená](/blog/cs/save-whatsapp-voice-message/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Místa uložení a nabídky jiných aplikací jsou popsány podle jejich oficiální nápovědy v době psaní a mohou se změnit. Vyvíjíme nahrávací aplikaci TalkSafe.</p>
