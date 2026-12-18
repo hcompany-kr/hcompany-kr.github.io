@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: pl
 permalink: /blog/pl/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 eyebrow: Poradnik
 title: "Jak wysłać długie nagranie głosowe z Androida: WhatsApp, e-mail i za duże pliki"
 description: "Gdy długie nagranie głosowe nie chce się wysłać, zmień drogę. WhatsApp przyjmuje dokumenty do 2 GB, prywatny Gmail dołącza do 25 MB, a większe pliki zamienia w link do Dysku Google. Dyktafon Samsunga udostępnia przez przytrzymanie > Udostępnij, Rejestrator na Pixelu przez Udostępnij > Plik > Audio albo link, a TalkSafe udostępnia z aplikacji i pozwala wyciąć tylko potrzebny fragment."
@@ -85,5 +85,7 @@ Następnym razem, gdy ktoś poprosi o nagranie, zanim naciśniesz wyślij, pomy�
 Gdzie w poszczególnych telefonach jest wbudowany dyktafon i jak go uruchomić, opisaliśmy w [Jak nagrać dźwięk telefonem z Androidem: gdzie jest dyktafon w Samsungu, Pixelu i Motoroli](/blog/pl/record-audio-android/).
 
 Gdzie zapisują się odebrane wiadomości głosowe z WhatsAppa i jak je zachować, opisaliśmy w [Jak zapisać wiadomość głosową z WhatsAppa na Androidzie i gdzie jest zapisana](/blog/pl/save-whatsapp-voice-message/).
+
+Ile może trwać jedno nagranie w każdej aplikacji, opisaliśmy w [Ile godzin można nagrywać na Androidzie? Limit czasu nagrywania według aplikacji](/blog/pl/recording-time-limit/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Limity i menu innych aplikacji opisano według ich oficjalnej pomocy z dnia pisania i mogą się zmienić. Tworzymy aplikację do nagrywania TalkSafe.</p>

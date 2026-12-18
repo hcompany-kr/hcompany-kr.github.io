@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: cs
 permalink: /blog/cs/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 eyebrow: Návod
 title: "Jak poslat dlouhou hlasovou nahrávku z Androidu: WhatsApp, e-mail a příliš velké soubory"
 description: "Když dlouhá hlasová nahrávka neodchází, změňte cestu. WhatsApp přijímá dokumenty do 2 GB, osobní Gmail připojí do 25 MB a větší soubory převede na odkaz na Disk Google. Diktafon Samsung sdílí podržením > Sdílet, Záznamník Google na Pixelu přes Sdílet > Soubor > Zvuk nebo odkazem a TalkSafe sdílí z aplikace a umí vystřihnout jen potřebnou část."
@@ -85,5 +85,7 @@ Až vás příště někdo požádá o nahrávku, zamyslete se před odesláním
 Kde je na kterém telefonu vestavěný diktafon a jak ho spustit, popisujeme v [Jak nahrávat zvuk telefonem s Androidem: kde je diktafon na Samsungu, Pixelu a Motorole](/blog/cs/record-audio-android/).
 
 Kam se ukládají přijaté hlasové zprávy z WhatsAppu a jak je zachovat, popisujeme v [Jak uložit hlasovou zprávu z WhatsAppu na Androidu a kde je uložená](/blog/cs/save-whatsapp-voice-message/).
+
+Jak dlouho může jedna nahrávka v každé aplikaci trvat, popisujeme v [Jak dlouho lze nahrávat na Androidu? Limit délky nahrávání podle aplikace](/blog/cs/recording-time-limit/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Limity a nabídky jiných aplikací jsou popsány podle jejich oficiální nápovědy v době psaní a mohou se změnit. Vyvíjíme nahrávací aplikaci TalkSafe.</p>

@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: ja
 permalink: /blog/ja/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 eyebrow: 使い方
 title: "長い録音ファイルを送る方法：WhatsApp・メールで送れないとき"
 description: "長い録音ファイルが送れないときは、送る経路を変えます。WhatsAppは「書類」で送れば2GBまで、個人のGmailは添付25MBまでで、超えるとGoogleドライブのリンクに変わります。Galaxyのボイスレコーダーは長押しして共有、Pixelのレコーダーは共有 > ファイル > 音声かリンク、TalkSafeはアプリ内から共有し、必要な部分だけ切り取って送れます。"
@@ -85,5 +85,7 @@ LINEなどほかのメッセージアプリや、ほかのメーカーの録音�
 スマホごとの標準録音アプリの場所と始め方は、[Androidスマホで録音する方法：Galaxy・Pixel・モトローラの録音アプリの場所](/blog/ja/record-audio-android/)にまとめました。
 
 受け取ったWhatsAppのボイスメッセージの保存先と残し方は、[WhatsAppのボイスメッセージを保存する方法：Androidの保存先と残し方](/blog/ja/save-whatsapp-voice-message/)にまとめました。
+
+アプリごとに1回で何時間まで録音できるかは、[Androidは1回で何時間まで録音できる？録音アプリ別の録音時間の上限](/blog/ja/recording-time-limit/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">ほかのアプリの上限やメニューは執筆時点の公式案内に基づいており、変わることがあります。私たちは録音アプリTalkSafeを作っています。</p>

@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: de
 permalink: /blog/de/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 eyebrow: Anleitung
 title: "Lange Sprachaufnahme von Android senden: WhatsApp, E-Mail und Dateien, die zu groß sind"
 description: "Wenn eine lange Sprachaufnahme nicht rausgeht, wählen Sie einen anderen Weg. WhatsApp nimmt Dokumente bis 2 GB, private Gmail-Konten hängen bis 25 MB an und machen aus größeren Dateien einen Google-Drive-Link. Der Samsung-Sprachrekorder teilt per Gedrückthalten > Teilen, Pixels Rekorder per Teilen > Datei > Audio oder als Link, und TalkSafe teilt aus der App und kann nur den benötigten Teil herausschneiden."
@@ -85,5 +85,7 @@ Wenn Sie das nächste Mal um eine Aufnahme gebeten werden, überlegen Sie vor de
 Wo der vorinstallierte Rekorder auf welchem Handy ist und wie man ihn startet, steht in [Mit dem Android-Handy Audio aufnehmen: wo der Sprachrekorder auf Samsung, Pixel und Motorola ist](/blog/de/record-audio-android/).
 
 Wo empfangene WhatsApp-Sprachnachrichten gespeichert werden und wie Sie sie behalten, steht in [WhatsApp-Sprachnachricht speichern auf Android: Speicherort und Wege, sie zu behalten](/blog/de/save-whatsapp-voice-message/).
+
+Wie lange eine Aufnahme in jeder App laufen kann, steht in [Wie lange kann man mit dem Android-Handy aufnehmen? Aufnahmedauer je nach App](/blog/de/recording-time-limit/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Grenzen und Menüs anderer Apps sind nach deren offiziellen Hilfeseiten zum Zeitpunkt des Schreibens beschrieben und können sich ändern. Wir entwickeln die Aufnahme-App TalkSafe.</p>

@@ -4,6 +4,7 @@ ref: voice-recorder-apps
 categories: cs
 permalink: /blog/cs/voice-recorder-apps/
 date: 2026-12-13
+last_modified_at: 2026-12-18
 eyebrow: Návod
 title: "Nejlepší diktafon pro Android? Sedm aplikací porovnaných podle toho, co nahráváte"
 description: "Nejlepší aplikace diktafonu pro Android závisí na tom, co nahráváte. Na celé přednášky a schůzky Diktafon Samsung, Záznamník Google, Easy Voice Recorder nebo Smart Voice Recorder; na přepis Záznamník Google, Galaxy AI, Easy Voice Recorder nebo Otter; na hudbu a hluk Dolby On; na rozhovory, které začnou bez varování, TalkSafe, který začne nahrávat po rozpoznání zvoleného slova a ponechá 30 sekund předtím."
@@ -84,5 +85,7 @@ Kam se soubor uloží, určuje aplikace, která nahrávala; místo pro každou z
 ## Jedna otázka, než si vyberete
 
 Pokud stále váháte, pomůže představit si příští nahrávku. Je-li to přednáška nebo schůzka se známým začátkem, stačí kterákoli aplikace z tabulky, která se spouští tlačítkem. Je-li to věta, kterou nelze předvídat, podívejte se, zda zůstane 30 sekund před tlačítkem.
+
+Jak dlouho může jedna nahrávka v každé aplikaci trvat, popisujeme v [Jak dlouho lze nahrávat na Androidu? Limit délky nahrávání podle aplikace](/blog/cs/recording-time-limit/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkce jiných aplikací popisujeme podle jejich stránek Google Play a oficiální nápovědy v době psaní a mohou se změnit. Vyvíjíme TalkSafe, jednu ze zde porovnaných aplikací.</p>

@@ -4,6 +4,7 @@ ref: voice-recorder-apps
 categories: nl
 permalink: /blog/nl/voice-recorder-apps/
 date: 2026-12-13
+last_modified_at: 2026-12-18
 eyebrow: Handleiding
 title: "Beste spraakrecorder-app voor Android? Zeven apps vergeleken op wat je wilt opnemen"
 description: "De beste spraakrecorder-app voor Android hangt af van wat je opneemt. Voor hele colleges en vergaderingen Samsungs Spraakrecorder, Googles Recorder, Easy Voice Recorder of Smart Voice Recorder; voor transcripties Googles Recorder, Galaxy AI, Easy Voice Recorder of Otter; voor muziek en lawaai Dolby On; voor gesprekken die onaangekondigd beginnen TalkSafe, dat start als een gekozen woord wordt gedetecteerd en de 30 seconden ervoor bewaart."
@@ -84,5 +85,7 @@ De zes apps hierboven beginnen allemaal op hetzelfde moment met opnemen: als iem
 ## Eén vraag voordat je kiest
 
 Twijfel je nog, dan helpt het om je de volgende opname voor te stellen. Is het een college of vergadering met een bekend begintijdstip, dan volstaat elke app uit de tabel die met een knop start. Is het een zin die je niet kunt voorspellen, kijk dan of de 30 seconden vóór de knop bewaard blijven.
+
+Hoe lang één opname in elke app kan duren, staat in [Hoe lang kun je opnemen op Android? Maximale opnameduur per app](/blog/nl/recording-time-limit/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Functies van andere apps zijn beschreven volgens hun Google Play-pagina's en officiële hulp op het moment van schrijven en kunnen veranderen. Wij maken TalkSafe, een van de hier vergeleken apps.</p>

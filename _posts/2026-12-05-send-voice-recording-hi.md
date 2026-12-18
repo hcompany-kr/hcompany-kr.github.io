@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: hi
 permalink: /blog/hi/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 eyebrow: गाइड
 title: "Android से लंबी वॉइस रिकॉर्डिंग कैसे भेजें: WhatsApp, ईमेल और बहुत बड़ी फ़ाइलें"
 description: "लंबी वॉइस रिकॉर्डिंग न जाए तो भेजने का रास्ता बदलें। WhatsApp पर Document के रूप में 2 GB तक भेज सकते हैं, पर्सनल Gmail में 25 MB तक अटैचमेंट जाता है और उससे बड़ी फ़ाइल Google Drive लिंक बन जाती है। Samsung Voice Recorder में दबाकर रखें > Share, Pixel Recorder में Share > File > Audio या लिंक, और TalkSafe ऐप के अंदर से शेयर करता है और सिर्फ़ ज़रूरी हिस्सा काट सकता है।"
@@ -85,5 +85,7 @@ Google के अनुसार पर्सनल Gmail अकाउंट स
 किस फ़ोन में बिल्ट-इन रिकॉर्डर कहाँ है और उसे कैसे शुरू करें, यह [Android फ़ोन से ऑडियो कैसे रिकॉर्ड करें: Samsung, Pixel और Motorola में वॉइस रिकॉर्डर कहाँ है](/blog/hi/record-audio-android/) में बताया है।
 
 मिले हुए WhatsApp वॉइस मैसेज कहाँ सेव होते हैं और उन्हें कैसे रखें, यह [Android पर WhatsApp ऑडियो (वॉइस मैसेज) कैसे सेव करें और वह कहाँ सेव होता है](/blog/hi/save-whatsapp-voice-message/) में बताया है।
+
+हर ऐप में एक रिकॉर्डिंग कितनी लंबी हो सकती है, यह [Android में एक बार में कितने घंटे रिकॉर्डिंग हो सकती है? ऐप के हिसाब से रिकॉर्डिंग समय की सीमा](/blog/hi/recording-time-limit/) में बताया है।
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">दूसरे ऐप की सीमाएँ और मेन्यू लिखते समय की उनकी आधिकारिक मदद के अनुसार बताए गए हैं और बदल सकते हैं। हम रिकॉर्डिंग ऐप TalkSafe बनाते हैं।</p>

@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: ja
 permalink: /blog/ja/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 eyebrow: 使い方
 title: "Androidスマホで録音する方法：Galaxy・Pixel・モトローラの録音アプリの場所"
 description: "Androidで録音するには、標準の録音アプリを開いて録音ボタンを押します。Galaxyは「ボイスレコーダー」（Samsungフォルダ内にあることがあり、なければGalaxy StoreかGoogle Playから入手）、Pixelは画面が消えても録音が続く「レコーダー」、モトローラはmoto g – 2025のヘルプでは「Recorder」です。TalkSafeは設定した言葉が検知されると、直前の30秒から録音を残します。"
@@ -89,5 +89,7 @@ Xiaomi、OPPO、vivoなどほかのメーカーの標準録音アプリは、現
 次に、ぜひ残しておきたい会話が近づいてきたら、方法は2つあります。上の表で自分のスマホの録音アプリを探して今のうちに開いておく方法と、言葉をひとつ決めておき、それが出たときに録音が始まるようにしておく方法です。2つ目なら、その言葉の前の30秒もすでにファイルに入っています。
 
 Androidの録音アプリ7つを録音する場面別に比べた記事は[Androidの録音アプリおすすめは？7つのアプリを録音する場面別に比べました](/blog/ja/voice-recorder-apps/)です。
+
+アプリごとに1回で何時間まで録音できるかは、[Androidは1回で何時間まで録音できる？録音アプリ別の録音時間の上限](/blog/ja/recording-time-limit/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">ほかのアプリの機能とメニューは執筆時点の公式案内にもとづいており、変わることがあります。私たちは録音アプリTalkSafeを作っています。法的助言ではなく一般的な情報です。</p>

@@ -4,7 +4,7 @@ ref: send-voice-recording
 categories: en
 permalink: /blog/en/send-voice-recording/
 date: 2026-12-05
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 eyebrow: How-to
 title: "How to send a long voice recording from Android: WhatsApp, email and files that are too large"
 description: "When a long voice recording won't send, change the route. WhatsApp takes documents up to 2 GB, personal Gmail attaches up to 25 MB and turns anything bigger into a Google Drive link. Galaxy Voice Recorder shares with tap and hold > Share, Pixel Recorder with Share > File > Audio or a link, and TalkSafe shares from inside the app and can trim just the part you need."
@@ -85,5 +85,7 @@ Next time someone asks for a recording, think about where it's going before you 
 Where the built-in recorder is on each phone, and how to start it, is in [How to record audio on an Android phone: finding the voice recorder on Samsung, Pixel and Motorola](/blog/en/record-audio-android/).
 
 Where received WhatsApp voice messages are stored, and how to keep them, is in [How to save a WhatsApp voice message on Android, and where it is stored](/blog/en/save-whatsapp-voice-message/).
+
+How long one recording can run in each app is in [How long can you record audio on Android? Recording time limits by app](/blog/en/recording-time-limit/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Other apps' limits and menus are described from their official help at the time of writing and may change. We make the recording app TalkSafe.</p>
