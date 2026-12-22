@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: ja
 permalink: /blog/ja/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: 使い方
 title: "Androidは1回で何時間まで録音できる？録音アプリ別の録音時間の上限"
 description: "Androidで1回に録音できる時間はアプリによって違います。PixelのレコーダーはGoogleの案内で最大18時間、Smart Voice Recorderは空き容量しだいで1ファイル約2GB、Easy Voice Recorderは時間制限なしと案内しています。Samsungのボイスレコーダーは最大の長さを公開しておらず、Transcript Assistは3時間未満のファイルだけを処理します。上限より先に録音を止めるものと、長いファイルの送り方もまとめました。"
@@ -86,5 +87,7 @@ iPhoneのアプリ、モトローラ・シャオミの録音アプリ、通話�
 ## 次の長い録音の前に
 
 会議や講義を丸ごと録音するなら、空き容量を確かめ、画面ロックで止まらないよう録音アプリのバッテリー設定を変え、Galaxyなら3時間を超えるときは休憩で新しく録音を始める、という準備のしかたがあります。本当に必要なのがある言葉が出るその瞬間なら、TalkSafeに単語をひとつ決めておくだけで、録音はそこから始まり、直前の30秒もすでに残っています。
+
+ロック画面からすぐ録音を始める方法は、[Androidのロック画面からすぐ録音を始める方法（Galaxy・Pixel）](/blog/ja/record-from-lock-screen/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">数値は執筆時点のGoogle Pixelヘルプ、Samsung Newsroom UK、Samsungコミュニティ、各アプリのGoogle Playの説明に基づき、アプリの更新で変わることがあります。TalkSafeは私たちが作っています。</p>

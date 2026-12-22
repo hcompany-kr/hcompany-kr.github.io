@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: de
 permalink: /blog/de/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Anleitung
 title: "Wie lange kann man mit dem Android-Handy aufnehmen? Aufnahmedauer je nach App"
 description: "Wie lange eine Aufnahme auf Android laufen kann, hängt von der App ab. Googles Rekorder auf Pixel nimmt bis zu 18 Stunden auf, Smart Voice Recorder nennt eine vom Speicher abhängige Aufnahmezeit mit etwa 2 GB pro Datei, und Easy Voice Recorder gibt kein Zeitlimit an. Samsung veröffentlicht kein Limit für den Sprachrekorder, Transcript Assist verarbeitet aber nur Dateien unter 3 Stunden. Was eine lange Aufnahme früher stoppen kann und wie Sie sie verschicken."
@@ -88,5 +89,7 @@ In Deutschland und der Schweiz ist es auch für Gesprächsteilnehmer strafbar, e
 ## Vor Ihrer nächsten langen Aufnahme
 
 Wenn Sie eine ganze Besprechung oder Vorlesung aufnehmen wollen, können Sie vorher den freien Speicher prüfen, die Akkunutzung Ihres Rekorders so einstellen, dass die Bildschirmsperre ihn nicht stoppt, und auf einem Galaxy in einer Pause neu starten, wenn es länger als 3 Stunden wird. Wenn Sie eigentlich den Moment brauchen, in dem etwas gesagt wird, sorgt ein in TalkSafe festgelegtes Wort dafür, dass die Aufnahme genau dort beginnt, mit den 30 Sekunden davor schon gespeichert.
+
+Wie man eine Aufnahme direkt vom Sperrbildschirm startet, steht in [Aufnahme vom Sperrbildschirm starten: so geht es auf Android (Galaxy und Pixel)](/blog/de/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Angaben laut Google-Pixel-Hilfe, Samsung Newsroom UK, Samsung Community und dem Google-Play-Eintrag jeder App zum Zeitpunkt des Schreibens; Limits können sich mit App-Updates ändern. TalkSafe entwickeln wir.</p>

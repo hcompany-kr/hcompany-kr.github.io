@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: tr
 permalink: /blog/tr/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Rehber
 title: "Android telefonda ses kaydı nasıl yapılır: Samsung, Pixel ve Motorola'da ses kaydedici nerede"
 description: "Android'de ses kaydı yapmak için telefonun yerleşik kayıt uygulamasını açıp Kaydet'e dokunursunuz. Samsung Galaxy'de bu Ses Kaydedici'dir (Samsung klasöründe olabilir; yoksa Galaxy Store'dan veya Google Play'den indirilir), Pixel'de ekran kapansa da kayda devam eden Kaydedici'dir, Motorola'nın moto g – 2025 yardımı ise uygulamayı Recorder olarak adlandırır. TalkSafe, belirlediğiniz bir kelime algılandığında da kaydı başlatabilir ve önceki 30 saniyeyi saklar."
@@ -91,5 +91,7 @@ Bir dahaki sefere saklamak isteyeceğiniz bir konuşmanın yaklaştığını his
 Yedi Android kayıt uygulamasının ne kaydedeceğinize göre karşılaştırması [Android için en iyi ses kayıt uygulaması hangisi? Yedi uygulama, ne kaydedeceğinize göre karşılaştırıldı](/blog/tr/voice-recorder-apps/) yazısında.
 
 Her uygulamada tek bir kaydın ne kadar sürebileceğini [Android'de tek seferde kaç saat ses kaydı yapılır? Uygulamaya göre kayıt süresi sınırı](/blog/tr/recording-time-limit/) yazısında anlattık.
+
+Kaydı doğrudan kilit ekranından başlatmayı [Android'de kilit ekranından ses kaydı nasıl başlatılır (Galaxy ve Pixel)](/blog/tr/record-from-lock-screen/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Diğer uygulamaların özellikleri ve menüleri, yazının hazırlandığı tarihteki resmi yardımlarına göre anlatılmıştır ve değişebilir. Biz TalkSafe ses kayıt uygulamasını geliştiriyoruz. Genel bilgidir, hukuki tavsiye değildir.</p>

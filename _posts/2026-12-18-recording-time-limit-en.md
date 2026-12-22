@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: en
 permalink: /blog/en/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: How-to
 title: "How long can you record audio on Android? Recording time limits by app"
 description: "How long one recording can run on Android depends on the app. Google's Pixel Recorder records up to 18 hours, Smart Voice Recorder says recording time depends on storage with about 2 GB per file, and Easy Voice Recorder lists no time limit. Samsung publishes no limit for Voice Recorder, though Transcript Assist only processes files under 3 hours. What stops a long recording sooner, and how to send it."
@@ -86,5 +87,7 @@ Recording for hours is a way of not missing anything. But what you need later is
 ## Before your next long recording
 
 If you're about to record a whole meeting or lecture, one way to prepare is to check the free storage, set your recorder's battery use so the lock screen doesn't stop it, and on a Galaxy, start a new recording at a break if it will run past 3 hours. If what you really need is the moment something gets said, setting a word in TalkSafe means the recording starts right there, with the 30 seconds before already kept.
+
+How to start a recording straight from the lock screen is in [How to start recording from the lock screen on Android (Galaxy and Pixel)](/blog/en/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Figures from Google's Pixel Help, Samsung Newsroom UK, the Samsung Community and each app's Google Play listing at the time of writing; limits can change with app updates. We make TalkSafe.</p>

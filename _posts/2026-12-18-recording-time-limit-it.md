@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: it
 permalink: /blog/it/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Guida
 title: "Quanto si può registrare con Android? Limite di tempo di registrazione per app"
 description: "Quanto può durare una registrazione su Android dipende dall'app. Il Registratore di Google sui Pixel registra fino a 18 ore, Smart Voice Recorder dice che il tempo dipende dallo spazio libero, con circa 2 GB per file, ed Easy Voice Recorder indica nessun limite di tempo. Samsung non pubblica un limite per il Registratore vocale, ma Transcript Assist elabora solo file sotto le 3 ore. Cosa può fermare prima una registrazione lunga e come inviarla."
@@ -86,5 +87,7 @@ Registrare per ore è un modo per non perdere nulla. Ma quello che poi ti serve 
 ## Prima della tua prossima registrazione lunga
 
 Se stai per registrare un'intera riunione o lezione, un modo per prepararti è controllare lo spazio libero, impostare la batteria del registratore perché il blocco dello schermo non lo fermi e, su un Galaxy, avviare una nuova registrazione in una pausa se supererai le 3 ore. Se quello che ti serve davvero è il momento in cui viene detta una cosa, scegliere una parola in TalkSafe fa partire la registrazione proprio lì, con i 30 secondi precedenti già conservati.
+
+Come iniziare a registrare direttamente dalla schermata di blocco è spiegato in [Come registrare audio con lo schermo bloccato su Android (Galaxy e Pixel)](/blog/it/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Dati dalla guida di Google Pixel, Samsung Newsroom UK, la Community Samsung e la scheda Google Play di ogni app al momento della stesura; i limiti possono cambiare con gli aggiornamenti. TalkSafe lo sviluppiamo noi.</p>

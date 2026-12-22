@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: cs
 permalink: /blog/cs/hands-free-recording/
 date: 2026-10-06
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Návod
 title: "Jak začít nahrávat, aniž byste se dotkli telefonu"
 description: "Čtyři způsoby, jak na Androidu spustit nahrávání bez rukou, co každý z nich skutečně vyžaduje a které fungují při zamčené obrazovce s telefonem v kapse."
@@ -37,7 +37,7 @@ Co tedy spustí nahrávání bez rukou?
 
 | Způsob | Co ho spustí | Funguje při zamčené obrazovce | Ponechá to, co zaznělo předtím |
 | --- | --- | --- | --- |
-| Widget nebo zkratka | Klepnutí | Ne — potřebuje obrazovku | Ne |
+| Widget nebo zkratka | Klepnutí | Na Galaxy přes widget na zamykací obrazovce (probudit obrazovku a klepnout) | Ne |
 | Nahrávání v nastavený čas | Nastavený čas | Ano | Ne |
 | Příkaz hlasovému asistentovi | Váš hlas, směřovaný na asistenta | Ano, ale odpovídá nahlas | Ne |
 | Nahrávání po klíčovém slově | Jakékoli vyslovené klíčové slovo | Ano, potichu | Ano, s průběžnou pamětí |
@@ -49,6 +49,8 @@ Rozdíly jsou větší, než naznačuje tabulka.
 Widget na domovské obrazovce ušetří dva kroky: nemusíte otevírat aplikaci a klepat v ní na nahrávání. Obrazovku ale stejně musíte probudit a klepnout.
 
 Užitečné, když máte vteřinu a volnou ruku. K ničemu v situaci, ze které tahle otázka pochází.
+
+Na Galaxy může být widget Diktafonu i na zamykací obrazovce a tam na něj klepnete bez odemykání. Jak ho přidat, popisujeme v [Jak spustit nahrávání ze zamčené obrazovky na Androidu (Galaxy a Pixel)](/blog/cs/record-from-lock-screen/).
 
 ## Nahrávání v nastavený čas
 

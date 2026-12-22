@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: es
 permalink: /blog/es/hands-free-recording/
 date: 2026-08-25
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Cómo hacerlo
 title: "Cómo empezar a grabar sin tocar el móvil"
 description: "Cuatro formas de iniciar una grabación sin las manos en Android, qué exige cada una, y cuál sigue funcionando con la pantalla bloqueada y el teléfono en el bolsillo."
@@ -35,7 +35,7 @@ Así que la pregunta es: ¿qué arranca una grabación sin usar las manos?
 
 | Método | Se activa con | Con pantalla bloqueada | Conserva lo anterior |
 | --- | --- | --- | --- |
-| Widget o acceso directo | Un toque | No | No |
+| Widget o acceso directo | Un toque | En Galaxy, con un widget de bloqueo (encender la pantalla y tocar) | No |
 | Grabación programada | Una hora fijada | Sí | No |
 | Orden a un asistente de voz | Tu voz | Sí, pero responde en alto | No |
 | Grabadora por palabra clave | Cualquier voz que diga la palabra | Sí, en silencio | Sí |
@@ -47,6 +47,8 @@ Las diferencias pesan más de lo que sugiere la tabla.
 Un widget en la pantalla de inicio ahorra dos pasos: ya no hay que abrir la aplicación ni buscar el botón dentro.
 
 Pero **sigue habiendo que encender la pantalla y tocar.** Sirve cuando tienes un segundo y una mano libre. No sirve en la situación que originó la pregunta.
+
+En un Galaxy, el widget de la Grabadora de voz también puede estar en la pantalla de bloqueo, y ese se toca sin desbloquear. Cómo añadirlo está en [Cómo grabar audio con la pantalla bloqueada en Android (Galaxy y Pixel)](/blog/es/record-from-lock-screen/).
 
 ## Grabación programada
 

@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: hi
 permalink: /blog/hi/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: गाइड
 title: "Android फ़ोन से ऑडियो कैसे रिकॉर्ड करें: Samsung, Pixel और Motorola में वॉइस रिकॉर्डर कहाँ है"
 description: "Android पर ऑडियो रिकॉर्ड करने के लिए फ़ोन का बिल्ट-इन रिकॉर्डर ऐप खोलें और Record पर टैप करें। Samsung Galaxy में यह Voice Recorder है (यह Samsung फ़ोल्डर में हो सकता है; न हो तो Galaxy Store या Google Play से डाउनलोड करें), Pixel में Recorder है जो स्क्रीन बंद होने पर भी रिकॉर्ड करता रहता है, और moto g – 2025 के लिए Motorola की मदद इसे Recorder कहती है। TalkSafe आपके चुने हुए शब्द के पहचाने जाने पर भी रिकॉर्डिंग शुरू कर सकता है और उससे पहले के 30 सेकंड भी रखता है।"
@@ -91,5 +91,7 @@ Xiaomi, OPPO, vivo और दूसरी कंपनियों के बि
 Android के सात रिकॉर्डिंग ऐप की तुलना, आप क्या रिकॉर्ड करते हैं उसके हिसाब से, [Android के लिए सबसे अच्छा वॉइस रिकॉर्डर ऐप कौन-सा? सात ऐप की तुलना, आप क्या रिकॉर्ड करते हैं उसके हिसाब से](/blog/hi/voice-recorder-apps/) में है।
 
 हर ऐप में एक रिकॉर्डिंग कितनी लंबी हो सकती है, यह [Android में एक बार में कितने घंटे रिकॉर्डिंग हो सकती है? ऐप के हिसाब से रिकॉर्डिंग समय की सीमा](/blog/hi/recording-time-limit/) में बताया है।
+
+सीधे लॉक स्क्रीन से रिकॉर्डिंग शुरू करने का तरीका [Android में लॉक स्क्रीन से ऑडियो रिकॉर्डिंग कैसे शुरू करें (Galaxy और Pixel)](/blog/hi/record-from-lock-screen/) में बताया है।
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">दूसरे ऐप की सुविधाएँ और मेन्यू लिखते समय की उनकी आधिकारिक मदद के आधार पर बताए गए हैं और बदल सकते हैं। हम रिकॉर्डिंग ऐप TalkSafe बनाते हैं। यह सामान्य जानकारी है, क़ानूनी सलाह नहीं।</p>

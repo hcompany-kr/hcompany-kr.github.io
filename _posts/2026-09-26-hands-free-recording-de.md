@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: de
 permalink: /blog/de/hands-free-recording/
 date: 2026-09-26
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Anleitung
 title: "Aufnahme starten, ohne das Telefon zu berühren"
 description: "Vier Wege, auf Android freihändig eine Aufnahme zu starten, was jeder davon tatsächlich voraussetzt und welche auch bei gesperrtem Bildschirm und Telefon in der Tasche funktionieren."
@@ -37,7 +37,7 @@ Also: Was startet eine Aufnahme ohne die Hände?
 
 | Methode | Startet durch | Funktioniert bei gesperrtem Bildschirm | Behält, was davor gesagt wurde |
 | --- | --- | --- | --- |
-| Widget oder Verknüpfung | Antippen | Nein – braucht den Bildschirm | Nein |
+| Widget oder Verknüpfung | Antippen | Auf dem Galaxy per Sperrbildschirm-Widget (Bildschirm wecken und tippen) | Nein |
 | Zeitgesteuerte Aufnahme | Eine festgelegte Uhrzeit | Ja | Nein |
 | Befehl an den Sprachassistenten | Ihre Stimme, an ihn gerichtet | Ja, aber er antwortet laut | Nein |
 | Aufnahme per Schlüsselwort | Ein beliebiges gesprochenes Schlüsselwort | Ja, lautlos | Ja, mit laufendem Puffer |
@@ -49,6 +49,8 @@ Die Unterschiede sind größer, als die Tabelle vermuten lässt.
 Ein Widget auf dem Startbildschirm spart zwei Schritte: Man muss die App nicht mehr öffnen und dort auf Aufnahme tippen. Den Bildschirm wecken und tippen muss man aber trotzdem.
 
 Nützlich, wenn man eine Sekunde und eine freie Hand hat. Nutzlos in der Situation, aus der die Frage stammt.
+
+Auf einem Galaxy kann das Sprachrekorder-Widget auch auf dem Sperrbildschirm liegen und lässt sich dort ohne Entsperren antippen. Wie man es hinzufügt, steht in [Aufnahme vom Sperrbildschirm starten: so geht es auf Android (Galaxy und Pixel)](/blog/de/record-from-lock-screen/).
 
 ## Zeitgesteuerte Aufnahme
 

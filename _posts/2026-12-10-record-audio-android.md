@@ -3,7 +3,7 @@ lang: ko
 ref: record-audio-android
 categories: ko
 date: 2026-12-10
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: 사용법
 title: "안드로이드 휴대폰으로 녹음하는 법: 갤럭시·픽셀·모토로라 녹음 앱 찾기"
 description: "안드로이드에서 녹음하려면 기본 녹음 앱을 열고 녹음 버튼을 누르면 됩니다. 갤럭시는 '음성 녹음' 앱(삼성 폴더 안에 있을 수 있고, 없으면 갤럭시 스토어나 구글 플레이에서 받기), 픽셀은 화면이 꺼져도 녹음이 이어지는 '녹음' 앱, 모토로라는 moto g – 2025 안내 기준 'Recorder' 앱입니다. TalkSafe는 정해 둔 단어가 감지되면 지나간 30초부터 녹음을 남깁니다."
@@ -90,5 +90,7 @@ faq:
 안드로이드 녹음 앱 7개를 녹음할 상황별로 비교한 글은 [안드로이드 녹음 앱 추천? 7개 앱을 녹음할 상황별로 비교했습니다](/blog/ko/voice-recorder-apps/)입니다.
 
 앱마다 한 번에 몇 시간까지 녹음되는지는 [안드로이드는 한 번에 몇 시간까지 녹음될까? 녹음 앱별 녹음 시간 한도](/blog/ko/recording-time-limit/)에 정리했습니다.
+
+잠금화면에서 앱을 찾지 않고 바로 녹음을 시작하는 방법은 [잠금화면에서 바로 녹음 시작하는 법: 갤럭시·픽셀·TalkSafe 비교](/blog/ko/record-from-lock-screen/)에 정리했습니다.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">다른 앱의 기능과 메뉴는 작성 시점의 공식 안내를 기준으로 했으며 바뀔 수 있습니다. 저희는 녹음 앱 TalkSafe를 만들고 있습니다. 법률 자문이 아닌 일반 정보입니다.</p>

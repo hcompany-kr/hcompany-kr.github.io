@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: tr
 permalink: /blog/tr/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Rehber
 title: "Android'de tek seferde kaç saat ses kaydı yapılır? Uygulamaya göre kayıt süresi sınırı"
 description: "Android'de tek bir kaydın ne kadar sürebileceği uygulamaya bağlıdır. Pixel'deki Google Kaydedici 18 saate kadar kaydeder, Smart Voice Recorder sürenin depolama alanına bağlı olduğunu ve dosya başına yaklaşık 2 GB sınır olduğunu söyler, Easy Voice Recorder ise süre sınırı olmadığını belirtir. Samsung, Ses Kaydedici için sınır yayımlamıyor; ancak Transcript Assist yalnızca 3 saatten kısa dosyaları işliyor. Uzun bir kaydı daha önce durdurabilecekler ve nasıl gönderileceği."
@@ -88,5 +89,7 @@ Türkiye'de katıldığınız bir konuşmayı rıza olmadan kaydetmek TCK 133/2'
 ## Bir sonraki uzun kayıttan önce
 
 Bütün bir toplantıyı ya da dersi kaydedecekseniz, boş depolamaya bakmak, ekran kilidi durdurmasın diye kaydedicinizin pil ayarını değiştirmek ve Galaxy'de 3 saati geçecekse bir arada yeni kayıt başlatmak bir hazırlık yoludur. Asıl ihtiyacınız bir şeyin söylendiği an ise, TalkSafe'te bir kelime belirlemek kaydın tam orada başlamasını ve önceki 30 saniyenin zaten saklanmış olmasını sağlar.
+
+Kaydı doğrudan kilit ekranından başlatmayı [Android'de kilit ekranından ses kaydı nasıl başlatılır (Galaxy ve Pixel)](/blog/tr/record-from-lock-screen/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Rakamlar yazının yazıldığı tarihteki Google Pixel yardımı, Samsung Newsroom UK, Samsung Community ve her uygulamanın Google Play açıklamasına dayanır; sınırlar güncellemelerle değişebilir. TalkSafe'i biz geliştiriyoruz.</p>

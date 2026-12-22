@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: fr
 permalink: /blog/fr/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Guide
 title: "Combien de temps peut-on enregistrer sur Android ? Durée d'enregistrement maximale par appli"
 description: "La durée d'un enregistrement sur Android dépend de l'appli. L'Enregistreur de Google sur Pixel enregistre jusqu'à 18 heures, Smart Voice Recorder indique une durée qui dépend du stockage, avec environ 2 Go par fichier, et Easy Voice Recorder n'annonce aucune limite de temps. Samsung ne publie pas de limite pour l'Enregistreur vocal, mais Transcript Assist ne traite que les fichiers de moins de 3 heures. Ce qui peut arrêter plus tôt un long enregistrement, et comment l'envoyer."
@@ -88,5 +89,7 @@ En France et en Suisse, enregistrer sans consentement des paroles privées est p
 ## Avant votre prochain long enregistrement
 
 Si vous allez enregistrer une réunion ou un cours en entier, vous pouvez vérifier le stockage libre, régler la batterie de votre enregistreur pour que le verrouillage de l'écran ne l'arrête pas et, sur un Galaxy, relancer un enregistrement pendant une pause si cela doit dépasser 3 heures. Si ce dont vous avez vraiment besoin, c'est le moment où quelque chose est dit, choisir un mot dans TalkSafe fait démarrer l'enregistrement juste là, avec les 30 secondes d'avant déjà gardées.
+
+Lancer un enregistrement directement depuis l'écran de verrouillage est expliqué dans [Enregistrer un audio depuis l'écran verrouillé sur Android (Galaxy et Pixel)](/blog/fr/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Chiffres d'après l'aide Google Pixel, Samsung Newsroom UK, la Samsung Community et la fiche Google Play de chaque appli au moment de la rédaction ; les limites peuvent changer avec les mises à jour. Nous développons TalkSafe.</p>

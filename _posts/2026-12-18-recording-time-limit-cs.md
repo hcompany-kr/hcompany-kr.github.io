@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: cs
 permalink: /blog/cs/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Návod
 title: "Jak dlouho lze nahrávat na Androidu? Limit délky nahrávání podle aplikace"
 description: "Jak dlouho může jedna nahrávka na Androidu trvat, záleží na aplikaci. Záznamník Google na Pixelu nahrává až 18 hodin, Smart Voice Recorder uvádí, že čas závisí na volném úložišti, s limitem asi 2 GB na soubor, a Easy Voice Recorder časový limit neuvádí. Samsung limit pro Diktafon nezveřejňuje, ale Transcript Assist zpracuje jen soubory kratší než 3 hodiny. Co může dlouhou nahrávku zastavit dřív a jak ji poslat."
@@ -86,5 +87,7 @@ Nahrávat celé hodiny je způsob, jak nic nepropásnout. Jenže později často
 ## Před dalším dlouhým nahráváním
 
 Chystáte-li se nahrát celou schůzku nebo přednášku, můžete předem zkontrolovat volné úložiště, nastavit baterii diktafonu tak, aby ho zámek obrazovky nezastavil, a na Galaxy o přestávce spustit novou nahrávku, pokud to přesáhne 3 hodiny. Pokud ve skutečnosti potřebujete okamžik, kdy něco zazní, slovo zvolené v TalkSafe zajistí, že nahrávka začne právě tam, a 30 sekund předtím už bude uložených.
+
+Jak spustit nahrávání přímo ze zamykací obrazovky, popisujeme v [Jak spustit nahrávání ze zamčené obrazovky na Androidu (Galaxy a Pixel)](/blog/cs/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Údaje podle nápovědy Google Pixel, Samsung Newsroom UK, Samsung Community a popisu každé aplikace v Google Play v době psaní; limity se mohou s aktualizacemi změnit. TalkSafe vyvíjíme my.</p>

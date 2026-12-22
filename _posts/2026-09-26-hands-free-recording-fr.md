@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: fr
 permalink: /blog/fr/hands-free-recording/
 date: 2026-09-26
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Pratique
 title: "Lancer un enregistrement sans toucher son téléphone"
 description: "Quatre façons de démarrer un enregistrement mains libres sur Android, ce que chacune demande vraiment, et lesquelles fonctionnent encore écran verrouillé, téléphone dans la poche."
@@ -37,7 +37,7 @@ Alors : qu'est-ce qui lance un enregistrement sans les mains ?
 
 | Méthode | Se déclenche par | Fonctionne écran verrouillé | Garde ce qui a été dit avant |
 | --- | --- | --- | --- |
-| Widget ou raccourci | Un appui | Non, il faut l'écran | Non |
+| Widget ou raccourci | Un appui | Sur Galaxy, avec un widget de verrouillage (allumer l'écran et appuyer) | Non |
 | Enregistrement programmé | Une heure fixée | Oui | Non |
 | Commande à l'assistant vocal | Votre voix, adressée à lui | Oui, mais il répond à voix haute | Non |
 | Enregistreur à mot-clé | N'importe quel mot-clé prononcé | Oui, en silence | Oui, avec une mémoire tampon |
@@ -49,6 +49,8 @@ Les différences comptent plus que le tableau ne le laisse penser.
 Un widget sur l'écran d'accueil supprime deux étapes : plus besoin d'ouvrir l'application puis d'appuyer sur enregistrer. Mais il faut toujours réveiller l'écran et appuyer.
 
 Utile quand vous avez une seconde et une main libre. Inutile dans la situation qui a fait naître la question.
+
+Sur un Galaxy, le widget Enregistreur vocal peut aussi être placé sur l'écran de verrouillage, et se touche alors sans déverrouiller. La marche à suivre est dans [Enregistrer un audio depuis l'écran verrouillé sur Android (Galaxy et Pixel)](/blog/fr/record-from-lock-screen/).
 
 ## Enregistrement programmé
 

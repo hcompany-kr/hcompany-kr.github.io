@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: nl
 permalink: /blog/nl/hands-free-recording/
 date: 2026-10-06
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Handleiding
 title: "Een opname starten zonder je telefoon aan te raken"
 description: "Vier manieren om op Android handsfree een opname te starten, wat elk ervan echt vereist en welke werken met een vergrendeld scherm en de telefoon in je zak."
@@ -37,7 +37,7 @@ Dus: wat start een opname zonder handen?
 
 | Methode | Start door | Werkt met vergrendeld scherm | Bewaart wat ervoor gezegd werd |
 | --- | --- | --- | --- |
-| Widget of snelkoppeling | Een tik | Nee — heeft het scherm nodig | Nee |
+| Widget of snelkoppeling | Een tik | Op Galaxy met een vergrendelscherm-widget (scherm wekken en tikken) | Nee |
 | Opname op een vast tijdstip | Een ingesteld tijdstip | Ja | Nee |
 | Opdracht aan de spraakassistent | Jouw stem, tegen de assistent | Ja, maar die antwoordt hardop | Nee |
 | Opname op een trefwoord | Elk uitgesproken trefwoord | Ja, geluidloos | Ja, met doorlopende buffer |
@@ -49,6 +49,8 @@ De verschillen zijn groter dan de tabel doet vermoeden.
 Een widget op het startscherm spaart twee stappen uit: je hoeft de app niet te openen en daar op opnemen te tikken. Het scherm wekken en tikken moet je nog steeds.
 
 Handig als je een seconde en een vrije hand hebt. Nutteloos in de situatie waar de vraag vandaan komt.
+
+Op een Galaxy kan de Spraakrecorder-widget ook op het vergrendelscherm staan, en daar tik je erop zonder te ontgrendelen. Hoe je hem toevoegt, staat in [Audio opnemen vanaf het vergrendelscherm op Android (Galaxy en Pixel)](/blog/nl/record-from-lock-screen/).
 
 ## Opname op een vast tijdstip
 

@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: fr
 permalink: /blog/fr/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Guide
 title: "Enregistrer un audio avec un téléphone Android : où trouver l'enregistreur sur Samsung, Pixel et Motorola"
 description: "Pour enregistrer un audio sur Android, ouvrez l'enregistreur intégré du téléphone et touchez Enregistrer. Sur un Samsung Galaxy, c'est Enregistreur vocal (il peut se trouver dans le dossier Samsung ; sinon, il se télécharge sur le Galaxy Store ou Google Play), sur un Pixel c'est Enregistreur, qui continue d'enregistrer écran éteint, et l'aide Motorola du moto g – 2025 appelle son appli Recorder. TalkSafe peut aussi lancer un enregistrement quand un mot que vous avez choisi est détecté, en gardant les 30 secondes d'avant."
@@ -91,5 +91,7 @@ La prochaine fois que vous sentez venir une conversation que vous voudrez garder
 Sept applis d'enregistrement Android comparées selon ce que vous enregistrez sont dans [Meilleure application d'enregistreur vocal Android ? Sept applis comparées selon ce que vous enregistrez](/blog/fr/voice-recorder-apps/).
 
 La durée maximale d'un enregistrement dans chaque appli est expliquée dans [Combien de temps peut-on enregistrer sur Android ? Durée d'enregistrement maximale par appli](/blog/fr/recording-time-limit/).
+
+Lancer un enregistrement directement depuis l'écran de verrouillage est expliqué dans [Enregistrer un audio depuis l'écran verrouillé sur Android (Galaxy et Pixel)](/blog/fr/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Les fonctions et menus des autres applis sont décrits d'après leur aide officielle au moment de la rédaction et peuvent changer. Nous développons l'appli d'enregistrement TalkSafe. Information générale, pas un conseil juridique.</p>

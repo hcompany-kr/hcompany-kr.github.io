@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: de
 permalink: /blog/de/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Anleitung
 title: "Mit dem Android-Handy Audio aufnehmen: wo der Sprachrekorder auf Samsung, Pixel und Motorola ist"
 description: "Um auf Android Audio aufzunehmen, öffnen Sie den vorinstallierten Rekorder und tippen auf Aufnehmen. Auf einem Samsung Galaxy ist das der Sprachrekorder (er kann im Samsung-Ordner liegen; fehlt er, gibt es ihn im Galaxy Store oder bei Google Play), auf einem Pixel der Rekorder, der bei ausgeschaltetem Bildschirm weiter aufnimmt, und Motorolas Hilfe für das moto g – 2025 nennt seine App Recorder. TalkSafe kann eine Aufnahme auch starten, wenn ein von Ihnen festgelegtes Wort erkannt wird, samt den 30 Sekunden davor."
@@ -91,5 +91,7 @@ Wenn Sie das nächste Mal ein Gespräch kommen sehen, das Sie behalten möchten,
 Sieben Aufnahme-Apps für Android, verglichen danach, was Sie aufnehmen, finden Sie in [Beste Diktiergerät-App für Android? Sieben Aufnahme-Apps im Vergleich, je nachdem, was Sie aufnehmen](/blog/de/voice-recorder-apps/).
 
 Wie lange eine Aufnahme in jeder App laufen kann, steht in [Wie lange kann man mit dem Android-Handy aufnehmen? Aufnahmedauer je nach App](/blog/de/recording-time-limit/).
+
+Wie man eine Aufnahme direkt vom Sperrbildschirm startet, steht in [Aufnahme vom Sperrbildschirm starten: so geht es auf Android (Galaxy und Pixel)](/blog/de/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funktionen und Menüs anderer Apps sind nach deren offiziellen Hilfen zum Zeitpunkt des Schreibens beschrieben und können sich ändern. Wir entwickeln die Aufnahme-App TalkSafe. Allgemeine Information, keine Rechtsberatung.</p>

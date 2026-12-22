@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: it
 permalink: /blog/it/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Guida
 title: "Come registrare audio con un telefono Android: dove trovare il registratore su Samsung, Pixel e Motorola"
 description: "Per registrare audio su Android si apre il registratore integrato del telefono e si tocca Registra. Su un Samsung Galaxy è Registratore vocale (può trovarsi nella cartella Samsung; se manca, si scarica da Galaxy Store o Google Play), su un Pixel è Registratore, che continua a registrare a schermo spento, e la guida Motorola per il moto g – 2025 chiama la sua app Recorder. TalkSafe può anche avviare la registrazione quando rileva una parola scelta da te, conservando i 30 secondi precedenti."
@@ -91,5 +91,7 @@ La prossima volta che senti arrivare una conversazione che vorrai conservare, ci
 Sette app di registrazione per Android confrontate in base a cosa devi registrare sono in [Il miglior registratore vocale per Android? Sette app a confronto in base a cosa devi registrare](/blog/it/voice-recorder-apps/).
 
 Quanto può durare una registrazione in ogni app è spiegato in [Quanto si può registrare con Android? Limite di tempo di registrazione per app](/blog/it/recording-time-limit/).
+
+Come iniziare a registrare direttamente dalla schermata di blocco è spiegato in [Come registrare audio con lo schermo bloccato su Android (Galaxy e Pixel)](/blog/it/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funzioni e menu di altre app sono descritti in base alle loro guide ufficiali al momento della scrittura e possono cambiare. Noi sviluppiamo l'app di registrazione TalkSafe. Informazioni generali, non consulenza legale.</p>

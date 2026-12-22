@@ -4,6 +4,7 @@ ref: recording-time-limit
 categories: nl
 permalink: /blog/nl/recording-time-limit/
 date: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Handleiding
 title: "Hoe lang kun je opnemen op Android? Maximale opnameduur per app"
 description: "Hoe lang één opname op Android kan duren, hangt af van de app. Googles Recorder op Pixel neemt tot 18 uur op, Smart Voice Recorder zegt dat de opnametijd van de opslag afhangt, met ongeveer 2 GB per bestand, en Easy Voice Recorder noemt geen tijdslimiet. Samsung publiceert geen limiet voor Spraakrecorder, maar Transcript Assist verwerkt alleen bestanden korter dan 3 uur. Wat een lange opname eerder kan stoppen en hoe je hem verstuurt."
@@ -86,5 +87,7 @@ Urenlang opnemen is een manier om niets te missen. Maar wat je later nodig hebt,
 ## Voor je volgende lange opname
 
 Ga je een hele vergadering of een heel college opnemen, dan kun je vooraf de vrije opslag controleren, het batterijgebruik van je recorder zo instellen dat de schermvergrendeling hem niet stopt en op een Galaxy in een pauze opnieuw starten als het langer dan 3 uur duurt. Heb je eigenlijk het moment nodig waarop iets gezegd wordt, dan zorgt een woord dat je in TalkSafe kiest ervoor dat de opname precies daar begint, met de 30 seconden ervoor al bewaard.
+
+Hoe je direct vanaf het vergrendelscherm een opname start, staat in [Audio opnemen vanaf het vergrendelscherm op Android (Galaxy en Pixel)](/blog/nl/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Cijfers volgens de Google Pixel-hulp, Samsung Newsroom UK, de Samsung Community en de Google Play-pagina van elke app op het moment van schrijven; limieten kunnen met updates veranderen. Wij maken TalkSafe.</p>

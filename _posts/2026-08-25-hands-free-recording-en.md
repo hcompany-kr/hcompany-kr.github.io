@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: en
 permalink: /blog/en/hands-free-recording/
 date: 2026-08-25
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: How to
 title: "How to start recording without touching your phone"
 description: "Four ways to begin a recording hands-free on Android, what each one actually requires, and which ones keep working with the screen locked and the phone in your pocket."
@@ -35,7 +35,7 @@ So: what actually starts a recording without your hands?
 
 | Method | Starts on | Works with screen locked | Keeps audio from before |
 | --- | --- | --- | --- |
-| Widget or shortcut | A tap | No — needs the screen | No |
+| Widget or shortcut | A tap | On Galaxy, with a lock screen widget (wake the screen and tap) | No |
 | Scheduled recording | A set time | Yes | No |
 | Voice assistant command | Your voice, spoken to it | Yes, but it responds out loud | No |
 | Keyword-triggered recorder | Any spoken keyword | Yes, silently | Yes, with a rolling buffer |
@@ -47,6 +47,8 @@ The differences matter more than the table suggests, so here is what each one re
 A home-screen widget removes two steps — you no longer open the app and press record inside it. But you still have to wake the screen and tap.
 
 Useful when you have a second and a free hand. Useless in the situation that produced the question.
+
+On a Galaxy, a Voice Recorder widget can also sit on the lock screen, and you can tap that one without unlocking. How to add it is in [How to start recording from the lock screen on Android (Galaxy and Pixel)](/blog/en/record-from-lock-screen/).
 
 ## Scheduled recording
 

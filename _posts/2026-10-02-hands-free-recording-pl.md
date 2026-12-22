@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: pl
 permalink: /blog/pl/hands-free-recording/
 date: 2026-10-02
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Poradnik
 title: "Jak zacząć nagrywać, nie dotykając telefonu"
 description: "Cztery sposoby na rozpoczęcie nagrywania bez rąk na Androidzie, czego każdy z nich naprawdę wymaga i które działają przy zablokowanym ekranie, z telefonem w kieszeni."
@@ -37,7 +37,7 @@ Co więc uruchamia nagrywanie bez rąk?
 
 | Metoda | Co ją uruchamia | Działa przy zablokowanym ekranie | Zachowuje to, co padło wcześniej |
 | --- | --- | --- | --- |
-| Widżet lub skrót | Dotknięcie | Nie — potrzebuje ekranu | Nie |
+| Widżet lub skrót | Dotknięcie | W Galaxy przez widżet na ekranie blokady (wybudzić ekran i stuknąć) | Nie |
 | Nagrywanie o ustalonej godzinie | Ustawiona godzina | Tak | Nie |
 | Polecenie dla asystenta głosowego | Twój głos skierowany do asystenta | Tak, ale odpowiada na głos | Nie |
 | Nagrywanie po słowie kluczowym | Dowolne wypowiedziane słowo kluczowe | Tak, bezgłośnie | Tak, z buforem w tle |
@@ -49,6 +49,8 @@ Różnice są większe, niż sugeruje tabela.
 Widżet na ekranie głównym oszczędza dwa kroki: nie trzeba otwierać aplikacji i naciskać w niej przycisku nagrywania. Ekran trzeba jednak nadal obudzić i go dotknąć.
 
 Przydatne, gdy masz sekundę i wolną rękę. Bezużyteczne w sytuacji, z której bierze się to pytanie.
+
+W Galaxy widżet Dyktafonu może być też na ekranie blokady i tam stuka się go bez odblokowywania. Jak go dodać, opisaliśmy w [Jak nagrywać dźwięk przy zablokowanym ekranie na Androidzie (Galaxy i Pixel)](/blog/pl/record-from-lock-screen/).
 
 ## Nagrywanie o ustalonej godzinie
 

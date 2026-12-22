@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: tr
 permalink: /blog/tr/hands-free-recording/
 date: 2026-09-26
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Nasıl yapılır
 title: "Telefona dokunmadan kayda nasıl başlanır"
 description: "Android'de eller serbest kayda başlamanın dört yolu, her birinin gerçekte ne gerektirdiği ve hangilerinin ekran kilitliyken, telefon cebinizdeyken de çalıştığı."
@@ -37,7 +37,7 @@ Peki eller serbestken kaydı ne başlatır?
 
 | Yöntem | Neyle başlar | Ekran kilitliyken çalışır mı | Öncesinde söyleneni saklar mı |
 | --- | --- | --- | --- |
-| Widget veya kısayol | Dokunma | Hayır, ekran gerekir | Hayır |
+| Widget veya kısayol | Dokunma | Galaxy'de kilit ekranı widget'ıyla (ekranı uyandırıp dokunarak) | Hayır |
 | Zamanlanmış kayıt | Belirlenen saat | Evet | Hayır |
 | Sesli asistan komutu | Ona yönelttiğiniz sesiniz | Evet, ama yüksek sesle yanıt verir | Hayır |
 | Anahtar kelimeyle kayıt | Söylenen herhangi bir anahtar kelime | Evet, sessizce | Evet, sürekli arabellekle |
@@ -49,6 +49,8 @@ Farklar tablonun gösterdiğinden daha önemli.
 Ana ekrandaki bir widget iki adımı ortadan kaldırır: uygulamayı açıp içinde kayda basmanız gerekmez. Ama yine de ekranı uyandırıp dokunmanız gerekir.
 
 Bir saniyeniz ve boş bir eliniz varsa işe yarar. Bu soruyu doğuran durumda ise işe yaramaz.
+
+Galaxy'de Ses Kaydedici widget'ı kilit ekranına da konabilir ve ona kilidi açmadan dokunulabilir. Nasıl ekleneceği [Android'de kilit ekranından ses kaydı nasıl başlatılır (Galaxy ve Pixel)](/blog/tr/record-from-lock-screen/) yazısında.
 
 ## Zamanlanmış kayıt
 

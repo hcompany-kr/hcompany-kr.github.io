@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: it
 permalink: /blog/it/hands-free-recording/
 date: 2026-08-25
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Come si fa
 title: "Come iniziare a registrare senza toccare il telefono"
 description: "Quattro modi per avviare una registrazione senza le mani su Android, cosa richiede ciascuno, e quale continua a funzionare a schermo bloccato con il telefono in tasca."
@@ -35,7 +35,7 @@ Quindi: che cosa fa partire una registrazione senza usare le mani?
 
 | Metodo | Si attiva con | A schermo bloccato | Conserva il prima |
 | --- | --- | --- | --- |
-| Widget o scorciatoia | Un tocco | No | No |
+| Widget o scorciatoia | Un tocco | Su Galaxy, con un widget di blocco (accendere lo schermo e toccare) | No |
 | Registrazione programmata | Un orario fissato | Sì | No |
 | Comando all'assistente vocale | La tua voce | Sì, ma risponde ad alta voce | No |
 | Registratore a parola chiave | Chiunque pronunci la parola | Sì, in silenzio | Sì |
@@ -47,6 +47,8 @@ Le differenze pesano più di quanto la tabella suggerisca.
 Un widget sulla schermata iniziale risparmia due passaggi: non devi più aprire l'app né cercare il pulsante dentro.
 
 Ma **devi comunque accendere lo schermo e toccare.** Utile quando hai un secondo e una mano libera. Inutile nella situazione che ha generato la domanda.
+
+Su un Galaxy il widget del Registratore vocale può stare anche nella schermata di blocco, e lì si tocca senza sbloccare. Come aggiungerlo è in [Come registrare audio con lo schermo bloccato su Android (Galaxy e Pixel)](/blog/it/record-from-lock-screen/).
 
 ## Registrazione programmata
 

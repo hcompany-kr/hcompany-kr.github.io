@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: es
 permalink: /blog/es/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 eyebrow: Guía
 title: "Cómo grabar audio en un móvil Android: dónde está la grabadora de voz en Samsung, Pixel y Motorola"
 description: "Para grabar audio en Android, abre la grabadora que trae el móvil y pulsa Grabar. En un Samsung Galaxy es Grabadora de voz (puede estar en la carpeta Samsung; si no está, se descarga de Galaxy Store o Google Play), en un Pixel es Grabadora, que sigue grabando con la pantalla apagada, y la ayuda de Motorola para el moto g – 2025 llama a su app Recorder. TalkSafe también puede empezar a grabar cuando detecta una palabra que tú eliges, guardando los 30 segundos anteriores."
@@ -91,5 +91,7 @@ La próxima vez que intuyas una conversación que vas a querer guardar, hay dos 
 Siete grabadoras para Android comparadas según lo que necesitas grabar están en [¿La mejor grabadora de voz para Android? Siete apps comparadas según lo que necesitas grabar](/blog/es/voice-recorder-apps/).
 
 Cuánto puede durar una grabación en cada app está en [¿Cuánto tiempo se puede grabar en Android? Límite de tiempo de grabación por app](/blog/es/recording-time-limit/).
+
+Cómo empezar a grabar directamente desde la pantalla de bloqueo está en [Cómo grabar audio con la pantalla bloqueada en Android (Galaxy y Pixel)](/blog/es/record-from-lock-screen/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Las funciones y menús de otras apps se describen según su ayuda oficial en el momento de escribir y pueden cambiar. Nosotros hacemos la app de grabación TalkSafe. Información general, no asesoramiento legal.</p>

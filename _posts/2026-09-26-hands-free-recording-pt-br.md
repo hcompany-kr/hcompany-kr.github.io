@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: pt-br
 permalink: /blog/pt-br/hands-free-recording/
 date: 2026-09-26
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 eyebrow: Como fazer
 title: "Como começar a gravar sem tocar no celular"
 description: "Quatro jeitos de começar uma gravação sem usar as mãos no Android, o que cada um realmente exige e quais continuam funcionando com a tela bloqueada e o celular no bolso."
@@ -37,7 +37,7 @@ Então: o que começa uma gravação sem as mãos?
 
 | Método | Começa com | Funciona com a tela bloqueada | Guarda o que foi dito antes |
 | --- | --- | --- | --- |
-| Widget ou atalho | Um toque | Não, precisa da tela | Não |
+| Widget ou atalho | Um toque | No Galaxy, com um widget de bloqueio (acender a tela e tocar) | Não |
 | Gravação agendada | Um horário definido | Sim | Não |
 | Comando ao assistente de voz | Sua voz, dirigida a ele | Sim, mas ele responde em voz alta | Não |
 | Gravador por palavra-chave | Qualquer palavra-chave falada | Sim, em silêncio | Sim, com buffer contínuo |
@@ -49,6 +49,8 @@ As diferenças importam mais do que a tabela sugere.
 Um widget na tela inicial elimina dois passos: você não precisa mais abrir o app e apertar gravar lá dentro. Mas ainda precisa acordar a tela e tocar.
 
 Útil quando você tem um segundo e uma mão livre. Inútil na situação que gerou a pergunta.
+
+No Galaxy, o widget do Gravador de Voz também pode ficar na tela de bloqueio, e ali você toca nele sem desbloquear. Como adicioná-lo está em [Como gravar áudio com a tela bloqueada no Android (Galaxy e Pixel)](/blog/pt-br/record-from-lock-screen/).
 
 ## Gravação agendada
 
