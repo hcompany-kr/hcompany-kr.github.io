@@ -4,7 +4,7 @@ ref: recording-law-de
 categories: de
 permalink: /blog/de/gespraech-aufnehmen/
 date: 2026-10-14
-last_modified_at: 2026-10-23
+last_modified_at: 2026-12-24
 eyebrow: Recht
 title: "Gespräch heimlich aufnehmen: In Deutschland strafbar, in Österreich nicht – und was das vor Gericht heißt"
 description: "Wer ein Gespräch ohne Einwilligung aufnimmt, macht sich in Deutschland und der Schweiz auch als Teilnehmer strafbar. In Österreich, Liechtenstein und Belgien nicht – dort ist die Weitergabe das Problem. Was § 201 StGB, § 120 StGB, Art. 179ter StGB und die Gerichte sagen."
@@ -156,5 +156,7 @@ Was am Küchentisch über Unterhalt, Haus und Rente gesagt wurde und warum es vo
 - [Schweizerisches Strafgesetzbuch, Art. 179ter und 179quinquies (Fedlex)](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_179_ter)
 - [Schweizerische Zivilprozessordnung, Art. 152 (Fedlex)](https://www.fedlex.admin.ch/eli/cc/2010/262/de#art_152)
 
+
+Wie man ein persönliches Gespräch mit dem Handy aufnimmt, steht in [Gespräch mit dem Handy aufnehmen: geplante Treffen und Gespräche, die plötzlich wichtig werden](/blog/de/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Allgemeine Information, keine Rechtsberatung. Die genannten Entscheidungen wurden zum Zeitpunkt der Veröffentlichung geprüft; die Rechtsprechung entwickelt sich weiter. Im Einzelfall eine Anwältin oder einen Anwalt fragen.</p>

@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: nl
 permalink: /blog/nl/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 eyebrow: Handleiding
 title: "Audio opnemen met een Android-telefoon: waar de spraakrecorder zit op Samsung, Pixel en Motorola"
 description: "Om audio op te nemen op Android open je de ingebouwde recorder van de telefoon en tik je op Opnemen. Op een Samsung Galaxy is dat Spraakrecorder (die kan in de map Samsung staan; ontbreekt hij, dan download je hem uit de Galaxy Store of Google Play), op een Pixel Recorder, die doorgaat als het scherm uit gaat, en Motorola's hulp voor de moto g – 2025 noemt de app Recorder. TalkSafe kan ook een opname starten als een woord dat je hebt gekozen wordt gedetecteerd, inclusief de 30 seconden ervoor."
@@ -93,5 +93,7 @@ Zeven opname-apps voor Android, vergeleken op wat je wilt opnemen, staan in [Bes
 Hoe lang één opname in elke app kan duren, staat in [Hoe lang kun je opnemen op Android? Maximale opnameduur per app](/blog/nl/recording-time-limit/).
 
 Hoe je direct vanaf het vergrendelscherm een opname start, staat in [Audio opnemen vanaf het vergrendelscherm op Android (Galaxy en Pixel)](/blog/nl/record-from-lock-screen/).
+
+Hoe je een gesprek aan tafel met je telefoon opneemt, staat in [Een gesprek opnemen met je telefoon: afspraken en gesprekken die ineens belangrijk worden](/blog/nl/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Functies en menu's van andere apps zijn beschreven volgens hun officiële hulp op het moment van schrijven en kunnen veranderen. Wij maken de opname-app TalkSafe. Algemene informatie, geen juridisch advies.</p>

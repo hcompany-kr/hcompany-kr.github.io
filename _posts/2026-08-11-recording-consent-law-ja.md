@@ -4,6 +4,7 @@ ref: recording-law-ja
 categories: ja
 permalink: /blog/ja/recording-consent-law/
 date: 2026-08-11
+last_modified_at: 2026-12-24
 eyebrow: 法律
 title: "日本には「盗聴罪」がありません"
 description: "当事者による秘密録音は原則として適法です。ただし判断の枠組みは人格権で、基準は「著しく反社会的か」。録ることと広めることの違いまで。"
@@ -136,5 +137,7 @@ faq:
 相手が警察官でも、自分が当事者の会話です。職務質問や取調べの録音は[職務質問や取調べを録音してもいいのか](/blog/ja/recording-police/)で13か国を比べています。
 
 探偵や記者のように聞き込みをする人が、会話を壊さずに記録する方法は[聞き込みで録音機を出すと、会話が変わります](/blog/ja/interview-recording/)にあります。
+
+対面の会話をスマホで録音する方法は、[会話をスマホで録音する方法：約束した話から、急に始まった大事な話まで](/blog/ja/record-conversation/)にまとめました。
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">この記事は一般的な情報提供であり、法的助言ではありません。個別の事案については弁護士にご相談ください。</p>

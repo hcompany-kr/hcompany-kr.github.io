@@ -4,6 +4,7 @@ ref: recording-law-us
 categories: en
 permalink: /blog/en/recording-consent-law/
 date: 2026-08-03
+last_modified_at: 2026-12-24
 eyebrow: Law
 title: "Is it legal to record a conversation you're in?"
 description: "Federal law says yes. Your state might say otherwise. The line that actually matters, and where people get it wrong."
@@ -85,5 +86,7 @@ Recording lawfully and being able to use the recording are two different questio
 The same rule applies when the other person is a police officer. Recording a stop or an interview is compared across thirteen countries in [can you record the police?](/blog/en/recording-police/)
 
 How investigators, detectives and journalists can record an interview without breaking it, and where federal law draws the line, is in [Put a recorder on the table and the interview changes](/blog/en/interview-recording/).
+
+How to record a face-to-face conversation with your phone is covered in [How to record an in-person conversation on your phone, even one that starts without warning](/blog/en/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">This is general information, not legal advice. For a specific situation, talk to a lawyer in your jurisdiction.</p>

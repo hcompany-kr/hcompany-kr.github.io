@@ -4,6 +4,7 @@ ref: recording-law-fr
 categories: fr
 permalink: /blog/fr/enregistrer-conversation/
 date: 2026-10-14
+last_modified_at: 2026-12-24
 eyebrow: Droit
 title: "Enregistrer une conversation à l'insu de quelqu'un : interdit en France, permis en Belgique et au Québec"
 description: "En France et en Suisse, enregistrer sans consentement des paroles privées est puni, même pour un participant. En Belgique et au Québec, le participant peut enregistrer. Et depuis décembre 2023, un enregistrement clandestin peut être recevable devant le juge civil français. Ce que disent les textes et les juges."
@@ -151,5 +152,7 @@ Enregistrer une consultation chez le médecin, et ce qu'on peut obtenir par écr
 Ce qui a été promis à l'entretien d'embauche et ne figure pas dans le contrat — offre ou promesse, informations écrites — est traité dans [Le contrat de travail ne reprend pas ce qui a été promis à l'entretien : France, Belgique, Suisse et Québec](/blog/fr/contrat-different-entretien-embauche/).
 
 Ce qui a été dit sur l'argent et les enfants avant un divorce par consentement mutuel, et pourquoi seule la convention compte : [Divorce par consentement mutuel : ce qui a été dit à la table de la cuisine ne compte que dans la convention](/blog/fr/divorce-par-consentement-mutuel/).
+
+La marche à suivre pour enregistrer un échange en face à face avec un téléphone est dans [Comment enregistrer une conversation en face à face avec son téléphone, même quand elle commence sans prévenir](/blog/fr/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Information générale, pas un conseil juridique. Les décisions citées ont été vérifiées à la date de publication ; la jurisprudence évolue. Pour un cas précis, consultez un avocat.</p>

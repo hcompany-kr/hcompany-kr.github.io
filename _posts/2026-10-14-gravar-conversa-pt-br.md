@@ -4,6 +4,7 @@ ref: recording-law-pt-br
 categories: pt-br
 permalink: /blog/pt-br/gravar-conversa/
 date: 2026-10-14
+last_modified_at: 2026-12-24
 eyebrow: Lei
 title: "Gravar conversa sem a outra pessoa saber é crime? No Brasil e em Portugal, a resposta é oposta"
 description: "No Brasil, gravar uma conversa da qual você participa é lícito e vale como prova, com uma exceção na Justiça Eleitoral. Em Portugal, a mesma gravação é crime, mesmo que as palavras tenham sido ditas a você. O que dizem o STF, o TST, a Lei 9.296 e o artigo 199.º do Código Penal português."
@@ -145,5 +146,7 @@ Se gravar consulta médica é crime e o que pedir por escrito: [Gravar consulta 
 O que foi combinado na entrevista de emprego e não aparece no contrato — CTPS, promessa frustrada e Código do Trabalho — está em [Contrato de trabalho diferente do combinado na entrevista: o que vale no Brasil e em Portugal](/blog/pt-br/contrato-diferente-do-combinado/).
 
 O que foi combinado antes do divórcio consensual e por que só vale o que entra na escritura ou no acordo: [Divórcio consensual: o que foi combinado na conversa só vale se entrar na escritura ou no acordo](/blog/pt-br/divorcio-consensual/).
+
+O passo a passo para gravar uma conversa frente a frente com o celular está em [Como gravar uma conversa pessoalmente pelo celular, mesmo quando ela começa sem aviso](/blog/pt-br/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Informação geral, não aconselhamento jurídico. As decisões citadas foram verificadas na data de publicação; a jurisprudência muda. Para um caso concreto, consulte um advogado no Brasil ou em Portugal.</p>

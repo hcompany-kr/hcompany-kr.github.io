@@ -4,7 +4,7 @@ ref: record-audio-android
 categories: cs
 permalink: /blog/cs/record-audio-android/
 date: 2026-12-10
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 eyebrow: Návod
 title: "Jak nahrávat zvuk telefonem s Androidem: kde je diktafon na Samsungu, Pixelu a Motorole"
 description: "Pro nahrávání zvuku na Androidu otevřete vestavěnou nahrávací aplikaci a klepněte na Nahrát. Na Samsungu Galaxy je to Diktafon (může být ve složce Samsung; pokud chybí, stáhnete ho z Galaxy Store nebo Google Play), na Pixelu Záznamník, který nahrává dál i při zhasnuté obrazovce, a nápověda Motoroly pro moto g – 2025 jmenuje svou aplikaci Recorder. TalkSafe umí nahrávání spustit i tehdy, když rozpozná slovo, které si zvolíte, a ponechá 30 sekund před ním."
@@ -93,5 +93,7 @@ Sedm nahrávacích aplikací pro Android porovnaných podle toho, co nahráváte
 Jak dlouho může jedna nahrávka v každé aplikaci trvat, popisujeme v [Jak dlouho lze nahrávat na Androidu? Limit délky nahrávání podle aplikace](/blog/cs/recording-time-limit/).
 
 Jak spustit nahrávání přímo ze zamykací obrazovky, popisujeme v [Jak spustit nahrávání ze zamčené obrazovky na Androidu (Galaxy a Pixel)](/blog/cs/record-from-lock-screen/).
+
+Jak na mobil nahrát rozhovor tváří v tvář, popisujeme v [Jak nahrát osobní rozhovor na mobil: domluvené schůzky i rozhovory, které náhle získají na váze](/blog/cs/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Funkce a nabídky jiných aplikací popisujeme podle jejich oficiální nápovědy v době psaní a mohou se změnit. Vyvíjíme nahrávací aplikaci TalkSafe. Obecné informace, nikoli právní rada.</p>

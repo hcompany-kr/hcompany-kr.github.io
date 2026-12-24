@@ -4,7 +4,7 @@ ref: recording-law-es
 categories: es
 permalink: /blog/es/recording-consent-law/
 date: 2026-08-11
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-24
 eyebrow: Ley
 title: "¿Es legal grabar una conversación en España? Grabar sí, difundir no"
 description: "En España grabar una conversación en la que participas es lícito y puede valer como prueba. Difundirla es un acto distinto, y ahí empiezan los problemas."
@@ -112,5 +112,7 @@ La regla es la misma cuando la otra persona es un agente. Grabar un control o un
 Cómo pueden grabar una entrevista detectives y periodistas sin romper la conversación está en [Saca la grabadora en una entrevista y la conversación cambia](/blog/es/interview-recording/).
 
 Cuando compras de segunda mano a un particular, en Wallapop o similares, todo acaba dependiendo de lo que se dijo en la entrega: [Entre particulares no hay garantía, hay vicios ocultos](/blog/es/used-item-trade/).
+
+Los pasos para grabar una charla cara a cara con el móvil están en [Cómo grabar una conversación en persona con el móvil, incluso si empieza sin avisar](/blog/es/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Información general, no asesoramiento jurídico. Para un caso concreto, consulta con un abogado.</p>

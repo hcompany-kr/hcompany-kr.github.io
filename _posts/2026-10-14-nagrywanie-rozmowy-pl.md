@@ -4,6 +4,7 @@ ref: recording-law-pl
 categories: pl
 permalink: /blog/pl/nagrywanie-rozmowy/
 date: 2026-10-14
+last_modified_at: 2026-12-24
 eyebrow: Prawo
 title: "Czy można nagrywać rozmowę bez zgody? W Polsce uczestnik może, rozpowszechnianie to inna sprawa"
 description: "Nagranie rozmowy, w której się uczestniczy, co do zasady nie jest w Polsce przestępstwem i może być dowodem w sądzie. Co mówią art. 267 Kodeksu karnego, art. 23 i 24 Kodeksu cywilnego, art. 168a k.p.k. i Sąd Najwyższy — oraz jak jest w Niemczech, Holandii i Wielkiej Brytanii."
@@ -126,5 +127,7 @@ Czy można nagrać wizytę u lekarza i co dostać na piśmie: [Nagrywanie wizyty
 Co z ustaleniami z rozmowy kwalifikacyjnej, których nie ma w umowie o pracę — art. 29 i 281 Kodeksu pracy — opisuje [Umowa o pracę inna niż ustalenia z rozmowy kwalifikacyjnej: co mówi prawo w Polsce](/blog/pl/umowa-o-prace-inna-niz-ustalenia/).
 
 Co ustalono przed rozwodem i co trafia do porozumienia i wyroku: [Rozwód za porozumieniem stron: to, co ustaliliście przy stole, liczy się dopiero w porozumieniu i w wyroku](/blog/pl/rozwod-za-porozumieniem-stron/).
+
+Jak nagrać telefonem rozmowę twarzą w twarz, opisaliśmy w [Jak nagrać rozmowę na żywo telefonem: umówione spotkania i rozmowy, które nagle stają się ważne](/blog/pl/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Informacja ogólna, nie porada prawna. Orzecznictwo i przepisy sprawdzono w dniu publikacji; mogą się zmienić. W konkretnej sprawie skonsultuj się z adwokatem lub radcą prawnym.</p>

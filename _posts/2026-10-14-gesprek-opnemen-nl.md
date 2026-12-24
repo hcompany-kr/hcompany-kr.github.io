@@ -4,6 +4,7 @@ ref: recording-law-nl
 categories: nl
 permalink: /blog/nl/gesprek-opnemen/
 date: 2026-10-14
+last_modified_at: 2026-12-24
 eyebrow: Recht
 title: "Mag je een gesprek stiekem opnemen? In Nederland en België wel, als je zelf meepraat"
 description: "In Nederland, België, Suriname, Aruba, Curaçao en Sint Maarten mag je een gesprek opnemen waaraan je zelf deelneemt. Wat artikel 139a Sr, artikel 314bis Sw. en de hoogste rechters zeggen over opnemen, opnames als bewijs en het verspreiden ervan."
@@ -131,5 +132,7 @@ Of je een gesprek met je arts of bedrijfsarts mag opnemen: [Gesprek met je arts 
 Wat in het sollicitatiegesprek is toegezegd en niet in het contract staat — art. 7:655 BW en de Belgische wet van 2022 — lees je in [Arbeidsovereenkomst anders dan afgesproken in het sollicitatiegesprek: wat geldt in Nederland en België](/blog/nl/arbeidsovereenkomst-anders-dan-afgesproken/).
 
 Wat er vóór de scheiding is afgesproken en waarom alleen het convenant telt: [Echtscheidingsconvenant: wat aan de keukentafel is afgesproken, telt pas als het in het convenant staat](/blog/nl/echtscheidingsconvenant/).
+
+Hoe je een gesprek aan tafel met je telefoon opneemt, staat in [Een gesprek opnemen met je telefoon: afspraken en gesprekken die ineens belangrijk worden](/blog/nl/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Algemene informatie, geen juridisch advies. De genoemde uitspraken zijn gecontroleerd op de datum van publicatie; de rechtspraak ontwikkelt zich. Raadpleeg voor een concreet geval een advocaat.</p>

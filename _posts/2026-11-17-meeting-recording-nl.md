@@ -4,7 +4,7 @@ ref: meeting-recording
 categories: nl
 permalink: /blog/nl/meeting-recording/
 date: 2026-11-17
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-24
 eyebrow: Handleiding
 title: "Een vergadering opnemen met je telefoon: van de eerste zinnen tot de samenvatting"
 description: "Als je een vergadering op locatie met je telefoon opneemt, gaat vooral verloren wat er werd gezegd voordat je op opnemen drukte. Waar je de telefoon neerlegt, hoe de opname start op de eerste woorden van de voorzitter, hoe je het lawaai van een afspraak in een café weghaalt, de AI-samenvatting en cloudback-up achteraf, en wat de wet zegt in Nederland en België."
@@ -108,5 +108,7 @@ Als iemand de volgende keer vraagt "Wat hadden we daar ook alweer over besloten?
 Je neemt een vergadering niet op om een discussie te winnen. Je neemt hem op zodat de mensen die in de zaal zaten zich dezelfde vergadering herinneren.
 
 Een college opnemen werkt iets anders; dat staat in [Een college opnemen met je telefoon: het hele college of alleen wat telt](/blog/nl/lecture-recording/).
+
+Hoe je een gesprek aan tafel met je telefoon opneemt, staat in [Een gesprek opnemen met je telefoon: afspraken en gesprekken die ineens belangrijk worden](/blog/nl/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Algemene informatie, geen juridisch advies. Raadpleeg voor een concrete situatie een advocaat. De functies van andere apps zijn beschreven op basis van hun officiële informatie op het moment van schrijven en kunnen veranderen. Wij maken de opname-app TalkSafe.</p>

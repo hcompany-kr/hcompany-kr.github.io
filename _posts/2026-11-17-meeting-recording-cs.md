@@ -4,7 +4,7 @@ ref: meeting-recording
 categories: cs
 permalink: /blog/cs/meeting-recording/
 date: 2026-11-17
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-24
 eyebrow: Návod
 title: "Jak nahrát poradu na telefon: od prvních slov po shrnutí"
 description: "Když nahráváte osobní poradu na telefon, nejčastěji se ztratí to, co zaznělo před stisknutím tlačítka nahrávání. Kam položit telefon, jak spustit nahrávání prvními slovy toho, kdo poradu vede, jak odstranit hluk ze schůzky v kavárně, shrnutí od AI a záloha do cloudu po poradě a co říká zákon v Česku a na Slovensku."
@@ -106,5 +106,7 @@ Až se příště někdo zeptá „Na čem jsme se vlastně v té věci dohodli?
 Poradu nenahráváte proto, abyste vyhráli spor. Nahráváte ji proto, aby si ti, kdo byli v místnosti, pamatovali stejnou poradu.
 
 Nahrávání přednášky funguje trochu jinak; popisujeme ho v [Jak nahrávat přednášky na telefon: celou hodinu, nebo jen to podstatné](/blog/cs/lecture-recording/).
+
+Jak na mobil nahrát rozhovor tváří v tvář, popisujeme v [Jak nahrát osobní rozhovor na mobil: domluvené schůzky i rozhovory, které náhle získají na váze](/blog/cs/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Obecné informace, nikoli právní rada. V konkrétní věci se obraťte na advokáta. Funkce jiných aplikací jsou popsány podle jejich oficiálních informací v době psaní a mohou se změnit. Vyvíjíme aplikaci pro nahrávání TalkSafe.</p>

@@ -4,6 +4,7 @@ ref: recording-law-cs
 categories: cs
 permalink: /blog/cs/nahravani-rozhovoru/
 date: 2026-10-14
+last_modified_at: 2026-12-24
 eyebrow: Právo
 title: "Je legální nahrávat rozhovor bez souhlasu? V Česku rozhoduje účel, na Slovensku svolení"
 description: "V Česku upravuje nahrávání hlavně občanský zákoník: bez svolení lze záznam pořídit nebo použít k ochraně vlastních práv, ne nepřiměřeně. Ústavní soud odmítl vyřadit tajný záznam jen kvůli osobní povaze projevů. Na Slovensku je potřeba svolení. Co říkají zákony a soudy."
@@ -130,5 +131,7 @@ Kdy lze nahrávat lékaře a co říká návrh metodiky ministerstva: [Nahrává
 Co zaznělo na pohovoru a chybí v pracovní smlouvě — § 34 a § 37 zákoníku práce — popisuje [Pracovní smlouva jinak, než se domluvilo na pohovoru: co platí v Česku a na Slovensku](/blog/cs/pracovni-smlouva-jinak-nez-na-pohovoru/).
 
 Co zaznělo před rozvodem a proč platí jen dohody — smluvený rozvod od roku 2026: [Rozvod dohodou (smluvený rozvod): co jste si řekli u stolu, platí až v dohodě s ověřenými podpisy](/blog/cs/rozvod-dohodou/).
+
+Jak na mobil nahrát rozhovor tváří v tvář, popisujeme v [Jak nahrát osobní rozhovor na mobil: domluvené schůzky i rozhovory, které náhle získají na váze](/blog/cs/record-conversation/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Obecné informace, nikoli právní rada. Uvedená rozhodnutí a předpisy byly ověřeny ke dni zveřejnění; judikatura se vyvíjí. V konkrétní věci se obraťte na advokáta.</p>
