@@ -4,7 +4,7 @@ ref: voice-recorder-apps
 categories: pt-br
 permalink: /blog/pt-br/voice-recorder-apps/
 date: 2026-12-13
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 eyebrow: Guia
 title: "Melhor gravador de voz para Android? Sete apps comparados pelo que você precisa gravar"
 description: "O melhor app de gravador de voz para Android depende do que você grava. Para aulas e reuniões inteiras, Gravador de Voz da Samsung, Gravador do Google, Easy Voice Recorder ou Smart Voice Recorder; para transcrições, Gravador do Google, Galaxy AI, Easy Voice Recorder ou Otter; para música e ruído, Dolby On; para conversas que começam sem aviso, o TalkSafe, que começa a gravar ao detectar uma palavra escolhida e guarda os 30 segundos anteriores."
@@ -89,5 +89,7 @@ No Brasil, gravar uma conversa da qual você participa é lícito e vale como pr
 Se você ainda está em dúvida, um jeito de decidir é imaginar a próxima coisa que vai gravar. Se for uma aula ou reunião com horário conhecido, qualquer um dos apps da tabela que começam por botão resolve. Se for uma frase que você não consegue prever, veja se os 30 segundos antes do botão ficam guardados.
 
 Quanto uma gravação pode durar em cada app está em [Quanto tempo o gravador do celular Android grava? Limite de tempo de gravação por app](/blog/pt-br/recording-time-limit/).
+
+Como funcionam os apps que começam a gravar com o som e o que ajustar está em [Gravador ativado por voz no Android: como funciona e quando uma palavra é melhor que o som](/blog/pt-br/voice-activated-recorder/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">As funções dos outros apps são descritas conforme as páginas do Google Play e a ajuda oficial na data em que escrevemos e podem mudar. Nós fazemos o TalkSafe, um dos apps comparados aqui.</p>

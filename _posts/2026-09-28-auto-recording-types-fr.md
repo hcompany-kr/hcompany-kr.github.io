@@ -4,6 +4,7 @@ ref: auto-recording-types
 categories: fr
 permalink: /blog/fr/auto-recording-types/
 date: 2026-09-28
+last_modified_at: 2026-12-27
 eyebrow: Enregistrement
 title: "Tous les enregistreurs « automatiques » ne font pas la même chose"
 description: "Sur Android, l'enregistrement automatique désigne cinq choses bien différentes. Ce qui déclenche chacune, et les situations que chacune laisse passer."
@@ -120,5 +121,7 @@ Pourquoi on appuie presque toujours trop tard est expliqué dans [Pourquoi on ap
 Comment se comparent enregistreurs à clip, appareils VOX, prise de notes par IA et applications au quotidien est détaillé dans [Ce qui distingue les enregistreurs, c'est le moment où ils démarrent](/blog/fr/choosing-a-recorder/).
 
 Pourquoi les applications d'enregistrement d'appels ne marchent plus, et ce qui fonctionne encore au téléphone, est expliqué dans [Pourquoi les applications d'enregistrement d'appels ne marchent plus sur Android, et ce qui fonctionne encore](/blog/fr/call-recording-android/).
+
+Le fonctionnement et les réglages des applications qui démarrent sur un son sont dans [Enregistreur à activation vocale sur Android : comment ça marche, et quand un mot vaut mieux que le son](/blog/fr/voice-activated-recorder/).
 
 Ce que disent les textes et les juges sur l'enregistrement d'une conversation en France, en Belgique, en Suisse, au Luxembourg, à Monaco et au Québec : [Enregistrer une conversation à l'insu de quelqu'un : interdit en France, permis en Belgique et au Québec](/blog/fr/enregistrer-conversation/).

@@ -4,6 +4,7 @@ ref: auto-recording-types
 categories: tr
 permalink: /blog/tr/auto-recording-types/
 date: 2026-09-28
+last_modified_at: 2026-12-27
 eyebrow: Kayıt
 title: "Her “otomatik” kayıt uygulaması aynı şeyi yapmaz"
 description: "Android'de otomatik kayıt, birbirinden oldukça farklı beş şey anlamına gelir. Her birini neyin başlattığı ve her birinin hangi durumları kaçırdığı."
@@ -120,5 +121,7 @@ Kayıt tuşuna neden neredeyse her zaman geç basıldığı [Kayıt tuşuna nede
 Yakaya takılan cihazların, VOX cihazlarının, yapay zekâlı not cihazlarının ve telefon uygulamalarının günlük kullanımda nasıl ayrıştığı [Kayıt cihazlarını birbirinden ayıran, ne zaman başladıklarıdır](/blog/tr/choosing-a-recorder/) yazısında.
 
 Arama kaydı uygulamalarının neden artık çalışmadığı ve telefonda hâlâ neyin işe yaradığı [Android'de arama kaydı uygulamaları neden artık çalışmıyor, ve hâlâ ne çalışıyor](/blog/tr/call-recording-android/) yazısında.
+
+Ses olunca başlayan uygulamaların nasıl çalıştığını ve hangi ayarların önemli olduğunu [Sesle etkinleşen ses kaydı: Android'de nasıl çalışır, ne zaman ses yerine kelime daha iyi?](/blog/tr/voice-activated-recorder/) yazısında anlattık.
 
 Türkiye'de ses kaydı almanın hukuku — TCK 133, HMK 189/2, Yargıtay'ın istisnası ve yurt dışındaki kurallar — [Gizli ses kaydı almak suç mu? Türkiye'de kendi konuşmanızı kaydetmek de suç](/blog/tr/ses-kaydi-suc-mu/) yazısında.

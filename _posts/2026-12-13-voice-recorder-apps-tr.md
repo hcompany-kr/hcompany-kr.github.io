@@ -4,7 +4,7 @@ ref: voice-recorder-apps
 categories: tr
 permalink: /blog/tr/voice-recorder-apps/
 date: 2026-12-13
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 eyebrow: Rehber
 title: "Android için en iyi ses kayıt uygulaması hangisi? Yedi uygulama, ne kaydedeceğinize göre karşılaştırıldı"
 description: "Android için en iyi ses kayıt uygulaması ne kaydettiğinize bağlıdır. Ders ve toplantıları baştan sona kaydetmek için Samsung Ses Kaydedici, Google Kaydedici, Easy Voice Recorder veya Smart Voice Recorder; yazıya dökmek için Google Kaydedici, Galaxy AI, Easy Voice Recorder veya Otter; müzik ve gürültü için Dolby On; habersiz başlayan konuşmalar için belirlediğiniz kelime algılanınca başlayıp önceki 30 saniyeyi saklayan TalkSafe uygundur."
@@ -89,5 +89,7 @@ Türkiye'de katıldığınız bir konuşmayı rıza olmadan kaydetmek TCK 133/2'
 Hâlâ kararsızsanız, bir sonraki kaydınızı gözünüzün önüne getirmek işe yarayabilir. Başlama saati belli bir ders veya toplantıysa, tablodaki düğmeyle başlayan uygulamalardan herhangi biri yeterlidir. Ne zaman geleceği belli olmayan bir cümleyse, düğmeden önceki 30 saniyenin saklanıp saklanmadığına bakın.
 
 Her uygulamada tek bir kaydın ne kadar sürebileceğini [Android'de tek seferde kaç saat ses kaydı yapılır? Uygulamaya göre kayıt süresi sınırı](/blog/tr/recording-time-limit/) yazısında anlattık.
+
+Ses olunca başlayan uygulamaların nasıl çalıştığını ve hangi ayarların önemli olduğunu [Sesle etkinleşen ses kaydı: Android'de nasıl çalışır, ne zaman ses yerine kelime daha iyi?](/blog/tr/voice-activated-recorder/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Diğer uygulamaların özellikleri, yazının hazırlandığı tarihteki Google Play sayfalarına ve resmi yardımlarına göre anlatılmıştır ve değişebilir. Biz burada karşılaştırılan uygulamalardan TalkSafe'i geliştiriyoruz.</p>

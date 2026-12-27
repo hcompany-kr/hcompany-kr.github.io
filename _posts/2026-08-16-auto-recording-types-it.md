@@ -4,6 +4,7 @@ ref: auto-recording-types
 categories: it
 permalink: /blog/it/auto-recording-types/
 date: 2026-08-16
+last_modified_at: 2026-12-27
 eyebrow: Registrazione
 title: "\"Registrazione automatica\" non vuol dire la stessa cosa in tutte le app"
 description: "Su Android ci sono cinque cose diverse che si chiamano registrazione automatica. Cosa fa partire ciascuna e cosa si lascia sfuggire."
@@ -114,5 +115,7 @@ A prescindere dal tipo, alcuni dettagli decidono se un registratore serve davver
 Una sola parola, "automatica", per cinque comportamenti piuttosto diversi. Nessuno è migliore in assoluto: dipende da quale tipo di momento non vuoi perdere.
 
 Questo articolo riguarda cosa fa partire una registrazione dentro un'app. Scegliere *con cosa* registrare, hardware compreso, è trattato a parte in [A distinguere i registratori non è l'audio, è quando partono](/blog/it/choosing-a-recorder/).
+
+Come funzionano le app che partono dal suono e che cosa regolare è spiegato in [Registratore ad attivazione vocale su Android: come funziona e quando è meglio una parola del suono](/blog/it/voice-activated-recorder/).
 
 Se ti interessa nello specifico la registrazione delle chiamate — perché tutte le app di terze parti hanno smesso di funzionare e perché il dialer di sistema no — è in [Perché le app per registrare le chiamate non funzionano più su Android](/blog/it/call-recording-android/).

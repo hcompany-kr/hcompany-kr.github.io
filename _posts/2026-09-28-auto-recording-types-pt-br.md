@@ -4,6 +4,7 @@ ref: auto-recording-types
 categories: pt-br
 permalink: /blog/pt-br/auto-recording-types/
 date: 2026-09-28
+last_modified_at: 2026-12-27
 eyebrow: Gravação
 title: "Nem todo gravador “automático” faz a mesma coisa"
 description: "No Android, gravação automática quer dizer cinco coisas bem diferentes. O que dispara cada uma e quais situações cada uma deixa escapar."
@@ -120,5 +121,7 @@ Por que apertar gravar quase sempre é tarde demais está em [Por que apertar gr
 Como gravadores de lapela, aparelhos VOX, gravadores com IA e apps se comparam no dia a dia está em [O que separa os gravadores é quando eles começam](/blog/pt-br/choosing-a-recorder/).
 
 Por que os apps de gravar ligação pararam de funcionar, e o que ainda funciona no telefone, está em [Por que os apps de gravar ligação pararam de funcionar no Android, e o que ainda funciona](/blog/pt-br/call-recording-android/).
+
+Como funcionam os apps que começam a gravar com o som e o que ajustar está em [Gravador ativado por voz no Android: como funciona e quando uma palavra é melhor que o som](/blog/pt-br/voice-activated-recorder/).
 
 O que a lei diz sobre gravar conversas no Brasil e em Portugal, com as decisões do STF, do TST e o artigo 199.º do Código Penal português, está em [Gravar conversa sem a outra pessoa saber é crime? No Brasil e em Portugal, a resposta é oposta](/blog/pt-br/gravar-conversa/).

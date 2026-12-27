@@ -4,7 +4,7 @@ ref: hands-free-recording
 categories: de
 permalink: /blog/de/hands-free-recording/
 date: 2026-09-26
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 eyebrow: Anleitung
 title: "Aufnahme starten, ohne das Telefon zu berühren"
 description: "Vier Wege, auf Android freihändig eine Aufnahme zu starten, was jeder davon tatsächlich voraussetzt und welche auch bei gesperrtem Bildschirm und Telefon in der Tasche funktionieren."
@@ -126,5 +126,7 @@ Wenn eine Aufnahme starten soll, während das Telefon in der Tasche steckt und S
 Warum der Aufnahmeknopf fast immer zu spät kommt, steht in [Warum der Druck auf Aufnahme immer zu spät kommt](/blog/de/recording-delay/), und welche Arten automatischer Aufnahme es gibt, in [„Automatische Aufnahme“ heißt nicht immer dasselbe](/blog/de/auto-recording-types/).
 
 Was im deutschsprachigen Raum für das Aufnehmen von Gesprächen gilt – § 201 StGB, § 120 StGB, Art. 179ter StGB und die Gerichte –, steht in [Gespräch heimlich aufnehmen: In Deutschland strafbar, in Österreich nicht – und was das vor Gericht heißt](/blog/de/gespraech-aufnehmen/).
+
+Wie Apps funktionieren, die bei Geräuschen starten, und was Sie einstellen sollten, steht in [Diktiergerät-App mit Sprachaktivierung für Android: So funktioniert sie, und wann ein Wort besser ist als Lautstärke](/blog/de/voice-activated-recorder/).
 
 Wo der vorinstallierte Rekorder auf welchem Handy ist und wie man ihn startet, steht in [Mit dem Android-Handy Audio aufnehmen: wo der Sprachrekorder auf Samsung, Pixel und Motorola ist](/blog/de/record-audio-android/).

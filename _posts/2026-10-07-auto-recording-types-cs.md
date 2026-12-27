@@ -4,6 +4,7 @@ ref: auto-recording-types
 categories: cs
 permalink: /blog/cs/auto-recording-types/
 date: 2026-10-07
+last_modified_at: 2026-12-27
 eyebrow: Nahrávání
 title: "Ne každý „automatický“ diktafon dělá totéž"
 description: "Na Androidu znamená automatické nahrávání pět dost odlišných věcí. Co spouští každý typ a které situace každý z nich mine."
@@ -118,5 +119,7 @@ Jedno slovo, „automatický“, pro pět dost odlišných chování. Žádné n
 Proč tlačítko nahrávání mačkáte skoro vždycky pozdě, popisuje [Proč tlačítko nahrávání mačkáte vždycky pozdě](/blog/cs/recording-delay/). Způsoby, jak začít bez rukou, najdete v [Jak začít nahrávat, aniž byste se dotkli telefonu](/blog/cs/hands-free-recording/).
 
 Jak si v běžném používání stojí připínací diktafony, zařízení s VOX, poznámkovače s AI a aplikace v telefonu, popisuje [Diktafony se liší tím, kdy začnou nahrávat](/blog/cs/choosing-a-recorder/).
+
+Jak fungují aplikace spouštěné zvukem a co v nich nastavit, popisujeme v [Diktafon aktivovaný hlasem na Androidu: jak funguje a kdy je slovo lepší než zvuk](/blog/cs/voice-activated-recorder/).
 
 Co o nahrávání rozhovorů říkají český a slovenský občanský zákoník, trestní zákony a Ústavní soud, popisuje [Je legální nahrávat rozhovor bez souhlasu? V Česku rozhoduje účel, na Slovensku svolení](/blog/cs/nahravani-rozhovoru/).
