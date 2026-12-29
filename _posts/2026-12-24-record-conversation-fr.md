@@ -4,6 +4,7 @@ ref: record-conversation
 categories: fr
 permalink: /blog/fr/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Guide
 title: "Comment enregistrer une conversation en face à face avec son téléphone, même quand elle commence sans prévenir"
 description: "Pour enregistrer une conversation en face à face, lancez l'enregistrement avant les salutations et posez le téléphone entre vous, micro dégagé. L'Enregistreur vocal de Samsung a un mode Entretien pour deux personnes. Si l'échange devient soudain important, TalkSafe démarre quand un mot choisi est détecté et garde les 30 secondes d'avant. En France et en Suisse, il faut l'accord de tous."
@@ -83,5 +84,7 @@ En France et en Suisse, enregistrer sans consentement des paroles privées est p
 ## Une petite chose avant votre prochaine conversation
 
 Si vous voyez quelqu'un cette semaine, deux gestes suffisent : lancer l'enregistrement avant de vous asseoir et laisser le téléphone au milieu. Si l'important arrive plutôt quand vous ne l'attendez pas, vous pouvez aussi choisir un mot et laisser la détection active. Même sans avoir touché le téléphone, la phrase est là.
+
+D'autres façons de garder ce qu'on vous a dit, avec ou sans enregistrement, sont dans [Vous oubliez ce qu'on vous dit ? Pourquoi c'est normal et comment garder ce qui a été dit](/blog/fr/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Cet article fournit une information générale et ne constitue pas un conseil juridique. Le mode Entretien est décrit d'après l'aide officielle de Samsung et peut varier selon le modèle. Les applications intégrées de l'iPhone ne sont pas traitées. Nous développons TalkSafe.</p>

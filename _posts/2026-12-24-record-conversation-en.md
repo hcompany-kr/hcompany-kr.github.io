@@ -4,6 +4,7 @@ ref: record-conversation
 categories: en
 permalink: /blog/en/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: How-to
 title: "How to record an in-person conversation on your phone, even one that starts without warning"
 description: "To record an in-person conversation on your phone, start the recorder before you say hello and put the phone between you with the microphone uncovered. Samsung's Voice Recorder has an Interview mode for two people facing each other. For a conversation that turns important without warning, TalkSafe starts when a word you set is detected and keeps the 30 seconds before it."
@@ -83,5 +84,7 @@ In the United States, federal law allows you to record a conversation you are pa
 ## One small thing before your next conversation
 
 If you're meeting someone this week, just remember two things: press record before you sit down, and leave the phone in the middle. If the things that matter tend to come up when you least expect them, another way is to set a word and leave detection on. Then even if you never touched your phone, the sentence is there.
+
+For ways to hold on to what you were told, with and without recording, see [Why you forget what people tell you, and how to keep what was said](/blog/en/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">This article is general information, not legal advice. Interview mode is described as in Samsung's official help and can differ by model. The iPhone's built-in apps are not covered. We make TalkSafe.</p>

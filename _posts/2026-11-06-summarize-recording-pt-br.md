@@ -4,7 +4,7 @@ ref: summarize-recording
 categories: pt-br
 permalink: /blog/pt-br/summarize-recording/
 date: 2026-11-06
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-29
 eyebrow: Guia
 title: "Como resumir um áudio gravado com IA no Android"
 description: "Para resumir uma gravação de voz no Android, use um app de gravação com resumo por IA: o Gravador do Google no Pixel 8 ou mais recente resume a transcrição, o Gravador de Voz da Samsung oferece transcrição e resumo com Galaxy AI, e o TalkSafe resume uma gravação, quando você pede com um toque, no idioma em que foi gravada. Para onde vai o áudio, o que um resumo deixa de fora e por que o original fica."
@@ -99,5 +99,7 @@ Então use o resumo para achar **qual gravação e qual trecho**. Depois, ouça.
 Como gravar uma reunião presencial das primeiras palavras ao resumo está em [Como gravar uma reunião pelo celular, das primeiras palavras ao resumo](/blog/pt-br/meeting-recording/).
 
 Sete apps de gravação para Android comparados pelo que você precisa gravar estão em [Melhor gravador de voz para Android? Sete apps comparados pelo que você precisa gravar](/blog/pt-br/voice-recorder-apps/).
+
+Outros jeitos de não perder o que falaram para você, com e sem gravação, estão em [Esquece o que falam para você? Por que acontece e como guardar o que foi dito](/blog/pt-br/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">As funções de apps de terceiros refletem a documentação e o que foi publicado até a data deste texto, e podem mudar. Nós fazemos um app de gravação, o TalkSafe.</p>

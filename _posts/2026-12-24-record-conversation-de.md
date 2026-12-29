@@ -4,6 +4,7 @@ ref: record-conversation
 categories: de
 permalink: /blog/de/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Anleitung
 title: "Gespräch mit dem Handy aufnehmen: geplante Treffen und Gespräche, die plötzlich wichtig werden"
 description: "Um ein persönliches Gespräch mit dem Handy aufzunehmen, starten Sie die Aufnahme vor der Begrüßung und legen das Handy mit freiem Mikrofon zwischen sich. Samsungs Sprachrekorder hat einen Interview-Modus für zwei Personen. Wird ein Gespräch plötzlich wichtig, startet TalkSafe bei einem festgelegten Wort und behält die 30 Sekunden davor. In Deutschland und der Schweiz ist die Einwilligung aller nötig."
@@ -83,5 +84,7 @@ In Deutschland und der Schweiz macht sich strafbar, wer ein Gespräch ohne Einwi
 ## Eine Kleinigkeit vor dem nächsten Gespräch
 
 Treffen Sie diese Woche jemanden, reichen zwei Dinge: die Aufnahme starten, bevor Sie sich setzen, und das Handy in die Mitte legen. Kommt das Wichtige bei Ihnen meist dann, wenn Sie nicht damit rechnen, können Sie auch ein Wort festlegen und die Erkennung laufen lassen. Selbst wenn Sie das Handy nicht berührt haben, ist der Satz dann da.
+
+Weitere Wege, Gesagtes festzuhalten, mit und ohne Aufnahme, stehen in [Sie vergessen, was man Ihnen sagt? Woran das liegt und wie Gesagtes erhalten bleibt](/blog/de/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Dieser Artikel dient der allgemeinen Information und ist keine Rechtsberatung. Der Interview-Modus ist nach der offiziellen Samsung-Hilfe beschrieben und kann je nach Modell abweichen. Die vorinstallierten iPhone-Apps behandeln wir nicht. TalkSafe entwickeln wir.</p>

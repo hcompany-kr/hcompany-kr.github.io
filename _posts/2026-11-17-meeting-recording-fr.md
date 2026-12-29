@@ -4,7 +4,7 @@ ref: meeting-recording
 categories: fr
 permalink: /blog/fr/meeting-recording/
 date: 2026-11-17
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Guide
 title: "Comment enregistrer une réunion avec son téléphone, des premiers mots au résumé"
 description: "Quand on enregistre une réunion en présentiel avec son téléphone, ce qui se perd le plus souvent, c'est ce qui a été dit avant d'appuyer sur enregistrer. Où poser le téléphone, comment lancer l'enregistrement sur les premiers mots de la personne qui anime, comment retirer le bruit d'un rendez-vous au café, puis le résumé par IA et la sauvegarde dans le cloud, et ce que dit la loi en France, en Belgique, en Suisse et au Québec."
@@ -110,5 +110,7 @@ On n'enregistre pas une réunion pour gagner une dispute. On l'enregistre pour q
 Enregistrer un cours fonctionne un peu différemment ; c'est expliqué dans [Comment enregistrer un cours avec son téléphone : tout le cours ou seulement l'essentiel](/blog/fr/lecture-recording/).
 
 La marche à suivre pour enregistrer un échange en face à face avec un téléphone est dans [Comment enregistrer une conversation en face à face avec son téléphone, même quand elle commence sans prévenir](/blog/fr/record-conversation/).
+
+D'autres façons de garder ce qu'on vous a dit, avec ou sans enregistrement, sont dans [Vous oubliez ce qu'on vous dit ? Pourquoi c'est normal et comment garder ce qui a été dit](/blog/fr/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Information générale, pas un conseil juridique. Pour une situation précise, consultez un avocat. Les fonctions des autres applications sont décrites d'après leurs informations officielles au moment de la rédaction et peuvent changer. Nous développons l'application d'enregistrement TalkSafe.</p>

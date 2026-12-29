@@ -4,6 +4,7 @@ ref: record-conversation
 categories: pl
 permalink: /blog/pl/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Poradnik
 title: "Jak nagrać rozmowę na żywo telefonem: umówione spotkania i rozmowy, które nagle stają się ważne"
 description: "Aby nagrać rozmowę na żywo telefonem, włącz nagrywanie przed powitaniem i połóż telefon między wami, z odsłoniętym mikrofonem. Dyktafon Samsunga ma tryb Wywiad dla dwóch osób siedzących naprzeciwko siebie. Gdy rozmowa nagle staje się ważna, TalkSafe zaczyna nagrywać po wykryciu wybranego słowa i zachowuje 30 sekund sprzed niego."
@@ -83,5 +84,7 @@ W Polsce nagranie rozmowy, w której się uczestniczy, co do zasady nie jest prz
 ## Drobiazg przed następną rozmową
 
 Jeśli w tym tygodniu z kimś się spotykasz, wystarczy pamiętać o dwóch rzeczach: włączyć nagrywanie, zanim usiądziesz, i zostawić telefon pośrodku. Jeśli ważne słowa padają zwykle wtedy, gdy się ich nie spodziewasz, możesz też wybrać słowo i zostawić włączone wykrywanie. Wtedy nawet bez dotykania telefonu to zdanie już tam jest.
+
+Inne sposoby, żeby zachować to, co ktoś powiedział, z nagraniem i bez, opisaliśmy w [Zapominasz, co ktoś ci powiedział? Dlaczego tak jest i jak zachować to, co usłyszysz](/blog/pl/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Ten artykuł ma charakter ogólnej informacji i nie jest poradą prawną. Tryb Wywiad opisano według oficjalnej pomocy Samsunga; może się różnić zależnie od modelu. Nie omawiamy wbudowanych aplikacji iPhone'a. Tworzymy TalkSafe.</p>

@@ -4,6 +4,7 @@ ref: record-conversation
 categories: it
 permalink: /blog/it/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Guida
 title: "Come registrare una conversazione dal vivo con il cellulare, anche quando inizia senza preavviso"
 description: "Per registrare una conversazione dal vivo con il cellulare, avvia la registrazione prima dei saluti e metti il telefono tra voi due, con il microfono libero. Il Registratore vocale di Samsung ha una modalità Intervista per due persone una di fronte all'altra. Se il discorso diventa importante all'improvviso, TalkSafe parte quando rileva una parola che scegli e conserva i 30 secondi precedenti."
@@ -83,5 +84,7 @@ In Italia registrare una conversazione a cui partecipi è lecito e vale come pro
 ## Una piccola cosa prima della prossima conversazione
 
 Se questa settimana devi incontrare qualcuno, ricorda solo due cose: premere registra prima di sederti e lasciare il telefono al centro. Se le cose importanti escono quando meno te lo aspetti, un altro modo è scegliere una parola e lasciare attivo il rilevamento. Così, anche se non hai toccato il telefono, quella frase c'è.
+
+Altri modi per non perdere quello che ti è stato detto, con e senza registrazione, sono in [Dimentichi quello che ti dicono? Perché succede e come conservare ciò che è stato detto](/blog/it/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Questo articolo è un'informazione generale e non una consulenza legale. La modalità Intervista è descritta secondo la guida ufficiale di Samsung e può variare in base al modello. Le app integrate dell'iPhone non sono trattate. TalkSafe lo sviluppiamo noi.</p>

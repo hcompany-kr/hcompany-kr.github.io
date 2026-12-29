@@ -4,6 +4,7 @@ ref: record-conversation
 categories: tr
 permalink: /blog/tr/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Rehber
 title: "Yüz yüze konuşma telefonla nasıl kaydedilir? Planlı görüşmeler ve aniden önem kazanan konuşmalar"
 description: "Yüz yüze bir konuşmayı telefonla kaydetmek için selamlaşmadan önce kaydı başlatın ve telefonu mikrofonu açıkta kalacak şekilde aranıza koyun. Samsung Ses Kaydedici'de iki kişi için Röportaj modu var. Konuşma aniden önem kazanırsa TalkSafe, belirlediğiniz kelime algılanınca başlar ve önceki 30 saniyeyi de saklar. Türkiye'de karşı tarafın rızası gerekir."
@@ -83,5 +84,7 @@ Türkiye'de katıldığınız bir konuşmayı rıza olmadan kaydetmek TCK 133/2'
 ## Bir sonraki konuşmadan önce küçük bir hazırlık
 
 Bu hafta biriyle buluşacaksanız iki şeyi hatırlamanız yeter: oturmadan önce kaydı başlatmak ve telefonu ortaya koymak. Önemli sözler hep beklemediğiniz anda çıkıyorsa, bir kelime belirleyip algılamayı açık bırakmak da bir yoldur. O zaman telefona dokunmamış olsanız bile o cümle oradadır.
+
+Size söylenenleri kayıtla ya da kayıtsız saklamanın diğer yollarını [Size söylenenleri unutuyor musunuz? Neden olur ve söylenenler nasıl saklanır](/blog/tr/remember-what-was-said/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Bu yazı genel bilgilendirme amaçlıdır, hukuki danışmanlık değildir. Röportaj modu Samsung'un resmi yardımına göre anlatılmıştır ve modele göre değişebilir. iPhone'un yerleşik uygulamaları ele alınmamıştır. TalkSafe'i biz geliştiriyoruz.</p>

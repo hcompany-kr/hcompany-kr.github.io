@@ -4,7 +4,7 @@ ref: meeting-recording
 categories: pt-br
 permalink: /blog/pt-br/meeting-recording/
 date: 2026-11-17
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Guia
 title: "Como gravar uma reunião pelo celular, das primeiras palavras ao resumo"
 description: "Ao gravar uma reunião presencial pelo celular, o que mais se perde é o que foi dito antes de apertar o botão de gravar. Onde colocar o celular, como fazer a gravação começar com as primeiras palavras de quem conduz a reunião, como tirar o ruído de um encontro no café, o resumo por IA e o backup na nuvem depois, e o que diz a lei no Brasil e em Portugal."
@@ -108,5 +108,7 @@ Ninguém grava uma reunião para ganhar uma discussão. Grava para que quem esta
 Gravar uma aula funciona um pouco diferente; está em [Como gravar aula pelo celular: a aula inteira ou só o que importa](/blog/pt-br/lecture-recording/).
 
 O passo a passo para gravar uma conversa frente a frente com o celular está em [Como gravar uma conversa pessoalmente pelo celular, mesmo quando ela começa sem aviso](/blog/pt-br/record-conversation/).
+
+Outros jeitos de não perder o que falaram para você, com e sem gravação, estão em [Esquece o que falam para você? Por que acontece e como guardar o que foi dito](/blog/pt-br/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Informação geral, não é aconselhamento jurídico. Para um caso concreto, consulte um advogado. Os recursos de outros apps são descritos de acordo com as informações oficiais no momento da escrita e podem mudar. Nós desenvolvemos o app de gravação TalkSafe.</p>

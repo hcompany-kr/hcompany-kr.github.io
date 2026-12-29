@@ -4,6 +4,7 @@ ref: record-conversation
 categories: pt-br
 permalink: /blog/pt-br/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Guia
 title: "Como gravar uma conversa pessoalmente pelo celular, mesmo quando ela começa sem aviso"
 description: "Para gravar uma conversa pessoalmente pelo celular, comece a gravar antes do cumprimento e deixe o aparelho entre vocês dois, com o microfone livre. O Gravador de Voz da Samsung tem um modo Entrevista para duas pessoas frente a frente. Se o assunto fica importante de repente, o TalkSafe começa quando uma palavra escolhida é detectada e guarda os 30 segundos anteriores."
@@ -83,5 +84,7 @@ No Brasil, gravar uma conversa da qual você participa é lícito e vale como pr
 ## Um detalhe antes da próxima conversa
 
 Se você vai encontrar alguém esta semana, basta lembrar de duas coisas: apertar gravar antes de se sentar e deixar o celular no meio. Se o que importa costuma surgir quando você menos espera, outro caminho é escolher uma palavra e deixar a detecção ligada. Aí, mesmo sem ter tocado no celular, a frase está lá.
+
+Outros jeitos de não perder o que falaram para você, com e sem gravação, estão em [Esquece o que falam para você? Por que acontece e como guardar o que foi dito](/blog/pt-br/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Este artigo é informação geral e não constitui aconselhamento jurídico. O modo Entrevista é descrito conforme a ajuda oficial da Samsung e pode variar conforme o modelo. Os aplicativos nativos do iPhone não são abordados. Nós desenvolvemos o TalkSafe.</p>

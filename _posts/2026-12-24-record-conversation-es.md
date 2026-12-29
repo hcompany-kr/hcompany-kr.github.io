@@ -4,6 +4,7 @@ ref: record-conversation
 categories: es
 permalink: /blog/es/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Guía
 title: "Cómo grabar una conversación en persona con el móvil, incluso si empieza sin avisar"
 description: "Para grabar una conversación en persona con el móvil, empieza a grabar antes del saludo y deja el teléfono entre los dos, con el micrófono libre. La Grabadora de voz de Samsung tiene un modo Entrevista para dos personas frente a frente. Si la charla se vuelve importante de repente, TalkSafe empieza al detectar una palabra que tú eliges y conserva los 30 segundos anteriores."
@@ -83,5 +84,7 @@ En España, grabar una conversación en la que participas es lícito y puede val
 ## Un detalle antes de tu próxima conversación
 
 Si esta semana has quedado con alguien, basta con recordar dos cosas: pulsar grabar antes de sentarte y dejar el móvil en el centro. Si lo importante suele salir cuando menos lo esperas, otra opción es elegir una palabra y dejar la detección activada. Así, aunque no hayas tocado el móvil, la frase está ahí.
+
+Otras formas de no perder lo que te han dicho, con y sin grabación, están en [¿Se te olvida lo que te dicen? Por qué pasa y cómo conservar lo que se habló](/blog/es/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Este artículo es información general y no asesoramiento jurídico. El modo Entrevista se describe según la ayuda oficial de Samsung y puede variar según el modelo. No cubrimos las apps propias del iPhone. TalkSafe lo hacemos nosotros.</p>

@@ -4,7 +4,7 @@ ref: meeting-recording
 categories: tr
 permalink: /blog/tr/meeting-recording/
 date: 2026-11-17
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Rehber
 title: "Toplantı telefonla nasıl kaydedilir: ilk cümlelerden özete"
 description: "Yüz yüze bir toplantıyı telefonla kaydederken en sık kaybolan şey, kayıt tuşuna basmadan önce söylenenlerdir. Telefonun nereye konacağı, kaydın toplantıyı yöneten kişinin ilk sözleriyle nasıl başlatılacağı, kafedeki görüşmenin gürültüsünün nasıl giderileceği, toplantıdan sonra yapay zekâ özeti ve bulut yedekleme, ve Türkiye'de hukukun ne dediği."
@@ -106,5 +106,7 @@ Toplantı bir tartışmayı kazanmak için kaydedilmez. Odada bulunanların ayn�
 Ders kaydı biraz farklı işler; [Dersi telefonla kaydetmek: tüm ders ya da yalnızca önemli kısımlar](/blog/tr/lecture-recording/) yazısında anlatılıyor.
 
 Yüz yüze bir konuşmanın telefonla nasıl kaydedileceğini [Yüz yüze konuşma telefonla nasıl kaydedilir? Planlı görüşmeler ve aniden önem kazanan konuşmalar](/blog/tr/record-conversation/) yazısında anlattık.
+
+Size söylenenleri kayıtla ya da kayıtsız saklamanın diğer yollarını [Size söylenenleri unutuyor musunuz? Neden olur ve söylenenler nasıl saklanır](/blog/tr/remember-what-was-said/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Genel bilgilendirme amaçlıdır, hukuki tavsiye değildir. Somut bir durum için bir avukata danışın. Diğer uygulamaların özellikleri yazıldığı tarihteki resmi bilgilerine göre anlatılmıştır ve değişebilir. Ses kayıt uygulaması TalkSafe'i biz geliştiriyoruz.</p>

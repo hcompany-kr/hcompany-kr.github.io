@@ -4,6 +4,7 @@ ref: record-conversation
 categories: nl
 permalink: /blog/nl/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Handleiding
 title: "Een gesprek opnemen met je telefoon: afspraken en gesprekken die ineens belangrijk worden"
 description: "Een gesprek aan tafel neem je op door de opname vóór de begroeting te starten en je telefoon tussen jullie in te leggen, met de microfoon vrij. De Spraakrecorder van Samsung heeft een Interview-modus voor twee personen tegenover elkaar. Wordt een gesprek ineens belangrijk, dan start TalkSafe bij een woord dat je hebt gekozen en bewaart het de 30 seconden ervoor."
@@ -83,5 +84,7 @@ In Nederland, België, Suriname, Aruba, Curaçao en Sint Maarten mag je een gesp
 ## Eén kleinigheid voor je volgende gesprek
 
 Zie je deze week iemand, dan hoef je maar twee dingen te onthouden: op opnemen tikken voordat je gaat zitten en de telefoon in het midden leggen. Komt het belangrijke bij jou meestal als je het niet verwacht, dan kun je ook een woord kiezen en de detectie aan laten staan. Zelfs als je je telefoon niet hebt aangeraakt, is die zin er dan.
+
+Andere manieren om te bewaren wat iemand je vertelde, met en zonder opname, staan in [Vergeet je wat mensen je vertellen? Waarom dat normaal is en hoe je bewaart wat er is gezegd](/blog/nl/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Dit artikel is algemene informatie en geen juridisch advies. De Interview-modus is beschreven volgens de officiële hulp van Samsung en kan per model verschillen. De ingebouwde apps van de iPhone komen niet aan bod. Wij maken TalkSafe.</p>

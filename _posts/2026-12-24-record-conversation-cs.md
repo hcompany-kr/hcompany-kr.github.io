@@ -4,6 +4,7 @@ ref: record-conversation
 categories: cs
 permalink: /blog/cs/record-conversation/
 date: 2026-12-24
+last_modified_at: 2026-12-29
 eyebrow: Návod
 title: "Jak nahrát osobní rozhovor na mobil: domluvené schůzky i rozhovory, které náhle získají na váze"
 description: "Osobní rozhovor nahrajete na mobil tak, že nahrávání spustíte ještě před pozdravem a telefon položíte mezi vás s nezakrytým mikrofonem. Diktafon Samsungu má režim Rozhovor pro dvě osoby naproti sobě. Když rozhovor náhle získá na váze, TalkSafe začne nahrávat po rozpoznání zvoleného slova a uchová i 30 sekund před ním."
@@ -83,5 +84,7 @@ V Česku upravuje nahrávání hlavně občanský zákoník: bez svolení lze z�
 ## Maličkost před dalším rozhovorem
 
 Pokud se tento týden s někým sejdete, stačí si pamatovat dvě věci: spustit nahrávání, než si sednete, a nechat telefon uprostřed. Jestli důležité věty zaznívají spíš tehdy, když je nečekáte, můžete si také zvolit slovo a nechat rozpoznávání zapnuté. I když se pak telefonu vůbec nedotknete, ta věta tam bude.
+
+Další způsoby, jak uchovat, co vám kdo řekl, s nahrávkou i bez ní, popisujeme v [Zapomínáte, co vám kdo řekl? Proč se to děje a jak uchovat, co zaznělo](/blog/cs/remember-what-was-said/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Tento článek slouží k obecné informaci a není právním poradenstvím. Režim Rozhovor je popsán podle oficiální nápovědy Samsungu a může se lišit podle modelu. Vestavěné aplikace iPhonu nerozebíráme. TalkSafe vyvíjíme my.</p>
