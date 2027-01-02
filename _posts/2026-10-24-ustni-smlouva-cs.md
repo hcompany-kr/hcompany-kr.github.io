@@ -4,6 +4,7 @@ ref: verbal-contract
 categories: cs
 permalink: /blog/cs/ustni-smlouva/
 date: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Smlouvy
 title: "Ústní smlouva platí. Jak ale dokázat, co se domluvilo, když v rozpočtu stojí něco jiného?"
 description: "V Česku si každý může pro právní jednání zvolit libovolnou formu, není-li omezen ujednáním nebo zákonem (§ 559 občanského zákoníku); ústní smlouva je tedy platná. Písemnou formu vyžaduje zákon např. u věcných práv k nemovitostem. Pokud se strany dohodnou na písemné formě, má se za to, že bez ní nechtějí být vázány. Co to znamená u řemeslníka a rekonstrukce a jak domluvu zachytit ještě týž den."
@@ -103,5 +104,7 @@ Když je ústně domluvená práce odevzdaná a faktura zůstává nezaplacená:
 
 - [Zákon č. 89/2012 Sb., občanský zákoník (Zákony pro lidi)](https://www.zakonyprolidi.cz/cs/2012-89)
 - [Zákon č. 40/1964 Zb., Občiansky zákonník SR (Slov-Lex)](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1964/40/)
+
+Co dělat, když uslyšíte „to jsem nikdy neřekl“, teď i při příštím rozhovoru, popisujeme v [Když někdo popírá, co řekl: co můžete udělat teď a jak uchovat příští rozhovor](/blog/cs/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Obecné informace, nikoli právní rada. V konkrétní věci se obraťte na advokáta.</p>

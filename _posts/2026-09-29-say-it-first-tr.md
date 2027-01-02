@@ -4,7 +4,7 @@ ref: say-it-first
 categories: tr
 permalink: /blog/tr/say-it-first/
 date: 2026-09-29
-last_modified_at: 2026-11-12
+last_modified_at: 2027-01-02
 eyebrow: Kayıt
 title: "Önce bir şey söylersiniz: kaydı sesle başlatmak"
 description: "Bir konuşmanın kaydedilmesi gerektiğini fark ettiğiniz anda ağzınız ellerinizden önce hareket eder. Tetikleyici bu olduğunda ne olur."
@@ -118,5 +118,7 @@ Kayıttan sonra dosyayla ne yapılacağı ve yaymanın neden ayrı kuralları ol
 Türkiye'de ses kaydı almanın hukuku — TCK 133, HMK 189/2, Yargıtay'ın istisnası ve yurt dışındaki kurallar — [Gizli ses kaydı almak suç mu? Türkiye'de kendi konuşmanızı kaydetmek de suç](/blog/tr/ses-kaydi-suc-mu/) yazısında.
 
 Senetsiz verilen borcun nasıl ispat edileceği ve zamanaşımı [Borç verdim, senet yok, geri alamıyorum: nasıl ispat edilir, ne kadar sürem var?](/blog/tr/borc-verdim/) yazısında.
+
+"Ben öyle bir şey demedim" dendiğinde şimdi ve bir sonraki konuşmada ne yapabileceğinizi [Biri söylediğini inkar ettiğinde: şimdi ne yapabilirsiniz ve bir sonraki konuşma nasıl saklanır](/blog/tr/they-deny-saying-it/) yazısında anlattık.
 
 Doktor muayenesini kaydetmek ve izin yoksa ne yapılacağı: [Doktor muayenesini ses kaydına almak: İzin şart mı, ve unuttuklarınızı nasıl geri alırsınız?](/blog/tr/doktor-gorusmesi-ses-kaydi/).

@@ -4,7 +4,7 @@ ref: verbal-contract
 categories: it
 permalink: /blog/it/verbal-contract/
 date: 2026-09-10
-last_modified_at: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Diritto
 title: "Nel contratto non c'è. Lo avete deciso in riunione"
 description: "Un accordo a voce è un contratto. Il problema nasce quando si scontra con quello scritto. Come tredici paesi trattano un patto verbale diverso dal contratto firmato."
@@ -156,5 +156,7 @@ Se l'accordo a voce era un prestito tra amici, quanto tempo c'è per chiederlo i
 Se l'accordo a voce era un'offerta di lavoro e il contratto dice altro, vedi [quello che ti hanno promesso al colloquio non è quello che c'è nel contratto](https://hcompany-kr.github.io/blog/it/job-offer-terms/).
 
 Se l'accordo preso a voce riguarda un lavoro consegnato e non pagato, interessi e 40 euro di risarcimento sono in [Sono 40 euro per ogni fattura, e quasi nessuno li chiede](/blog/it/fattura-non-pagata/). Se riguarda soldi e figli in una separazione, vedi [I tempi si sono accorciati. Gli accordi no.](/blog/it/divorzio-breve/)
+
+Che cosa fare quando ti dicono "non l'ho mai detto", adesso e nella prossima conversazione, è spiegato in [Quando qualcuno nega quello che ha detto: cosa fare adesso e come conservare la prossima conversazione](/blog/it/they-deny-saying-it/).
 
 Questo articolo è informazione generale e non costituisce consulenza legale. Per il tuo caso rivolgiti a un avvocato.

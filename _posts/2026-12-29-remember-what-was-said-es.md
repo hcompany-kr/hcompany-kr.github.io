@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: es
 permalink: /blog/es/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Guía
 title: "¿Se te olvida lo que te dicen? Por qué pasa y cómo conservar lo que se habló"
 description: "Olvidar lo que te dicen es normal: en los estudios, la gente recordaba con detalle solo entre el 0 y el 20 % de una conversación. Repítelo, apúntalo en un minuto y confírmalo por mensaje. Si no hay tiempo para notas, TalkSafe graba al detectar una palabra que eliges y guarda los 30 segundos anteriores."
@@ -84,5 +85,7 @@ En España, grabar una conversación en la que participas es lícito y puede val
 ## La próxima vez que oigas "te lo dije antes"
 
 Elige hoy una sola cosa. Si preguntar no te cuesta, empieza por repetirlo en una frase. Si preguntar es siempre lo difícil, otra opción es elegir una palabra y dejar la detección activada. En los dos casos, la próxima vez tendrás un sitio donde mirar en lugar de rebuscar en la memoria.
+
+Qué hacer cuando te dicen "yo nunca dije eso", ahora y en la próxima conversación, está en [Cuando alguien niega lo que dijo: qué hacer ahora y cómo conservar la próxima conversación](/blog/es/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Este artículo es información general y no asesoramiento jurídico ni médico, y no trata los trastornos de la memoria. Las cifras proceden de Brown-Schmidt y Benjamin (2018) y Cowan (2010). TalkSafe lo hacemos nosotros.</p>

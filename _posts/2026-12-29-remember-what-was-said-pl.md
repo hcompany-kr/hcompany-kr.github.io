@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: pl
 permalink: /blog/pl/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Poradnik
 title: "Zapominasz, co ktoś ci powiedział? Dlaczego tak jest i jak zachować to, co usłyszysz"
 description: "Zapominanie tego, co ktoś powiedział, jest normalne: w badaniach ludzie odtwarzali szczegółowo tylko od 0 do 20% rozmowy. Powtórz to swoimi słowami, notuj przez minutę, potwierdź w wiadomości. Gdy nie ma czasu na notatki, TalkSafe startuje po wybranym słowie i zachowuje też 30 sekund przed nim."
@@ -84,5 +85,7 @@ W Polsce nagranie rozmowy, w której się uczestniczy, co do zasady nie jest prz
 ## Gdy następnym razem usłyszysz „przecież mówiłem”
 
 Wybierz dziś tylko jedną rzecz. Jeśli pytanie przychodzi ci łatwo, zacznij od powtórzenia w jednym zdaniu. Jeśli pytanie jest zawsze najtrudniejsze, możesz też wybrać słowo i zostawić włączone wykrywanie. W obu przypadkach następnym razem będzie gdzie zajrzeć, zamiast przeszukiwać pamięć.
+
+Co zrobić, gdy słyszysz „nigdy tego nie mówiłem”, teraz i w następnej rozmowie, opisaliśmy w [Gdy ktoś zaprzecza, że coś powiedział: co zrobić teraz i jak zachować następną rozmowę](/blog/pl/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Ten artykuł ma charakter ogólnej informacji, nie jest poradą prawną ani medyczną i nie dotyczy chorób pamięci. Liczby pochodzą z prac Brown-Schmidt i Benjamina (2018) oraz Cowana (2010). Tworzymy TalkSafe.</p>

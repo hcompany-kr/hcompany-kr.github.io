@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: it
 permalink: /blog/it/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Guida
 title: "Dimentichi quello che ti dicono? Perché succede e come conservare ciò che è stato detto"
 description: "Dimenticare quello che ti dicono è normale: negli studi le persone ricordavano nei dettagli solo dallo 0 al 20% di una conversazione. Ripetilo, annotalo entro un minuto, confermalo per messaggio. Se non c'è tempo per gli appunti, TalkSafe parte da una parola che scegli e conserva i 30 secondi precedenti."
@@ -84,5 +85,7 @@ In Italia registrare una conversazione a cui partecipi è lecito e vale come pro
 ## La prossima volta che senti "te l'avevo detto"
 
 Oggi scegli una cosa sola. Se chiedere non ti pesa, comincia ripetendo in una frase. Se chiedere è sempre la parte difficile, un altro modo è scegliere una parola e lasciare attivo il rilevamento. In entrambi i casi, la prossima volta avrai un posto dove guardare invece di frugare nella memoria.
+
+Che cosa fare quando ti dicono "non l'ho mai detto", adesso e nella prossima conversazione, è spiegato in [Quando qualcuno nega quello che ha detto: cosa fare adesso e come conservare la prossima conversazione](/blog/it/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Questo articolo è un'informazione generale e non una consulenza legale o medica; non tratta i disturbi della memoria. I dati sono di Brown-Schmidt e Benjamin (2018) e Cowan (2010). TalkSafe lo sviluppiamo noi.</p>

@@ -4,7 +4,7 @@ ref: say-it-first
 categories: pl
 permalink: /blog/pl/say-it-first/
 date: 2026-10-08
-last_modified_at: 2026-11-12
+last_modified_at: 2027-01-02
 eyebrow: Nagrywanie
 title: "Najpierw coś mówisz: jak zacząć nagrywanie głosem"
 description: "W chwili, w której orientujesz się, że rozmowę warto nagrać, usta działają szybciej niż ręce. Co się dzieje, gdy właśnie to staje się wyzwalaczem."
@@ -116,5 +116,7 @@ Co zrobić z plikiem po nagraniu — i dlaczego rozpowszechnianie to osobna spra
 Co mówią art. 267 k.k., art. 23 i 24 k.c., art. 168a k.p.k. i Sąd Najwyższy o nagrywaniu rozmów, opisuje [Czy można nagrywać rozmowę bez zgody? W Polsce uczestnik może, rozpowszechnianie to inna sprawa](/blog/pl/nagrywanie-rozmowy/).
 
 Jak odzyskać pieniądze pożyczone bez umowy i kiedy roszczenie się przedawnia, opisuje [Pożyczyłem pieniądze bez umowy. Jak je odzyskać i jak udowodnić, że to była pożyczka?](/blog/pl/pozyczka-bez-umowy/).
+
+Co zrobić, gdy słyszysz „nigdy tego nie mówiłem”, teraz i w następnej rozmowie, opisaliśmy w [Gdy ktoś zaprzecza, że coś powiedział: co zrobić teraz i jak zachować następną rozmowę](/blog/pl/they-deny-saying-it/).
 
 Czy można nagrać wizytę u lekarza i co dostać na piśmie: [Nagrywanie wizyty u lekarza: czy wolno, czy trzeba pytać i co dostaniesz na piśmie](/blog/pl/nagrywanie-wizyty-u-lekarza/).

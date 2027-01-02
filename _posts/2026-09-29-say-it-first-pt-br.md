@@ -4,7 +4,7 @@ ref: say-it-first
 categories: pt-br
 permalink: /blog/pt-br/say-it-first/
 date: 2026-09-29
-last_modified_at: 2026-11-03
+last_modified_at: 2027-01-02
 eyebrow: Gravação
 title: "Primeiro você diz alguma coisa"
 description: "No momento em que você percebe que uma conversa deveria ser gravada, a boca se mexe antes das mãos. O que acontece quando isso vira o gatilho."
@@ -116,5 +116,7 @@ O que fazer com o arquivo depois, e por que divulgar tem regras próprias, está
 O que a lei diz sobre gravar conversas no Brasil e em Portugal, com as decisões do STF, do TST e o artigo 199.º do Código Penal português, está em [Gravar conversa sem a outra pessoa saber é crime? No Brasil e em Portugal, a resposta é oposta](/blog/pt-br/gravar-conversa/).
 
 Como provar um empréstimo sem contrato e quanto tempo você tem para cobrar está em [Emprestei dinheiro e a pessoa não pagou: como provar sem contrato e quanto tempo você tem](/blog/pt-br/emprestei-dinheiro/).
+
+O que fazer quando dizem "eu nunca disse isso", agora e na próxima conversa, está em [Quando alguém nega o que disse: o que fazer agora e como guardar a próxima conversa](/blog/pt-br/they-deny-saying-it/).
 
 Se gravar consulta médica é crime e o que pedir por escrito: [Gravar consulta médica é crime? O que a lei diz, o que os conselhos dizem e o que você pode pedir por escrito](/blog/pt-br/gravar-consulta-medica/).

@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: fr
 permalink: /blog/fr/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Guide
 title: "Vous oubliez ce qu'on vous dit ? Pourquoi c'est normal et comment garder ce qui a été dit"
 description: "Oublier ce qu'on vous dit est normal : dans les études, on ne se rappelait en détail que 0 à 20 % d'une conversation. Reformulez, notez pendant une minute, confirmez par message. Sans le temps de noter, TalkSafe démarre sur un mot choisi et garde les 30 secondes d'avant."
@@ -84,5 +85,7 @@ En France et en Suisse, enregistrer sans consentement des paroles privées est p
 ## La prochaine fois qu'on vous dira « je vous l'ai déjà dit »
 
 Choisissez une seule chose aujourd'hui. Si demander ne vous coûte pas, commencez par reformuler en une phrase. Si demander est toujours le plus dur, vous pouvez aussi choisir un mot et laisser la détection active. Dans les deux cas, vous aurez la prochaine fois un endroit où regarder au lieu de fouiller votre mémoire.
+
+Que faire quand on vous dit « je n'ai jamais dit ça », maintenant et à la prochaine conversation, est expliqué dans [Quand quelqu'un nie ce qu'il a dit : que faire maintenant et comment garder la prochaine conversation](/blog/fr/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Cet article fournit une information générale et ne constitue ni un conseil juridique ni un avis médical ; il ne traite pas des troubles de la mémoire. Les chiffres viennent de Brown-Schmidt et Benjamin (2018) et de Cowan (2010). Nous développons TalkSafe.</p>

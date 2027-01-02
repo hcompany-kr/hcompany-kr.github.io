@@ -4,7 +4,7 @@ ref: say-it-first
 categories: nl
 permalink: /blog/nl/say-it-first/
 date: 2026-10-08
-last_modified_at: 2026-11-12
+last_modified_at: 2027-01-02
 eyebrow: Opnemen
 title: "Eerst zeg je iets: een opname starten met je stem"
 description: "Op het moment dat je beseft dat een gesprek opgenomen moet worden, is je mond sneller dan je handen. Wat er gebeurt als juist dat de trigger wordt."
@@ -116,5 +116,7 @@ Wat je na de opname met het bestand doet — en waarom verspreiden eigen regels 
 Wat artikel 139a Sr, artikel 314bis Sw. en de hoogste rechters zeggen over het opnemen van gesprekken, staat in [Mag je een gesprek stiekem opnemen? In Nederland en België wel, als je zelf meepraat](/blog/nl/gesprek-opnemen/).
 
 Geld geleend zonder contract: hoe je het bewijst en waarom een mondelinge herinnering de verjaring niet stuit, staat in [Geld geleend aan een vriend en niet terugbetaald: bewijzen zonder contract, en waarom een mondelinge herinnering niet telt](/blog/nl/geld-geleend/).
+
+Wat je kunt doen als iemand zegt "dat heb ik nooit gezegd", nu en bij het volgende gesprek, staat in [Als iemand ontkent wat hij heeft gezegd: wat je nu kunt doen en hoe je het volgende gesprek bewaart](/blog/nl/they-deny-saying-it/).
 
 Of je een gesprek met je arts of bedrijfsarts mag opnemen: [Gesprek met je arts opnemen: mag dat zonder toestemming, ook bij de bedrijfsarts?](/blog/nl/gesprek-met-arts-opnemen/).

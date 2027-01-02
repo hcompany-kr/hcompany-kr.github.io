@@ -4,7 +4,7 @@ ref: say-it-first
 categories: it
 permalink: /blog/it/say-it-first/
 date: 2026-08-24
-last_modified_at: 2026-11-03
+last_modified_at: 2027-01-02
 eyebrow: Come funziona
 title: "Prima della mano si muove la voce"
 description: "Nei momenti che contano non prendi il telefono: parli. Perché un registratore che parte da una parola arriva prima di uno che parte da un pulsante, e perché non esiste una lista giusta di parole."
@@ -84,5 +84,7 @@ TalkSafe salva anche i **30 secondi precedenti** all'avvio. Quindi la frase che 
 Mentre registra resta visibile una notifica che **non si può disattivare**. Non esiste una modalità nascosta né un'icona camuffata.
 
 L'app presuppone che tu stia registrando una conversazione a cui partecipi. Su quando questo è lecito in Italia — e su dove invece diventa reato — c'è [un articolo a parte](https://hcompany-kr.github.io/blog/it/registrare-conversazione/). Nella **Svizzera italiana** è diverso: l'articolo 179ter del Codice penale svizzero punisce, a querela di parte, chi registra senza il consenso degli altri una conversazione non pubblica a cui partecipa.
+
+Che cosa fare quando ti dicono "non l'ho mai detto", adesso e nella prossima conversazione, è spiegato in [Quando qualcuno nega quello che ha detto: cosa fare adesso e come conservare la prossima conversazione](/blog/it/they-deny-saying-it/).
 
 Dove serve il consenso di tutti, la parola chiave aiuta anche a chiederlo: con `registrare` come parola, la registrazione parte quando chiedi "Posso registrare?", e la risposta resta nel file.

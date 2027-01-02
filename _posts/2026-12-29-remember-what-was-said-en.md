@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: en
 permalink: /blog/en/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: How-to
 title: "Why you forget what people tell you, and how to keep what was said"
 description: "Forgetting what people tell you is normal: in studies, people could recall only 0 to 20% of a conversation in detail afterwards. Say it back, write it down within a minute, confirm it by message. When there's no time for notes, TalkSafe starts recording on a word you set and keeps the 30 seconds before it."
@@ -84,5 +85,7 @@ In the United States, federal law allows you to record a conversation you are pa
 ## The next time you hear "I told you this earlier"
 
 Pick just one thing today. If asking comes easily to you, start by saying it back in one sentence. If asking is always the hard part, another way is to set a word and leave detection on. Either way, next time you'll have somewhere to look instead of searching your memory.
+
+What to do when someone says "I never said that", now and in the next conversation, is in [When someone denies what they said: what to do now, and how to keep the next conversation](/blog/en/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">This article is general information, not legal or medical advice, and does not cover memory disorders. Research figures are from Brown-Schmidt and Benjamin (2018) and Cowan (2010). We make TalkSafe.</p>

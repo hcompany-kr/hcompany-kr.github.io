@@ -4,6 +4,7 @@ ref: verbal-contract
 categories: pl
 permalink: /blog/pl/umowa-ustna/
 date: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Umowy
 title: "Umowa ustna jest ważna. Ale jak udowodnić, co ustalono, gdy w kosztorysie stoi co innego?"
 description: "W Polsce umowę można zawrzeć ustnie; formę pisemną pod rygorem nieważności przewiduje ustawa tylko w niektórych przypadkach, np. przy poręczeniu, a sprzedaż nieruchomości wymaga aktu notarialnego. Przy formie dla celów dowodowych świadkowie są co do zasady wyłączeni, ale konsument w sporze z przedsiębiorcą może żądać ich przesłuchania. Co to znaczy przy remoncie i jak utrwalić ustalenia tego samego dnia."
@@ -124,5 +125,7 @@ Gdy praca ustalona ustnie jest oddana, a faktura nie jest opłacona: [Rekompensa
 
 - [Kodeks cywilny (ISAP, Sejm RP)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093)
 - [Kodeks postępowania cywilnego (ISAP, Sejm RP)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640430296)
+
+Co zrobić, gdy słyszysz „nigdy tego nie mówiłem”, teraz i w następnej rozmowie, opisaliśmy w [Gdy ktoś zaprzecza, że coś powiedział: co zrobić teraz i jak zachować następną rozmowę](/blog/pl/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Informacja ogólna, nie porada prawna. W konkretnej sprawie skonsultuj się z adwokatem lub radcą prawnym.</p>

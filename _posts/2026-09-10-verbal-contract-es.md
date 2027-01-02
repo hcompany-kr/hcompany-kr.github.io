@@ -4,7 +4,7 @@ ref: verbal-contract
 categories: es
 permalink: /blog/es/verbal-contract/
 date: 2026-09-10
-last_modified_at: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Derecho
 title: "No está en el contrato. Se acordó en la reunión"
 description: "Un acuerdo verbal es un contrato. El problema empieza cuando choca con el contrato escrito. Cómo tratan trece países lo pactado de palabra que no coincide con lo firmado."
@@ -152,5 +152,7 @@ Por qué importan el original y los primeros segundos cuando una grabación se u
 Si lo pactado de palabra fue un préstamo entre amigos, cuánto tiempo hay para reclamarlo y si un «te lo devuelvo» interrumpe la prescripción está en [le prestaste dinero sin papeles y ahora dice que se lo regalaste](https://hcompany-kr.github.io/blog/es/lent-money/).
 
 Si lo pactado de palabra fue una oferta de empleo y el contrato dice otra cosa, está en [lo que te prometieron en la entrevista no está en el contrato](https://hcompany-kr.github.io/blog/es/job-offer-terms/).
+
+Qué hacer cuando te dicen "yo nunca dije eso", ahora y en la próxima conversación, está en [Cuando alguien niega lo que dijo: qué hacer ahora y cómo conservar la próxima conversación](/blog/es/they-deny-saying-it/).
 
 Este artículo es información general y no constituye asesoramiento jurídico. Consulta tu caso con un abogado.

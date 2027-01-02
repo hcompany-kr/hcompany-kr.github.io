@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: pt-br
 permalink: /blog/pt-br/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Guia
 title: "Esquece o que falam para você? Por que acontece e como guardar o que foi dito"
 description: "Esquecer o que falam para você é normal: nos estudos, as pessoas lembravam em detalhe só de 0 a 20% de uma conversa. Repita com as suas palavras, anote por um minuto e confirme por mensagem. Sem tempo para anotar, o TalkSafe começa com uma palavra escolhida e guarda os 30 segundos anteriores."
@@ -84,5 +85,7 @@ No Brasil, gravar uma conversa da qual você participa é lícito e vale como pr
 ## Da próxima vez que ouvir "eu já tinha te falado"
 
 Escolha só uma coisa hoje. Se perguntar é fácil para você, comece repetindo em uma frase. Se perguntar é sempre a parte difícil, outro caminho é escolher uma palavra e deixar a detecção ligada. Nos dois casos, da próxima vez você terá onde olhar, em vez de vasculhar a memória.
+
+O que fazer quando dizem "eu nunca disse isso", agora e na próxima conversa, está em [Quando alguém nega o que disse: o que fazer agora e como guardar a próxima conversa](/blog/pt-br/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Este artigo é informação geral, não constitui aconselhamento jurídico nem médico e não trata de doenças da memória. Os números são de Brown-Schmidt e Benjamin (2018) e Cowan (2010). Nós desenvolvemos o TalkSafe.</p>

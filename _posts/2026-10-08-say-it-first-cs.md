@@ -4,7 +4,7 @@ ref: say-it-first
 categories: cs
 permalink: /blog/cs/say-it-first/
 date: 2026-10-08
-last_modified_at: 2026-11-12
+last_modified_at: 2027-01-02
 eyebrow: Nahrávání
 title: "Nejdřív něco řeknete: jak spustit nahrávání hlasem"
 description: "Ve chvíli, kdy si uvědomíte, že by se rozhovor měl nahrát, jsou ústa rychlejší než ruce. Co se stane, když se právě to stane spouštěčem."
@@ -116,5 +116,7 @@ Co se souborem po nahrání dělat — a proč má šíření vlastní pravidla 
 Co o nahrávání rozhovorů říkají český a slovenský občanský zákoník, trestní zákony a Ústavní soud, popisuje [Je legální nahrávat rozhovor bez souhlasu? V Česku rozhoduje účel, na Slovensku svolení](/blog/cs/nahravani-rozhovoru/).
 
 Jak prokázat půjčku bez smlouvy a kdy se promlčí, popisuje [Půjčil jsem peníze bez smlouvy. Jak to dokázat a kolik mám času?](/blog/cs/pujcka-bez-smlouvy/).
+
+Co dělat, když uslyšíte „to jsem nikdy neřekl“, teď i při příštím rozhovoru, popisujeme v [Když někdo popírá, co řekl: co můžete udělat teď a jak uchovat příští rozhovor](/blog/cs/they-deny-saying-it/).
 
 Kdy lze nahrávat lékaře a co říká návrh metodiky ministerstva: [Nahrávání lékaře pacientem: kdy to jde bez souhlasu a co říká návrh metodiky ministerstva](/blog/cs/nahravani-lekare/).

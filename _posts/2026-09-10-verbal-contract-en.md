@@ -4,7 +4,7 @@ ref: verbal-contract
 categories: en
 permalink: /blog/en/verbal-contract/
 date: 2026-09-10
-last_modified_at: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Law
 title: "It is not in the contract. It was agreed in the meeting"
 description: "A verbal agreement is a contract. The trouble starts when it runs into the written one. How thirteen countries treat an oral agreement that differs from the signed document."
@@ -159,5 +159,7 @@ When the spoken agreement is a job offer and the contract says something else, t
 
 - [Consumer Rights Act 2015, section 50 (legislation.gov.uk)](https://www.legislation.gov.uk/ukpga/2015/15/section/50)
 - [Home Improvement Contracts consumer guide (California Contractors State License Board)](https://www.cslb.ca.gov/resources/GuidesAndPublications/HomeImprovementContractsConsumerGuide.pdf)
+
+What to do when someone says "I never said that", now and in the next conversation, is in [When someone denies what they said: what to do now, and how to keep the next conversation](/blog/en/they-deny-saying-it/).
 
 This article is general information, not legal advice. Speak to a lawyer about your own situation.

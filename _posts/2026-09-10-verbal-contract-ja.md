@@ -4,7 +4,7 @@ ref: verbal-contract
 categories: ja
 permalink: /blog/ja/verbal-contract/
 date: 2026-09-10
-last_modified_at: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: 契約
 title: "契約書にはない。打ち合わせで口頭で決めたこと"
 description: "口約束も契約です。問題は、それが契約書とぶつかったときです。契約書と違う口頭の合意を13か国がどう扱うかを比べました。"
@@ -173,5 +173,7 @@ TalkSafeは、あらかじめ決めた言葉が聞こえると録音を始める
 ## 出典
 
 - [建設業法 第19条（e-Gov 法令検索）](https://laws.e-gov.go.jp/law/324AC0000000100)
+
+「そんなこと言ってない」と言われたときに今できることと、次の会話の残し方は[言った言わないになったとき：「そんなこと言ってない」と言われたら](/blog/ja/they-deny-saying-it/)にまとめました。
 
 この記事は一般的な情報であり、法的助言ではありません。個別の事案は弁護士にご相談ください。

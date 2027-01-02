@@ -4,6 +4,7 @@ ref: verbal-contract
 categories: tr
 permalink: /blog/tr/sozlu-sozlesme/
 date: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Sözleşme
 title: "Sözlü sözleşme geçerli mi? Geçerli, ama yazılı teklifle çelişince ne olur?"
 description: "Türkiye'de sözleşmeler, kanun aksini öngörmedikçe hiçbir şekle bağlı değildir (TBK 12); sözlü sözleşme geçerlidir. Zorluk ispattadır: belirli tutarın üzerindeki işlemler senetle ispat edilir (HMK 200) ve senede karşı iddialar tutar ne olursa olsun tanıkla ispat edilemez (HMK 201). Usta, tadilat ve teklif örneğiyle, aynı gün ne yapılabileceği."
@@ -105,5 +106,7 @@ Sözlü kararlaştırılan iş teslim edildi ama fatura ödenmiyorsa: [Fatura ö
 
 - [6098 sayılı Türk Borçlar Kanunu (Mevzuat Bilgi Sistemi)](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf)
 - [6100 sayılı Hukuk Muhakemeleri Kanunu (Mevzuat Bilgi Sistemi)](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6100.pdf)
+
+"Ben öyle bir şey demedim" dendiğinde şimdi ve bir sonraki konuşmada ne yapabileceğinizi [Biri söylediğini inkar ettiğinde: şimdi ne yapabilirsiniz ve bir sonraki konuşma nasıl saklanır](/blog/tr/they-deny-saying-it/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Genel bilgidir, hukuki tavsiye değildir. Somut bir durum için bir avukata danışın.</p>

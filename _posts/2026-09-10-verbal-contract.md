@@ -3,7 +3,7 @@ lang: ko
 ref: verbal-contract
 categories: ko
 date: 2026-09-10
-last_modified_at: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: 계약
 title: "계약서엔 없는데 미팅에서 말로 정한 것"
 description: "말로 한 약속도 계약입니다. 문제는 그 약속이 계약서와 부딪힐 때입니다. 13개국이 계약서와 다른 구두 합의를 어떻게 다루는지 비교했습니다."
@@ -182,5 +182,7 @@ TalkSafe는 미리 정해둔 말이 들리면 녹음을 시작하는 안드로�
 - [건설산업기본법 (국가법령정보센터)](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%EA%B8%B0%EB%B3%B8%EB%B2%95)
 - [建設業法 第19条 (e-Gov 法令検索)](https://laws.e-gov.go.jp/law/324AC0000000100)
 - [Consumer Rights Act 2015, section 50 (legislation.gov.uk)](https://www.legislation.gov.uk/ukpga/2015/15/section/50)
+
+상대가 「그런 말 한 적 없다」고 할 때 지금 할 수 있는 일과 다음 대화를 남기는 방법은 [상대가 말을 바꿀 때: 「그런 말 한 적 없다」는 말을 들었다면](/blog/ko/they-deny-saying-it/)에 정리했습니다.
 
 이 글은 일반적인 정보이며 법률 자문이 아닙니다. 구체적인 사안은 변호사와 상의하시기 바랍니다.

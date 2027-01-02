@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: tr
 permalink: /blog/tr/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Rehber
 title: "Size söylenenleri unutuyor musunuz? Neden olur ve söylenenler nasıl saklanır"
 description: "Söylenenleri unutmak normaldir: Araştırmalarda insanlar bir konuşmanın ayrıntılarının yalnızca yüzde 0 ile 20'sini hatırlayabildi. Kendi sözlerinizle tekrarlayın, bir dakika not alın, mesajla teyit edin. Not alacak zaman yoksa TalkSafe belirlediğiniz kelimeyle başlar ve önceki 30 saniyeyi de saklar."
@@ -84,5 +85,7 @@ Türkiye'de katıldığınız bir konuşmayı rıza olmadan kaydetmek TCK 133/2'
 ## Bir dahaki sefere "söylemiştim" dediklerinde
 
 Bugün yalnızca birini seçin. Sormak size zor gelmiyorsa bir cümleyle tekrarlayarak başlayın. Sormak hep en zor kısımsa, bir kelime belirleyip algılamayı açık bırakmak da bir yoldur. İkisinde de bir dahaki sefere hafızanızı yoklamak yerine bakacak bir yeriniz olur.
+
+"Ben öyle bir şey demedim" dendiğinde şimdi ve bir sonraki konuşmada ne yapabileceğinizi [Biri söylediğini inkar ettiğinde: şimdi ne yapabilirsiniz ve bir sonraki konuşma nasıl saklanır](/blog/tr/they-deny-saying-it/) yazısında anlattık.
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Bu yazı genel bilgilendirme amaçlıdır; hukuki ya da tıbbi tavsiye değildir ve bellek hastalıklarını ele almaz. Sayılar Brown-Schmidt ve Benjamin (2018) ile Cowan (2010) makalelerindendir. TalkSafe'i biz geliştiriyoruz.</p>

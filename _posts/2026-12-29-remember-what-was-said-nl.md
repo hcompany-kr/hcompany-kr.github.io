@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: nl
 permalink: /blog/nl/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Handleiding
 title: "Vergeet je wat mensen je vertellen? Waarom dat normaal is en hoe je bewaart wat er is gezegd"
 description: "Vergeten wat iemand je vertelt is normaal: in onderzoek konden mensen maar 0 tot 20% van een gesprek in detail terughalen. Herhaal het, schrijf een minuut mee en bevestig het per bericht. Is er geen tijd voor notities, dan start TalkSafe bij een gekozen woord en bewaart het de 30 seconden ervoor."
@@ -84,5 +85,7 @@ In Nederland, België, Suriname, Aruba, Curaçao en Sint Maarten mag je een gesp
 ## De volgende keer dat je hoort "dat had ik toch gezegd"
 
 Kies vandaag maar één ding. Vind je vragen makkelijk, begin dan met herhalen in één zin. Is vragen juist altijd het lastige, dan kun je ook een woord kiezen en de detectie aan laten staan. In beide gevallen heb je de volgende keer een plek om te kijken in plaats van in je geheugen te graven.
+
+Wat je kunt doen als iemand zegt "dat heb ik nooit gezegd", nu en bij het volgende gesprek, staat in [Als iemand ontkent wat hij heeft gezegd: wat je nu kunt doen en hoe je het volgende gesprek bewaart](/blog/nl/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Dit artikel is algemene informatie en geen juridisch of medisch advies; geheugenaandoeningen komen niet aan bod. De cijfers komen van Brown-Schmidt en Benjamin (2018) en Cowan (2010). Wij maken TalkSafe.</p>

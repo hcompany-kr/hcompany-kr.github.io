@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: de
 permalink: /blog/de/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Anleitung
 title: "Sie vergessen, was man Ihnen sagt? Woran das liegt und wie Gesagtes erhalten bleibt"
 description: "Zu vergessen, was einem gesagt wurde, ist normal: In Studien ließen sich nur 0 bis 20 % eines Gesprächs im Detail erinnern. Wiederholen Sie es, notieren Sie es gleich eine Minute lang und bestätigen Sie es per Nachricht. Fehlt die Zeit, startet TalkSafe bei einem festgelegten Wort und behält die 30 Sekunden davor."
@@ -84,5 +85,7 @@ In Deutschland und der Schweiz macht sich strafbar, wer ein Gespräch ohne Einwi
 ## Wenn Sie das nächste Mal „Das habe ich doch gesagt“ hören
 
 Suchen Sie sich heute nur eine Sache aus. Fällt Ihnen das Nachfragen leicht, wiederholen Sie es zuerst in einem Satz. Ist das Nachfragen immer der schwierige Teil, können Sie auch ein Wort festlegen und die Erkennung laufen lassen. In beiden Fällen gibt es beim nächsten Mal eine Stelle zum Nachsehen, statt im Gedächtnis zu kramen.
+
+Was Sie tun können, wenn es heißt „Das habe ich nie gesagt“, jetzt und beim nächsten Gespräch, steht in [Wenn jemand abstreitet, was er gesagt hat: was Sie jetzt tun können und wie das nächste Gespräch erhalten bleibt](/blog/de/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Dieser Artikel dient der allgemeinen Information und ist keine Rechts- oder medizinische Beratung; Gedächtniserkrankungen behandelt er nicht. Die Zahlen stammen von Brown-Schmidt und Benjamin (2018) und Cowan (2010). TalkSafe entwickeln wir.</p>

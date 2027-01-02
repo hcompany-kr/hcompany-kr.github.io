@@ -4,6 +4,7 @@ ref: verbal-contract
 categories: pt-br
 permalink: /blog/pt-br/contrato-verbal/
 date: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Contratos
 title: "Contrato verbal tem validade? Tem, mas e quando o orçamento diz outra coisa?"
 description: "No Brasil, a declaração de vontade não depende de forma especial, salvo quando a lei exige (art. 107 do Código Civil); contrato verbal vale. Em reforma e outros serviços, o CDC obriga o prestador a entregar orçamento prévio, que depois de aprovado vincula as partes. Em Portugal, a forma também é livre, mas não se prova por testemunhas contra um documento. Como registrar o que foi combinado no mesmo dia."
@@ -112,5 +113,7 @@ Quando o serviço combinado de boca foi entregue e o cliente não pagou: [Client
 - [Código de Processo Civil, Lei nº 13.105/2015 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
 - [Código de Defesa do Consumidor, Lei nº 8.078/1990 (Planalto)](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
 - [Código Civil português, Decreto-Lei n.º 47344 (Diário da República)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075)
+
+O que fazer quando dizem "eu nunca disse isso", agora e na próxima conversa, está em [Quando alguém nega o que disse: o que fazer agora e como guardar a próxima conversa](/blog/pt-br/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Informação geral, não aconselhamento jurídico. Para um caso concreto, consulte um advogado no Brasil ou em Portugal.</p>

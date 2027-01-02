@@ -4,6 +4,7 @@ ref: verbal-contract
 categories: de
 permalink: /blog/de/muendlicher-vertrag/
 date: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Verträge
 title: "Mündlicher Vertrag: Er gilt – aber was zählt, wenn er vom schriftlichen Angebot abweicht?"
 description: "Ein mündlicher Vertrag ist in Deutschland, Österreich und der Schweiz grundsätzlich gültig. Schriftform verlangt das Gesetz nur in Ausnahmen, etwa beim Grundstückskauf oder bei der Bürgschaft. Gibt es einen schriftlichen Vertrag, wird vermutet, dass er vollständig ist – wer eine mündliche Abrede behauptet, muss sie beweisen. Was das bei Handwerkern, Renovierung und Kostenvoranschlag bedeutet."
@@ -127,5 +128,7 @@ Wenn die mündlich vereinbarte Arbeit erledigt ist und die Rechnung offen bleibt
 - [§ 632 BGB – Vergütung (Gesetze im Internet, BMJ)](https://www.gesetze-im-internet.de/bgb/__632.html)
 - [§ 649 BGB – Kostenanschlag (Gesetze im Internet, BMJ)](https://www.gesetze-im-internet.de/bgb/__649.html)
 - [Schweizerisches Obligationenrecht, Art. 11–16 (Fedlex)](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_11)
+
+Was Sie tun können, wenn es heißt „Das habe ich nie gesagt“, jetzt und beim nächsten Gespräch, steht in [Wenn jemand abstreitet, was er gesagt hat: was Sie jetzt tun können und wie das nächste Gespräch erhalten bleibt](/blog/de/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Allgemeine Information, keine Rechtsberatung. Im Einzelfall eine Anwältin oder einen Anwalt fragen.</p>

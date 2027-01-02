@@ -4,6 +4,7 @@ ref: verbal-contract
 categories: fr
 permalink: /blog/fr/contrat-verbal/
 date: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Contrats
 title: "Contrat verbal : il est valable, mais comment le prouver quand le devis dit autre chose ?"
 description: "En France, en Belgique, en Suisse et au Québec, un contrat conclu oralement est en principe valable. La difficulté est la preuve : au-delà de 1 500 € en France et de 3 500 € en Belgique, il faut en principe un écrit, et l'on ne peut pas prouver contre un écrit par témoins. Ce que cela change pour un artisan, des travaux ou un devis, et comment garder une trace le jour même."
@@ -123,5 +124,7 @@ Quand le travail convenu à l’oral est livré et que la facture reste impayée
 ## Sources
 
 - [Code suisse des obligations, art. 11 à 16 (Fedlex)](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr#art_11)
+
+Que faire quand on vous dit « je n'ai jamais dit ça », maintenant et à la prochaine conversation, est expliqué dans [Quand quelqu'un nie ce qu'il a dit : que faire maintenant et comment garder la prochaine conversation](/blog/fr/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Information générale, pas un conseil juridique. Pour un cas précis, adressez-vous à un avocat.</p>

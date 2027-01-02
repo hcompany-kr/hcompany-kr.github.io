@@ -4,6 +4,7 @@ ref: remember-what-was-said
 categories: cs
 permalink: /blog/cs/remember-what-was-said/
 date: 2026-12-29
+last_modified_at: 2027-01-02
 eyebrow: Návod
 title: "Zapomínáte, co vám kdo řekl? Proč se to děje a jak uchovat, co zaznělo"
 description: "Zapomínat, co vám kdo řekl, je normální: ve studiích si lidé podrobně vybavili jen 0 až 20 % rozhovoru. Zopakujte to, minutu si zapisujte a potvrďte to zprávou. Když na poznámky není čas, TalkSafe se spustí po rozpoznání zvoleného slova a uloží i 30 sekund předtím."
@@ -84,5 +85,7 @@ V Česku upravuje nahrávání hlavně občanský zákoník: bez svolení lze z�
 ## Až příště uslyšíte „vždyť jsem to říkal“
 
 Vyberte si dnes jen jednu věc. Pokud se ptáte bez potíží, začněte zopakováním jednou větou. Pokud je ptaní vždycky to nejtěžší, můžete si také zvolit slovo a nechat rozpoznávání zapnuté. V obou případech budete mít příště kam se podívat, místo abyste lovili v paměti.
+
+Co dělat, když uslyšíte „to jsem nikdy neřekl“, teď i při příštím rozhovoru, popisujeme v [Když někdo popírá, co řekl: co můžete udělat teď a jak uchovat příští rozhovor](/blog/cs/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Tento článek slouží k obecné informaci, není právním ani lékařským poradenstvím a nezabývá se poruchami paměti. Čísla pocházejí z prací Brown-Schmidt a Benjamin (2018) a Cowan (2010). TalkSafe vyvíjíme my.</p>

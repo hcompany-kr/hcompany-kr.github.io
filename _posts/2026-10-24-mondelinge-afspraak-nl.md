@@ -4,6 +4,7 @@ ref: verbal-contract
 categories: nl
 permalink: /blog/nl/mondelinge-afspraak/
 date: 2026-10-24
+last_modified_at: 2027-01-02
 eyebrow: Contracten
 title: "Is een mondelinge afspraak geldig? Ja, maar wat als de offerte iets anders zegt?"
 description: "In Nederland kunnen verklaringen in iedere vorm worden gedaan, tenzij de wet anders bepaalt (art. 3:37 BW); een mondelinge overeenkomst is dus geldig. Een ondertekende offerte of overeenkomst levert tussen partijen dwingend bewijs op, maar tegenbewijs blijft mogelijk (art. 157 Rv). In België is vanaf 3.500 euro een ondertekend geschrift nodig om een rechtshandeling te bewijzen. Wat dat betekent bij een aannemer of verbouwing, en hoe je de afspraak dezelfde dag vastlegt."
@@ -101,5 +102,7 @@ Is het mondeling afgesproken werk geleverd en blijft de factuur open: [Factuur n
 
 - [Burgerlijk Wetboek Boek 3, art. 3:37 (wetten.overheid.nl)](https://wetten.overheid.nl/BWBR0005291/)
 - [Wetboek van Burgerlijke Rechtsvordering, art. 150 en 157 (wetten.overheid.nl)](https://wetten.overheid.nl/BWBR0001827/)
+
+Wat je kunt doen als iemand zegt "dat heb ik nooit gezegd", nu en bij het volgende gesprek, staat in [Als iemand ontkent wat hij heeft gezegd: wat je nu kunt doen en hoe je het volgende gesprek bewaart](/blog/nl/they-deny-saying-it/).
 
 <p style="font-size:0.8125rem;color:#8A8F9E;margin-top:2rem;">Algemene informatie, geen juridisch advies. Raadpleeg voor een concreet geval het Juridisch Loket of een advocaat.</p>

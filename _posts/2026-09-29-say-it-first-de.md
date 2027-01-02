@@ -4,7 +4,7 @@ ref: say-it-first
 categories: de
 permalink: /blog/de/say-it-first/
 date: 2026-09-29
-last_modified_at: 2026-11-12
+last_modified_at: 2027-01-02
 eyebrow: Aufnahme
 title: "Zuerst sagt man etwas: eine Aufnahme mit der Stimme starten"
 description: "In dem Moment, in dem man merkt, dass ein Gespräch aufgenommen werden sollte, bewegt sich der Mund schneller als die Hände. Was passiert, wenn genau das der Auslöser wird."
@@ -116,5 +116,7 @@ Was man nach der Aufnahme mit der Datei tun sollte – und warum das Weitergeben
 Was im deutschsprachigen Raum für das Aufnehmen von Gesprächen gilt – § 201 StGB, § 120 StGB, Art. 179ter StGB und die Gerichte –, steht in [Gespräch heimlich aufnehmen: In Deutschland strafbar, in Österreich nicht – und was das vor Gericht heißt](/blog/de/gespraech-aufnehmen/).
 
 Geld verliehen ohne Vertrag – wie man beweist, dass es ein Darlehen war, und wann es verjährt: [Geld verliehen ohne Vertrag – und jetzt war es angeblich ein Geschenk](/blog/de/geld-verliehen/).
+
+Was Sie tun können, wenn es heißt „Das habe ich nie gesagt“, jetzt und beim nächsten Gespräch, steht in [Wenn jemand abstreitet, was er gesagt hat: was Sie jetzt tun können und wie das nächste Gespräch erhalten bleibt](/blog/de/they-deny-saying-it/).
 
 Ob man das Arztgespräch aufnehmen darf und was man schriftlich bekommt: [Arztgespräch aufnehmen: Darf man das – und was man sonst schriftlich bekommt](/blog/de/arztgespraech-aufnehmen/).
